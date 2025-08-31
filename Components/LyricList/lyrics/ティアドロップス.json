@@ -1,0 +1,331 @@
+{
+  "id": 0,
+  "title": "ティアドロップス",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "ティアドロップス・レボリューション キミが教えてくれたね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Teardrops·Revolution 是你教会我的呢"
+    },
+    {
+      "japanese": [
+        {
+          "text": "NON STOP サーキュレーション 明日は SO GOOD!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "NON STOP circulation 明天会 SO GOOD！\n"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "まっすぐ夢みた瞬間 (YOU, YOU, 夢みてた？)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去往做梦的瞬间(YOU, YOU, 做梦了吗？)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来へ羽ばたく少女 (ME, ME, 未来へ FLY OUT)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在未来振翅高飞的少女(ME, ME, 在未来 FLY OUT)\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日はなんかちょっとハイなメンタル？ (ねえねえ それって SO COOL!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天的情绪稍微有些兴奋？(对对 这真是 SO COOL！)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "でもね 急に泣きたくなって (泣かないで DON'T CRY)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但是呢 突然想要哭出来(不要哭 DON'T CRY)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "心のシグナルをのぞいてみたら (STOP OR GO?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "偷看了一下心里的信号(STOP OR GO？)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "赤から青にかわる (だから今すぐに)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从红色变成了绿色(所以现在马上)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "世界のドコよりもまぶしい場所へ！一緒に駆けあがる PEOPLE!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "到世界上最耀眼的地方去！ 一起向前奔跑 PEOPLE！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この指とまれ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "集结起来吧！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ティアドロップス・レボリューション 涙 ゼンブあつめたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Teardrops·Revolution 眼泪 全部汇集此处\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "HEARTBREAK ジェネレーション 新しい場所へ行こう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "HEARTBREAK Generation 去往新的地点吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰よりも どこまでも 何よりも いつまでも この手を離さないから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论是谁 无论何处 无论什么 无论何时 这双手都不会放开"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢から目覚めた瞬間 (YOU, YOU, 夢うつつ)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从梦中醒来的瞬间(YOU, YOU,从梦中醒来)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来を抜けでた少女 (BACK, BACK, BACK TO THE\n                PRESENT)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "超越未来的少女(BACK, BACK, BACK TO THE\n                PRESENT)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日はなんかちょっとローなテンション (ねえねえ それって NO\n                CHANCE?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天的情绪稍微有些低迷？(对对 这真是 NO CHANCE？)\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だから 急に泣きたくなった？ (泣かないで DON'T CRY)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以 突然变得想哭？(不要哭 DON'T CRY)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "心のチューニング忘れないでね (UP OR DOWN?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要忘了调整心态(UP OR DOWN？)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "青から赤にかわる (だけど今だけは)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从绿色变成了红色(可是只有现在)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "計測不可能なラインを越えて！明日に立ちむかうひと！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "超越不可预测的线！ 向明天前进的人！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この指とまれ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "集结起来吧！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ティアドロップス・レボリューション 涙 ゼンブあつめたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Teardrops·Revolution 眼泪 全部汇集此处\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "HEARTBREAK ジェネレーション 新しいキミに会える",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "HEARTBREAK Generation 与崭新的你相遇"
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰よりも どこまでも 何よりも いつまでも この指離さないでね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论是谁 无论何处 无论什么 无论何时 这手指都不要分开"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢みて破れた瞬間 (TICK, TACK, 今って WHAT TIME?)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "梦想破裂的瞬间 (TICK, TACK, 现在是 WHAT\n                TIME？)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来が見えない少女 (KNOW, KNOW, 未来は NO WAY)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看不见未来的少女 (KNOW, KNOW, 未来 NO WAY)\n"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "（この手を　離さない！）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（这双手，不会松开！）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "だけどティアドロップス・レボリューション 涙 ゼンブあふれたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但是Teardrops·Revolution 眼泪 全部汇集此处\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "NON STOP サーキュレーション 新しい夢に会える",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "NON STOP circulation 遇到新的梦想"
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰よりも どこまでも 何よりも いつまでも この手を離さないから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论是谁 无论何处 无论什么 无论何时 这双手都不会放开"
+    },
+    {
+      "japanese": [
+        {
+          "text": "離さないから 離さないから 離さないから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都不会放开 都不会放开 都不会放开"
+    }
+  ],
+  "stickers": []
+}

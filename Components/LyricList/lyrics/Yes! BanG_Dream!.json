@@ -1,0 +1,1199 @@
+{
+  "id": 0,
+  "title": "Yes! BanG Dream!",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "さあ、",
+          "pronunciation": ""
+        },
+        {
+          "text": "飛",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "びだそう！",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "のドア　ノックして",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来吧 起飞吧！轻敲明日之门"
+    },
+    {
+      "japanese": [
+        {
+          "text": "解",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "放",
+          "pronunciation": "（はな）"
+        },
+        {
+          "text": "つ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "無敵",
+          "pronunciation": "（むてき）"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        },
+        {
+          "text": "最強",
+          "pronunciation": "（さいきょう）"
+        },
+        {
+          "text": "のうた！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "解放这无敌最强的歌"
+    },
+    {
+      "japanese": [
+        {
+          "text": "In the name of BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "In the name of BanG_Dream!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Yes! BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Yes! BanG_Dream!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "下",
+          "pronunciation": "（した）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）"
+        },
+        {
+          "text": "いて",
+          "pronunciation": ""
+        },
+        {
+          "text": "歩",
+          "pronunciation": "（ある）"
+        },
+        {
+          "text": "いていても　",
+          "pronunciation": ""
+        },
+        {
+          "text": "星",
+          "pronunciation": "（ほし）"
+        },
+        {
+          "text": "のかけら",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "つけたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算低着头前行 只要跟随群星的碎片"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きっと　いつか　キミに",
+          "pronunciation": ""
+        },
+        {
+          "text": "会",
+          "pronunciation": "（あ）"
+        },
+        {
+          "text": "いにいけるね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就一定某天能与你相遇"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "授業中",
+          "pronunciation": "（じゅぎょうちゅう）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "窓",
+          "pronunciation": "（まど）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）"
+        },
+        {
+          "text": "こうに　",
+          "pronunciation": ""
+        },
+        {
+          "text": "雲",
+          "pronunciation": "（くも）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "切",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "れ",
+          "pronunciation": ""
+        },
+        {
+          "text": "間",
+          "pronunciation": "（ま）"
+        },
+        {
+          "text": "まぶしい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "课堂中 窗外云间的阳光炫目"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きっと　もっと　",
+          "pronunciation": ""
+        },
+        {
+          "text": "晴",
+          "pronunciation": "（は）"
+        },
+        {
+          "text": "れた",
+          "pronunciation": ""
+        },
+        {
+          "text": "空",
+          "pronunciation": "（そら）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "会",
+          "pronunciation": "（あ）"
+        },
+        {
+          "text": "えるね　SHINE!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "天空定能更加晴朗 SHINE!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "singers": ["山吹沙绫"],
+      "japanese": [
+        {
+          "text": "いつか",
+          "pronunciation": ""
+        },
+        {
+          "text": "出会",
+          "pronunciation": "（であ）"
+        },
+        {
+          "text": "える",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "信",
+          "pronunciation": "（しん）"
+        },
+        {
+          "text": "じて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "抱着总能邂逅的梦想"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ときどきドキドキときめいてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "心跳加速激动不已"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ただ",
+          "pronunciation": ""
+        },
+        {
+          "text": "胸",
+          "pronunciation": "（むね）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "秘",
+          "pronunciation": "（ひ）"
+        },
+        {
+          "text": "めている　あふれる",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "いを",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是将这满溢的感情 默默藏在心中"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "singers": ["市谷有咲"],
+      "japanese": [
+        {
+          "text": "踏",
+          "pronunciation": "（ふ）"
+        },
+        {
+          "text": "みだすキミを",
+          "pronunciation": ""
+        },
+        {
+          "text": "待",
+          "pronunciation": "（ま）"
+        },
+        {
+          "text": "ち",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "（つづ）"
+        },
+        {
+          "text": "けてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "依然等待着踏出步伐的你"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ときどきドキドキときめいてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "心跳加速激动不已"
+    },
+    {
+      "japanese": [
+        {
+          "text": "catch up! my wish! jump out! your\n                wish!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "catch up! my wish! jump out! your\n                wish!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "fly high!　",
+          "pronunciation": ""
+        },
+        {
+          "text": "勇気",
+          "pronunciation": "（ゆうき）"
+        },
+        {
+          "text": "だして",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "fly high!　鼓起勇气"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "さあ、",
+          "pronunciation": ""
+        },
+        {
+          "text": "飛",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "びだそう　",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "のドア　ノックして",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来吧 起飞吧！轻敲明日之门"
+    },
+    {
+      "singers": ["牛込里美"],
+      "japanese": [
+        {
+          "text": "解",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "放",
+          "pronunciation": "（はな）"
+        },
+        {
+          "text": "つ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "無敵",
+          "pronunciation": "（むてき）"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        },
+        {
+          "text": "最強",
+          "pronunciation": "（さいきょう）"
+        },
+        {
+          "text": "のうたを！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "解放这首无敌最强的歌"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミだけの　ホントの",
+          "pronunciation": ""
+        },
+        {
+          "text": "声",
+          "pronunciation": "（こえ）"
+        },
+        {
+          "text": "きかせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "亲口唱出这只属于你的"
+    },
+    {
+      "singers": ["花园多惠"],
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "とキミが",
+          "pronunciation": ""
+        },
+        {
+          "text": "出会",
+          "pronunciation": "（であ）"
+        },
+        {
+          "text": "うメロディ♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让你与梦想邂逅的旋律 ♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "In the name of BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "In the name of BanG_Dream!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Yes! BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Yes! BanG_Dream!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "上",
+          "pronunciation": "（うえ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）"
+        },
+        {
+          "text": "いて",
+          "pronunciation": ""
+        },
+        {
+          "text": "歩",
+          "pronunciation": "（ある）"
+        },
+        {
+          "text": "いてみたら　あの",
+          "pronunciation": ""
+        },
+        {
+          "text": "夏",
+          "pronunciation": "（なつ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "いだす",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只要抬起头前行 就会回忆起那个夏天"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きっと　いつか　キミと",
+          "pronunciation": ""
+        },
+        {
+          "text": "走",
+          "pronunciation": "（はし）"
+        },
+        {
+          "text": "りだせるね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一定某天能与你一同前行"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "教室",
+          "pronunciation": "（きょうしつ）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "机",
+          "pronunciation": "（つくえ）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "上",
+          "pronunciation": "（うえ）"
+        },
+        {
+          "text": "に　",
+          "pronunciation": ""
+        },
+        {
+          "text": "刻",
+          "pronunciation": "（きざ）"
+        },
+        {
+          "text": "まれたキミの",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        }
+      ],
+      "chinese": "教室课桌上镌刻着的你的梦想"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きっと　ずっと　",
+          "pronunciation": ""
+        },
+        {
+          "text": "遠",
+          "pronunciation": "（とお）"
+        },
+        {
+          "text": "くて",
+          "pronunciation": ""
+        },
+        {
+          "text": "眩",
+          "pronunciation": "（まぶ）"
+        },
+        {
+          "text": "しいから　FINE!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一定会永远在遥远的彼方闪耀 FINE!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "交",
+          "pronunciation": "（か）"
+        },
+        {
+          "text": "わした",
+          "pronunciation": ""
+        },
+        {
+          "text": "約束",
+          "pronunciation": "（やくそく）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "呼",
+          "pronunciation": "（よ）"
+        },
+        {
+          "text": "んでいる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "践行相互许下的约定时"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ドキドキステキにときめいてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "内心显现着美好的悸动"
+    },
+    {
+      "japanese": [
+        {
+          "text": "驚",
+          "pronunciation": "（おどろ）"
+        },
+        {
+          "text": "かせてもいいかな？　そろそろいいのかな？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "给你一点惊喜可以吗？就要实现了吗？"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "きらきら",
+          "pronunciation": ""
+        },
+        {
+          "text": "輝",
+          "pronunciation": "（かがや）"
+        },
+        {
+          "text": "くキミを",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "てる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看着闪耀着光芒的你"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ステキなドキドキがとまらない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "美好的悸动无法平息"
+    },
+    {
+      "japanese": [
+        {
+          "text": "catch up! my wish! jump out! your\n                wish!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "catch up! my wish! jump out! your\n                wish!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "fly high!　",
+          "pronunciation": ""
+        },
+        {
+          "text": "熱",
+          "pronunciation": "（あつ）"
+        },
+        {
+          "text": "くなれる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "fly high!　就能绽放热情"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ、",
+          "pronunciation": ""
+        },
+        {
+          "text": "飛",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "びたとう　",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "空",
+          "pronunciation": "（そら）"
+        },
+        {
+          "text": "　めがけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们一起穿越明日的天空翱翔吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "解",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "放",
+          "pronunciation": "（はな）"
+        },
+        {
+          "text": "つ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "無敵",
+          "pronunciation": "（むてき）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "最高",
+          "pronunciation": "（さいこう）"
+        },
+        {
+          "text": "のうたを！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "解放这首无敌最强的歌"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まっすぐにホントの",
+          "pronunciation": ""
+        },
+        {
+          "text": "声",
+          "pronunciation": "（こえ）"
+        },
+        {
+          "text": "きかせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "直接亲口唱出来那"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "と",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "結",
+          "pronunciation": "（むす）"
+        },
+        {
+          "text": "ぶ　メロディ♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "饱含着梦想的歌曲的旋律♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "In the name of BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "In the name of BanG_Dream!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Yes! BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Yes! BanG_Dream!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今",
+          "pronunciation": "（いま）"
+        },
+        {
+          "text": "、",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "撃",
+          "pronunciation": "（う）"
+        },
+        {
+          "text": "ち",
+          "pronunciation": ""
+        },
+        {
+          "text": "抜",
+          "pronunciation": "（ぬ）"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        },
+        {
+          "text": "瞬間",
+          "pronunciation": "（しゅんかん）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在在这击破梦想的瞬间"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ドキドキときめくキミを",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "てる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看着让人心跳不已绽放光芒的你"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝",
+          "pronunciation": "（かがや）"
+        },
+        {
+          "text": "きとキラメキをその",
+          "pronunciation": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "（て）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "抱",
+          "pronunciation": "（だ）"
+        },
+        {
+          "text": "きしめ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "由你亲手怀抱着那绚丽的光芒"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "こんな",
+          "pronunciation": ""
+        },
+        {
+          "text": "日",
+          "pronunciation": "（ひ）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "来",
+          "pronunciation": "（く）"
+        },
+        {
+          "text": "ることわかってた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我明白这一天终会到来"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ドキドキときめくキミはいつか",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "终有一天与让人心跳不已绽放光芒的你"
+    },
+    {
+      "japanese": [
+        {
+          "text": "catch up! my wish! jump out! your\n                wish!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "catch up! my wish! jump out! your\n                wish!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "fly high!　",
+          "pronunciation": ""
+        },
+        {
+          "text": "強",
+          "pronunciation": "（つよ）"
+        },
+        {
+          "text": "くなれる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "fly high!　就能变得坚强"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "さあ、",
+          "pronunciation": ""
+        },
+        {
+          "text": "飛",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "びだそう　",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "のドア　ノックして",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来吧 起飞吧！轻敲明日之门"
+    },
+    {
+      "japanese": [
+        {
+          "text": "解",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "放",
+          "pronunciation": "（はな）"
+        },
+        {
+          "text": "つ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "無敵",
+          "pronunciation": "（むてき）"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        },
+        {
+          "text": "最強",
+          "pronunciation": "（さいきょう）"
+        },
+        {
+          "text": "のうたを！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "解放这首无敌最强的歌"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミだけに　ホントの",
+          "pronunciation": ""
+        },
+        {
+          "text": "声",
+          "pronunciation": "（こえ）"
+        },
+        {
+          "text": "きかせたい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这首你想亲口唱出的这只属于你的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "とキミを",
+          "pronunciation": ""
+        },
+        {
+          "text": "繋",
+          "pronunciation": "（つな）"
+        },
+        {
+          "text": "ぐ　メロディ♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让你实现梦想的旋律 ♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "In the name of BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "In the name of BanG_Dream!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Yes! BanG_Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Yes! BanG_Dream!"
+    }
+  ],
+  "stickers": []
+}

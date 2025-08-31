@@ -1,0 +1,429 @@
+{
+  "id": 0,
+  "title": "夏のドーン！",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "夜空をいろどる　刹那の花――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一瞬之花 点缀起夜空"
+    },
+    {
+      "japanese": [
+        {
+          "text": "永遠を焼きつけて――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将永远印刻在其中"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夕闇　遠ざかる蝉の声",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "黄昏之时 蝉鸣渐渐远去"
+    },
+    {
+      "japanese": [
+        {
+          "text": "お楽しみはこれから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "万众狂欢 现在就要开始"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まるで夏の夜の夢のごとし",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一切好似仲夏夜的梦境"
+    },
+    {
+      "japanese": [
+        {
+          "text": "街がひとつになる日",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这样一个全民欢庆的日子"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "浴衣に　巾着に　髪飾り♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "身着浴衣 携上腰包 带上发饰♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "涼しげに　しとやかに　うちわ扇いだら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "举止端庄 甚是凉爽 挥挥团扇"
+    },
+    {
+      "japanese": [
+        {
+          "text": "優しげな風が　笑顔を撫でた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "温柔的夏风拂过欢笑的脸庞"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をつないで(みんなで行こう！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "牵起手来（大家一起出发吧！）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こっそり　ひみつの場所へ(早く！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "悄悄地 去我们的秘密场所（赶紧！）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この人混み(Haaah！)　抜けだしたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "赶紧从这个人群里（Haaah!）溜出去"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ワクワクもう止まらないよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家都已经迫不及待了！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ドーンと　ドーンと　空に咲け！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "砰！砰！在夜空中绽放了！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "星形　うずまき　菊の花　ハートがほら咲いた！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星星 漩涡 菊花 看 又来了一个心形的！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "振り向いたら　空見上げるキミの横顔に――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "转过头来 你那仰望夜空的侧脸就在眼前"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キュンとときめく夏祭り(Hi！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "多么让人心动不已的祭典啊（Hi！）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたがし　あんず飴　チョコバナナ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "棉花糖 水果糖 巧克力香蕉"
+    },
+    {
+      "japanese": [
+        {
+          "text": "射的に　金魚すくい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "打靶游戏 还有捞金鱼"
+    },
+    {
+      "japanese": [
+        {
+          "text": "待ちに待った　この夜だもんね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这个夜晚 真是等了又等那"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちょっと寄り道しよう♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不如稍微绕点道吧♪"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "たこ焼き　りんご飴　じゃがバター",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "章鱼烧 苹果糖 蒸土豆"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キャンドルボーイってなに？　駆け寄ってみたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "哇！蜡烛男孩 那是什么 我们过去看一看"
+    },
+    {
+      "japanese": [
+        {
+          "text": "優しげな風が　笑顔を撫でた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "温柔的夏风拂过欢笑的脸庞"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をつなごう(はぐれないよう)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家牵起手来（千万别走丢了）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "神社に続く坂道(早く！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们赶紧去神社吧（快一点！）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "胸の鼓動(Haaah！)　鳴りやまない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "胸口的跳动（Haaah!）不能平息"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ドキドキもう止まらないよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "激动的内心已经停不下来了！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ドーンと　ドーンと　夜に咲け！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "砰！砰！在夜空中绽放了！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "土星に　スマイル　ナイアガラ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "土星上点缀着笑脸 那边好像尼亚加拉瀑布"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ハートをいまキャッチ♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "完全沉浸其中了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢みていた　キミの後ろ　浴衣の袖をね――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你陶醉这个梦幻之中 我静静的站在身后"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そっと握ってみる夏祭り(Hi！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "悄悄地抓住了你的衣袖 多么美妙的祭典啊（Hi！）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をつないで(みんなで行こう)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "牵起手来（大家一起出发吧！）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こっそり　ひみつの場所へ(早く！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "悄悄地 去我们的秘密场所（赶紧！）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "走りだして(Haaah！)　ころばないで！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快跑起来（Haaah!）注意别摔倒了！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わくわくメインイベント！(Hah！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "激动人心的主菜要上场了！（Hah!）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ドーンと　ドーンと　夏に咲け！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "砰！砰！在夏夜中绽放了！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "柳に　牡丹に　蝶の舞　ハートがほら咲いた！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "柳树中 牡丹花里 蝴蝶飞舞 看 又来了一个心形的！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "振り向いたら　空見上げるキミの横顔に――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "转过头来 你那仰望夜空的侧脸就在眼前"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キュンとときめく夏祭り(Hi！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "多么让人心动不已的祭典啊（Hi！）"
+    }
+  ],
+  "stickers": []
+}

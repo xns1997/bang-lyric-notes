@@ -1,0 +1,1542 @@
+{
+  "id": 0,
+  "title": "イニシャル",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0077DD" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "Initial　ホンキの",
+          "pronunciation": ""
+        },
+        {
+          "text": "自分",
+          "pronunciation": "じぶん"
+        },
+        {
+          "text": "譲",
+          "pronunciation": "ゆず"
+        },
+        {
+          "text": "れなくて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Initial 拿出真心的我寸步不让",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "衝動",
+          "pronunciation": "しょうどう"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "指先",
+          "pronunciation": "ゆびさき"
+        },
+        {
+          "text": "から　Emotion!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "冲动 是指间开始流淌的感情",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの",
+          "pronunciation": ""
+        },
+        {
+          "text": "日",
+          "pronunciation": "ひ"
+        },
+        {
+          "text": "わたしは　",
+          "pronunciation": ""
+        },
+        {
+          "text": "少女",
+          "pronunciation": "しょうじょ"
+        },
+        {
+          "text": "でも",
+          "pronunciation": ""
+        },
+        {
+          "text": "大人",
+          "pronunciation": "おとな"
+        },
+        {
+          "text": "でもなく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那日我已不是小孩 但也尚未成人 ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "混",
+          "pronunciation": "ま"
+        },
+        {
+          "text": "じりけのない",
+          "pronunciation": ""
+        },
+        {
+          "text": "眼差",
+          "pronunciation": "まなざ"
+        },
+        {
+          "text": "しで　",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "ゆめ"
+        },
+        {
+          "text": "だけ",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "み"
+        },
+        {
+          "text": "てた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在那清澈的眼眸中 浮现出我的小梦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "めらめらゆらゆらり　",
+          "pronunciation": ""
+        },
+        {
+          "text": "燃",
+          "pronunciation": "も"
+        },
+        {
+          "text": "え",
+          "pronunciation": ""
+        },
+        {
+          "text": "滾",
+          "pronunciation": "たぎ"
+        },
+        {
+          "text": "る",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜",
+          "pronunciation": "よる"
+        }
+      ],
+      "chinese": "飘扬的熊熊火焰 将夜燃得滚烫",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "勇気",
+          "pronunciation": "ゆうき"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "噛",
+          "pronunciation": "か"
+        },
+        {
+          "text": "み",
+          "pronunciation": ""
+        },
+        {
+          "text": "締",
+          "pronunciation": "し"
+        },
+        {
+          "text": "めて　",
+          "pronunciation": ""
+        },
+        {
+          "text": "冒険",
+          "pronunciation": "たび"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "で"
+        },
+        {
+          "text": "たんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "下决心咬定牙关 踏上冒险之旅",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Initial　",
+          "pronunciation": ""
+        },
+        {
+          "text": "初",
+          "pronunciation": "はじ"
+        },
+        {
+          "text": "めて",
+          "pronunciation": ""
+        },
+        {
+          "text": "湧",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "上",
+          "pronunciation": "あ"
+        },
+        {
+          "text": "がったものは",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Initial 初次涌出的思绪",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "震え",
+          "pronunciation": "ふるえ"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "体中",
+          "pronunciation": "からだじゅう"
+        },
+        {
+          "text": "から　Emotion",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "颤动着 源于心中的热血",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何故に",
+          "pronunciation": "なぜに"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "果",
+          "pronunciation": "は"
+        },
+        {
+          "text": "てなき",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜空",
+          "pronunciation": "よぞら"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "む"
+        },
+        {
+          "text": "かって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为什么 仰望着无尽夜空时",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何度",
+          "pronunciation": "なんど"
+        },
+        {
+          "text": "も",
+          "pronunciation": ""
+        },
+        {
+          "text": "同",
+          "pronunciation": "おな"
+        },
+        {
+          "text": "じ",
+          "pronunciation": ""
+        },
+        {
+          "text": "言葉",
+          "pronunciation": "ことば"
+        },
+        {
+          "text": "を　",
+          "pronunciation": ""
+        },
+        {
+          "text": "叫",
+          "pronunciation": "さけ"
+        },
+        {
+          "text": "び",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "つづ"
+        },
+        {
+          "text": "けるのか？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "总会不断地呐喊着同一句话",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ときに曖昧で見失う",
+          "pronunciation": "ときにあいまいでみうしなう"
+        }
+      ],
+      "chinese": "有时即使暗昧迷茫",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "戸惑",
+          "pronunciation": "とまど"
+        },
+        {
+          "text": "いがちな",
+          "pronunciation": ""
+        },
+        {
+          "text": "自分",
+          "pronunciation": "じぶん"
+        },
+        {
+          "text": "でも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "轻易犹疑的我",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“",
+          "pronunciation": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "て"
+        },
+        {
+          "text": "にしたもの”は　",
+          "pronunciation": ""
+        },
+        {
+          "text": "今でも",
+          "pronunciation": "いまでも"
+        },
+        {
+          "text": "ここに\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在也能将“到手的事物”紧握于此",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "イニシャルのその先へ",
+          "pronunciation": "イニシャルのそのさきへ\n"
+        }
+      ],
+      "chinese": "在最初之地的前方",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星",
+          "pronunciation": "ほし"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "鼓動",
+          "pronunciation": "こどう"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "感",
+          "pronunciation": "かん"
+        },
+        {
+          "text": "じて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "感受到了星的悸动",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（キミは）",
+          "pronunciation": ""
+        },
+        {
+          "text": "強",
+          "pronunciation": "つよ"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        },
+        {
+          "text": "掻",
+          "pronunciation": "か"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "鳴",
+          "pronunciation": "な"
+        },
+        {
+          "text": "らしている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（是你）强劲地拨动了琴弦",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "pronunciation": ""
+        },
+        {
+          "text": "今も",
+          "pronunciation": "いまも"
+        },
+        {
+          "text": "）",
+          "pronunciation": ""
+        },
+        {
+          "text": "心震",
+          "pronunciation": "こころふる"
+        },
+        {
+          "text": "わせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（如今）我心也随琴音颤动",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ア・イ・シ・テ・イ・ル！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我•一•直•爱•着•你",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そしてわたしは　",
+          "pronunciation": ""
+        },
+        {
+          "text": "初",
+          "pronunciation": "はじ"
+        },
+        {
+          "text": "めての",
+          "pronunciation": ""
+        },
+        {
+          "text": "挫折",
+          "pronunciation": "ざせつ"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "堕",
+          "pronunciation": "お"
+        },
+        {
+          "text": "ちて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "然后我就初遇困境 不能自拔",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "星",
+          "pronunciation": "ほし"
+        },
+        {
+          "text": "ひとつない",
+          "pronunciation": ""
+        },
+        {
+          "text": "暗闇",
+          "pronunciation": "くらやみ"
+        },
+        {
+          "text": "に　",
+          "pronunciation": ""
+        },
+        {
+          "text": "立",
+          "pronunciation": "た"
+        },
+        {
+          "text": "ち",
+          "pronunciation": ""
+        },
+        {
+          "text": "竦",
+          "pronunciation": "すく"
+        },
+        {
+          "text": "んでた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在无星的黑夜之下 愕然呆立",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ふらふらくらくらり　",
+          "pronunciation": ""
+        },
+        {
+          "text": "倒",
+          "pronunciation": "たお"
+        },
+        {
+          "text": "れた",
+          "pronunciation": ""
+        },
+        {
+          "text": "身体",
+          "pronunciation": "からだ"
+        }
+      ],
+      "chinese": "跌撞的蹒跚步伐 将身摇得倾侧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "それでも",
+          "pronunciation": ""
+        },
+        {
+          "text": "立",
+          "pronunciation": "た"
+        },
+        {
+          "text": "ち",
+          "pronunciation": ""
+        },
+        {
+          "text": "上",
+          "pronunciation": "あ"
+        },
+        {
+          "text": "がり　",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜空",
+          "pronunciation": "よぞら"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "指",
+          "pronunciation": "さ"
+        },
+        {
+          "text": "した",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但也要坚强站起 抬手指向夜空",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Initial　",
+          "pronunciation": ""
+        },
+        {
+          "text": "今",
+          "pronunciation": "いま"
+        },
+        {
+          "text": "でもキミ",
+          "pronunciation": ""
+        },
+        {
+          "text": "探",
+          "pronunciation": "さが"
+        },
+        {
+          "text": "している",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Initial 不断地追寻着你",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "触れる",
+          "pronunciation": "ふれる"
+        },
+        {
+          "text": "　くちびるか　Emotion",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "触碰着 源于唇间的感情",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何故に",
+          "pronunciation": "なぜに"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "幾多",
+          "pronunciation": "いくた"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "星屑",
+          "pronunciation": "ほしくず"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "中",
+          "pronunciation": "なか"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为什么 凝视着浩瀚星尘中",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "それが",
+          "pronunciation": ""
+        },
+        {
+          "text": "一番",
+          "pronunciation": "いちばん"
+        },
+        {
+          "text": "キレイに",
+          "pronunciation": ""
+        },
+        {
+          "text": "輝",
+          "pronunciation": "かがや"
+        },
+        {
+          "text": "いていたのか？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那就是最闪耀的一颗呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "こんな密やかで　淑やかな",
+          "pronunciation": "こんなひそやかで　しとやかな"
+        }
+      ],
+      "chinese": "如此静谧安详",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "一人",
+          "pronunciation": "ひとり"
+        },
+        {
+          "text": "ぼっちの",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜",
+          "pronunciation": "よる"
+        },
+        {
+          "text": "だけど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "却孤身一人的夜",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミがいるなら　それだけでいい\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "要是你在那该多好",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "衝動のその先へ",
+          "pronunciation": "しょうどうのそのさきへ\n"
+        }
+      ],
+      "chinese": "在冲动的最前方",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星",
+          "pronunciation": "ほし"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "鼓動",
+          "pronunciation": "こどう"
+        },
+        {
+          "text": "　その",
+          "pronunciation": ""
+        },
+        {
+          "text": "身",
+          "pronunciation": "み"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为星之悸动而合拍",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "pronunciation": ""
+        },
+        {
+          "text": "早く",
+          "pronunciation": "はやく"
+        },
+        {
+          "text": "）",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "ゆめ"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "つづ"
+        },
+        {
+          "text": "きを",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "み"
+        },
+        {
+          "text": "させて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（快些）让我看到梦想延续",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "pronunciation": ""
+        },
+        {
+          "text": "今も",
+          "pronunciation": "いまも"
+        },
+        {
+          "text": "）",
+          "pronunciation": ""
+        },
+        {
+          "text": "身体",
+          "pronunciation": "からだ"
+        },
+        {
+          "text": "熱",
+          "pronunciation": "あつ"
+        },
+        {
+          "text": "いまま",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（如今）身体也在热情高涨",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "サ・ガ・シ・テ・イ・ル！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我•一•直•探•寻•着",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰",
+          "pronunciation": "だれ"
+        },
+        {
+          "text": "かが",
+          "pronunciation": ""
+        },
+        {
+          "text": "人",
+          "pronunciation": "ひと"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "ゆめ"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "笑",
+          "pronunciation": "わら"
+        },
+        {
+          "text": "った",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有人在他人的梦中欢笑",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰",
+          "pronunciation": "だれ"
+        },
+        {
+          "text": "かが",
+          "pronunciation": ""
+        },
+        {
+          "text": "人",
+          "pronunciation": "ひと"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "ゆめ"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "泣",
+          "pronunciation": "な"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有人在他人的梦中哭泣",
+      "role": "花园多惠",
+      "color": "#0077DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰",
+          "pronunciation": "だれ"
+        },
+        {
+          "text": "かは",
+          "pronunciation": ""
+        },
+        {
+          "text": "人",
+          "pronunciation": "ひと"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "ゆめ"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有人又在梦中",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思",
+          "pronunciation": "おも"
+        },
+        {
+          "text": "いを",
+          "pronunciation": ""
+        },
+        {
+          "text": "重ねている",
+          "pronunciation": "かさねている"
+        }
+      ],
+      "chinese": "与谁交织着思念",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "連続",
+          "pronunciation": "れんぞく"
+        },
+        {
+          "text": "する",
+          "pronunciation": ""
+        },
+        {
+          "text": "日常と",
+          "pronunciation": "にちじょうと"
+        }
+      ],
+      "chinese": "连续着的日常生活",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "断続",
+          "pronunciation": "だんぞく"
+        },
+        {
+          "text": "する",
+          "pronunciation": ""
+        },
+        {
+          "text": "非",
+          "pronunciation": "ひ"
+        },
+        {
+          "text": "日常",
+          "pronunciation": "にちじょう"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "断续着的非凡时光",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "触",
+          "pronunciation": "ふ"
+        },
+        {
+          "text": "れ",
+          "pronunciation": ""
+        },
+        {
+          "text": "合",
+          "pronunciation": "あ"
+        },
+        {
+          "text": "って　",
+          "pronunciation": ""
+        },
+        {
+          "text": "絡まって",
+          "pronunciation": "からまって"
+        },
+        {
+          "text": "　Halation",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "互相交错盘绕 汇成光晕",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "地球は誰のものかって？",
+          "pronunciation": "ちきゅうはだれのものかって？"
+        }
+      ],
+      "chinese": "地球又是谁人之物？",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そんなことよりも　I\n                        love you",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "比起这个，还是I love you",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "涙",
+          "pronunciation": "なみだ"
+        },
+        {
+          "text": "がひとつ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "落",
+          "pronunciation": "お"
+        },
+        {
+          "text": "ちて……",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "眼眶落下一滴泪",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "まるで不確かで頼りなく",
+          "pronunciation": "まるでふたしかでたよりなく"
+        }
+      ],
+      "chinese": "这样不稳当、不靠谱",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "拠",
+          "pronunciation": "よ"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "所",
+          "pronunciation": "どころ"
+        },
+        {
+          "text": "のない",
+          "pronunciation": ""
+        },
+        {
+          "text": "自分",
+          "pronunciation": "じぶん"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "没有基础的我",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「キミはキミだ」と　",
+          "pronunciation": ""
+        },
+        {
+          "text": "教えて",
+          "pronunciation": "おしえて"
+        },
+        {
+          "text": "くれた\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是你教会了我“做你自己”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "イニシャルはいつまでも\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从开始一直都",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星",
+          "pronunciation": "ほし"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "鼓動",
+          "pronunciation": "こどう"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "抱",
+          "pronunciation": "だ"
+        },
+        {
+          "text": "かれ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "被星之悸动所拥抱",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（キミは）",
+          "pronunciation": ""
+        },
+        {
+          "text": "強",
+          "pronunciation": "つよ"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        },
+        {
+          "text": "掻",
+          "pronunciation": "か"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "鳴",
+          "pronunciation": "な"
+        },
+        {
+          "text": "らしている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（是你）强劲地拨动了琴弦",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "pronunciation": ""
+        },
+        {
+          "text": "今も",
+          "pronunciation": "いまも"
+        },
+        {
+          "text": "）",
+          "pronunciation": ""
+        },
+        {
+          "text": "心震",
+          "pronunciation": "こころふる"
+        },
+        {
+          "text": "わせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（如今）我心也随琴音颤动",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ア・イ・シ・テ・イ・ル！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我•一•直•爱•着•你",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの",
+          "pronunciation": ""
+        },
+        {
+          "text": "日",
+          "pronunciation": "ひ"
+        },
+        {
+          "text": "わたしは　",
+          "pronunciation": ""
+        },
+        {
+          "text": "少女",
+          "pronunciation": "しょうじょ"
+        },
+        {
+          "text": "でも",
+          "pronunciation": ""
+        },
+        {
+          "text": "大人",
+          "pronunciation": "おとな"
+        },
+        {
+          "text": "でもなく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那日我已不是小孩 但也尚未成人 ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "混",
+          "pronunciation": "ま"
+        },
+        {
+          "text": "じりけのない",
+          "pronunciation": ""
+        },
+        {
+          "text": "眼差",
+          "pronunciation": "まなざ"
+        },
+        {
+          "text": "しで　",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "ゆめ"
+        },
+        {
+          "text": "だけ",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "み"
+        },
+        {
+          "text": "てた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在那清澈的眼眸中 浮现出我的小梦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

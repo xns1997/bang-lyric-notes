@@ -1,0 +1,552 @@
+{
+  "id": 0,
+  "title": "Home Street",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "ため息ついたら　思いだしてね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "轻声叹息之后 就请回忆起来吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Smiling\n                    street! Home street!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Smiling street! Home street!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大好きです",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "最喜欢这里了",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ルララ♪鼻歌",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Rurara♪哼着小曲",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ぶらり　お散歩",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "低下头漫步街头",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "楽しいこと　起きる予感",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "总有要发生快乐的事情的预感呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "リンリンリン♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Ringringring♪",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "背中で　自転車のベルが",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "身后自行车的铃声响起",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミに呼ばれたね　商店街",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是你在呼唤我哟 一起去商店街吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もう頼って　ばかりじゃないよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "已经不再会总是依赖下去了呢",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミといれば　思いだせるから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只要和你在一起的话 一直都会这样想的哟",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だって！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为呀！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛も　優しさも　ステキ雑貨も",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论是爱 或温柔以待 还是最美的货物",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いっぱい\n                    My home street",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都满满充盈着My home street",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "成長していく　わたしのことを",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我能不断成长这件事呢 ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どうかいつも　見守って",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "得幸有你一直守护着我",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日よりも　強くなれたよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我日渐坚强勇敢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "おはよ！　かけよって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "早上好！一路小跑至此",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "じゃあね！　目くばせ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "再见了！又一片眼花缭乱",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "タイヤキニつにわけたね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "轻轻将稠鱼烧分成了两半",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちゅんちゅんちゅん♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "啾啾啾♪",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "スズメの姉妹をみつけた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "找到了麻雀作为姐妹呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミに教えたいことひとつ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "也想要告诉你一件事情",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "忘れないで　ひとりじゃないよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不会忘记的哟 我不是孤身前行",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "気がついたら　いつも一緒だね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只要察觉到的话 我们一直都未曾分离",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そうだ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是呀！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛も　幸せも　コロッケパンも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论是爱和幸福 或是汉堡肉",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "たくさん\n                    My home street",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无一不在My home street",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつでも帰りを　待っててくれる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论何时 你都一直等待着我",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷ったときは　あつまろう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "迷路之时也请一起前行吧",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "少しずつを　あたためてみる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "试着慢慢传递温暖",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちょっとずつを　あつめてみようよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一点一点地聚集力量吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ここは！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这里可是！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛も　優しさも　心強さも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论是爱 还是温柔 亦或是坚强",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いっぱい\n                    My home street",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都充盈满满的My home street",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "勇気も　おもちも　お菓子も　夢も",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有勇气 年糕 点心 还有梦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一緒にほら　みつけよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都全部一起找到了哟",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日は何がみつかるのかな？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天又要寻找什么呢？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Sweet my\n                    home town!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Sweet my home town！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "My sweet\n                    home street!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "My sweet home street！",
+      "role": "合唱",
+      "color": "#0B614B"
+    }
+  ],
+  "stickers": []
+}

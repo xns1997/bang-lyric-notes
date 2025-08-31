@@ -1,0 +1,444 @@
+{
+  "id": 0,
+  "title": "クリスマスのうた",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "We Wish You a Merry\n                    Christmas━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "We Wish You a Merry\n                    Christmas",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Christmas━━)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Christmas)\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今夜が待ちきれない 究極の大作戦\n(発表！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "已经无法等待了 今夜的最终大作战\n(揭晓！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなでクリスマスのうた歌おう\n(どきどき！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家一起来歌唱这圣诞歌谣 (激动不已！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "鈴をシャンシャンシャン♪と鳴らしてね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "铃声叮当响个不停♪\n",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Love Love Love\n                    な衣装着て",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "穿着十分可爱的衣装\n",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "スペシャルなPartyが\n                    始まろうとしてる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "特别的排队就要开始了！\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(シャンシャンシャン♪ シャンシャンシャン♪\n                    シャンシャン♪ Party Time♪)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "锵锵锵♪锵锵锵♪锵锵♪Party\n                    Time♪",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "クリスマスには特別な気持ち言葉にして (みんなで)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "圣诞节是一个蕴含着特殊感情的词\n(大家一起)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "せーのでね声あわせて\n                    世界に放とう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "喊声预备\n                    一起向世界放歌唱吧！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "━━ありがとう！ありがと！━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "━━十分感谢！万分感谢！━━",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと会えて\n                    みんな繋がった！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与你相遇\n                    大家的心就紧紧相连",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "━━Joy to the World!\n                    Love and Peace!━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "━━Joy to the World! Love\n                    and Peace!━━",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛と平和のうた！ (シャンシャン♪)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "爱与平和的歌谣！ (锵锵♪)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日だけは許してね\n                    クリパモード全開で (決定！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天可是特别许可哦 圣诞派对模式全开\n(决定了)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ベリーメリーなクリスマス！はしゃごう！ (きらきら！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "圣洁欢快的圣诞节！热闹起来吧！\n(闪闪发光！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ギターシャンシャンシャン♪と鳴らしちゃえ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "吉他 锵锵锵♪地弹奏起来\n",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Love Love Love\n                    な動きかた！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "弹奏那充满爱的旋律吧！\n",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "特別な音楽が生まれようとしてる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这特别的音乐 就此奏响！\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(シャンシャンシャン♪ シャンシャンシャン♪\n                    シャンシャン♪ Christmas Song♪)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "锵锵锵♪锵锵锵♪锵锵♪Christmas\n                    Song♪",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつもだったら照れくさすぎてね\n                    歌えないの (だけどね)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一直这样下去的话太难为情啦\n                    没法再唱下去了 (但是呢)",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "聖夜の魔法を借りて\n                    大きな声でね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "借助这圣夜的魔法\n                    声音再大一点吧",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "━━ありがとう！ありがと！━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "━━十分感谢！万分感谢！━━",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミが世界変えてくれたんだ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你改变了这个世界！\n",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "━━Joy to the World!\n                    Love and Peace!━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "━━Joy to the World! Love\n                    and Peace!━━",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと愛をもっと！ (シャンシャン♪)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "给我更多的爱吧 更多！ (锵锵♪)",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Silent night! Holy\n                    night!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Silent night! Holy\n                    night!",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "サンタクロースがこっち見てる\n(ホントに？)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "圣诞老人正看着这里 (真的吗？)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "パーティー来てくれるかな？\n                    トナカイも連れて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "和驯鹿一起来参加派对了吗？\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "クリスマスには言いそびれていた\n                    言葉贈る (素直に)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这圣诞节把那未能说出来的话说出来吧\n(坦率点嘛)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "リボンも結ばないまま\n                    キミの枕元",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "趁着你枕边的丝带还未系好\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "━━ありがとう！ありがと！━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "━━十分感谢！万分感谢！━━",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと出会い\n                    みんな繋がれた！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与你相遇\n                    大家的心就紧紧相连",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "━━Joy to the World!\n                    Love and Peace!━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "━━Joy to the World! Love\n                    and Peace!━━",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛と平和のうた！ (シャンシャン♪)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "爱与和平的歌谣 (锵锵♪)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "メリ～～クリスマ～～～ス！！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "圣诞快乐！！",
+      "role": "",
+      "color": "#0B614B"
+    }
+  ],
+  "stickers": []
+}

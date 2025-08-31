@@ -1,0 +1,1096 @@
+{
+  "id": 0,
+  "title": "夏に閉じこめて",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "泳",
+          "pronunciation": "（およ）"
+        },
+        {
+          "text": "ぎつかれた　キミははしゃいで、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "玩累了的你\n                嘟哝着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "眠",
+          "pronunciation": "（ねむ）"
+        },
+        {
+          "text": "れないとつぶやいた。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "辗转难眠",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「ねえ　だったら",
+          "pronunciation": ""
+        },
+        {
+          "text": "探",
+          "pronunciation": "（さが）"
+        },
+        {
+          "text": "しに",
+          "pronunciation": ""
+        },
+        {
+          "text": "行",
+          "pronunciation": "（い）"
+        },
+        {
+          "text": "こう」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“要不，我们去找找看？”\n",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こっそりと",
+          "pronunciation": ""
+        },
+        {
+          "text": "部屋",
+          "pronunciation": "（へや）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "抜",
+          "pronunciation": "（ぬ）"
+        },
+        {
+          "text": "けだして――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就这样偷偷摸摸地溜出了房间\n",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "終",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "わらない",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜",
+          "pronunciation": "（よる）"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "海辺",
+          "pronunciation": "（うみべ）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）"
+        },
+        {
+          "text": "かい、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这茫茫黑夜\n                我们向着海边进发",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「",
+          "pronunciation": ""
+        },
+        {
+          "text": "星",
+          "pronunciation": "（ほし）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "海",
+          "pronunciation": "（うみ）"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        },
+        {
+          "text": "泳",
+          "pronunciation": "（およ）"
+        },
+        {
+          "text": "ごうか？」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“来一起畅游星海吧。”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "なんてキミは",
+          "pronunciation": ""
+        },
+        {
+          "text": "笑",
+          "pronunciation": "（わら）"
+        },
+        {
+          "text": "って",
+          "pronunciation": ""
+        },
+        {
+          "text": "言",
+          "pronunciation": "（い）"
+        },
+        {
+          "text": "った。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你怎么突然笑了起来",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "私",
+          "pronunciation": "（わたし）"
+        },
+        {
+          "text": "たちに",
+          "pronunciation": ""
+        },
+        {
+          "text": "寄",
+          "pronunciation": "（よ）"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "添",
+          "pronunciation": "（そ）"
+        },
+        {
+          "text": "う　",
+          "pronunciation": ""
+        },
+        {
+          "text": "午前",
+          "pronunciation": "（ごぜん）"
+        },
+        {
+          "text": "三時",
+          "pronunciation": "（さんじ）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "淡",
+          "pronunciation": "（あわ）"
+        },
+        {
+          "text": "い",
+          "pronunciation": ""
+        },
+        {
+          "text": "音",
+          "pronunciation": "（おと）"
+        },
+        {
+          "text": "は、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "贴近我们身旁\n                    凌晨三点 传来淡淡而清脆的声响",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "カラコロと",
+          "pronunciation": ""
+        },
+        {
+          "text": "響",
+          "pronunciation": "（ひび）"
+        },
+        {
+          "text": "くラムネの",
+          "pronunciation": ""
+        },
+        {
+          "text": "瓶",
+          "pronunciation": "（びん）"
+        },
+        {
+          "text": "だったから、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "既然是这波子汽水瓶",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "い",
+          "pronunciation": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "（で）"
+        },
+        {
+          "text": "ぜんぶ",
+          "pronunciation": ""
+        },
+        {
+          "text": "閉",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "じこめて、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就让我们将回忆悉数封存吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "月",
+          "pronunciation": "（つき）"
+        },
+        {
+          "text": "灯",
+          "pronunciation": "（あか）"
+        },
+        {
+          "text": "りにかざし　ビー",
+          "pronunciation": ""
+        },
+        {
+          "text": "玉",
+          "pronunciation": "（たま）"
+        },
+        {
+          "text": "のぞく。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "月皎星烁\n                        抬头仰望 透过玻子间沁出的微光\n                        窥见的",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "忘",
+          "pronunciation": "（わす）"
+        },
+        {
+          "text": "れたくない",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "い　",
+          "pronunciation": ""
+        },
+        {
+          "text": "砂浜",
+          "pronunciation": "（すなはま）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "書",
+          "pronunciation": "（か）"
+        },
+        {
+          "text": "いたけど、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是不愿忘却的珍贵回忆\n                即便在沙滩上写下\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "波",
+          "pronunciation": "（なみ）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "文字",
+          "pronunciation": "（もじ）"
+        },
+        {
+          "text": "をさらっていくから、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "潮汐起落\n                    又将文字洗刷殆尽",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "目印",
+          "pronunciation": "（めじるし）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "探",
+          "pronunciation": "（さが）"
+        },
+        {
+          "text": "し　そっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "瓶",
+          "pronunciation": "（びん）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "封",
+          "pronunciation": "（ふう）"
+        },
+        {
+          "text": "をして　",
+          "pronunciation": ""
+        },
+        {
+          "text": "祈",
+          "pronunciation": "（いの）"
+        },
+        {
+          "text": "りこめ、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只得找寻星星点点的印记\n                轻轻封入瓶中\n                        悄悄倾注心愿",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "砂",
+          "pronunciation": "（すな）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "埋",
+          "pronunciation": "（う）"
+        },
+        {
+          "text": "めた。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "然后放在沙滩上盖好\n",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつからだろう\n                ",
+          "pronunciation": ""
+        },
+        {
+          "text": "素直",
+          "pronunciation": "（すなお）"
+        },
+        {
+          "text": "になれた。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "未知其始\n                开始变得坦率",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夏",
+          "pronunciation": "（なつ）"
+        },
+        {
+          "text": "はそっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "閉",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "じていき、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夏日渐沉",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「ねえ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "気",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "づいた？」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“有注意到吗？”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "すべての",
+          "pronunciation": ""
+        },
+        {
+          "text": "星",
+          "pronunciation": "（ほし）"
+        },
+        {
+          "text": "がキミを",
+          "pronunciation": ""
+        },
+        {
+          "text": "見守",
+          "pronunciation": "（みまも）"
+        },
+        {
+          "text": "ってるよ。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "漫天繁星\n                都在注视着你哦\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "月",
+          "pronunciation": "（つき）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "光",
+          "pronunciation": "（ひかり）"
+        },
+        {
+          "text": "や",
+          "pronunciation": ""
+        },
+        {
+          "text": "波",
+          "pronunciation": "（なみ）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "音",
+          "pronunciation": "（おと）"
+        },
+        {
+          "text": "を　",
+          "pronunciation": ""
+        },
+        {
+          "text": "両手",
+          "pronunciation": "（りょうて）"
+        },
+        {
+          "text": "ですくって、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "用双手攥紧月光与海浪声",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "い",
+          "pronunciation": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "（で）"
+        },
+        {
+          "text": "こぼさないよう　",
+          "pronunciation": ""
+        },
+        {
+          "text": "掌",
+          "pronunciation": "（てのひら）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "閉",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "じこめたら、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不让这份思绪消散而合紧双手",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "耳",
+          "pronunciation": "（みみ）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "当",
+          "pronunciation": "（あ）"
+        },
+        {
+          "text": "てた",
+          "pronunciation": ""
+        },
+        {
+          "text": "貝殻",
+          "pronunciation": "（かいがら）"
+        },
+        {
+          "text": "から",
+          "pronunciation": ""
+        },
+        {
+          "text": "聞",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "こえた、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "聆听贴于耳畔从贝壳中吹拂而来的\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "記憶",
+          "pronunciation": "（きおく）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "声",
+          "pronunciation": "（こえ）"
+        },
+        {
+          "text": "と",
+          "pronunciation": ""
+        },
+        {
+          "text": "似",
+          "pronunciation": "（に）"
+        },
+        {
+          "text": "てる。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如同记忆中的声音",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "足音",
+          "pronunciation": "（あしおと）"
+        },
+        {
+          "text": "聞",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "こえるのは　",
+          "pronunciation": ""
+        },
+        {
+          "text": "気",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "のせいじゃない。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从身后传来的脚步声并非错觉\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "振",
+          "pronunciation": "（ふ）"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）"
+        },
+        {
+          "text": "けば　みんながいたから、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "回首一望\n                    大家都在这里",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "嘘",
+          "pronunciation": "（うそ）"
+        },
+        {
+          "text": "みたいな　",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜",
+          "pronunciation": "（よる）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "音",
+          "pronunciation": "（おと）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "集",
+          "pronunciation": "（あつ）"
+        },
+        {
+          "text": "め、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "收集夜色的声音什么的谎言",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "胸",
+          "pronunciation": "（むね）"
+        },
+        {
+          "text": "にしまおう。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就深深地藏在心底吧\n",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "夏",
+          "pronunciation": "（なつ）"
+        },
+        {
+          "text": "のタイムカプセルは",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夏日的时间胶囊",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今",
+          "pronunciation": "（いま）"
+        },
+        {
+          "text": "もここで",
+          "pronunciation": ""
+        },
+        {
+          "text": "眠",
+          "pronunciation": "（ねむ）"
+        },
+        {
+          "text": "る。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如今长眠于此",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつまでも...",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "直至永远",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星",
+          "pronunciation": "（ほし）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜",
+          "pronunciation": "（よる）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "願",
+          "pronunciation": "（ねが）"
+        },
+        {
+          "text": "い　",
+          "pronunciation": ""
+        },
+        {
+          "text": "覚",
+          "pronunciation": "（おぼ）"
+        },
+        {
+          "text": "えておこう。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "牢牢记住繁星之夜的愿望吧\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "忘",
+          "pronunciation": "（わす）"
+        },
+        {
+          "text": "れたくない",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "い　",
+          "pronunciation": ""
+        },
+        {
+          "text": "砂浜",
+          "pronunciation": "（すなはま）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "書",
+          "pronunciation": "（か）"
+        },
+        {
+          "text": "いたけど、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不愿忘却的回忆\n                即使书写在沙滩上\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "波",
+          "pronunciation": "（なみ）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "文字",
+          "pronunciation": "（もじ）"
+        },
+        {
+          "text": "をさらっていくから、",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "潮起潮落\n                        又会将写下的文字全数涤尽",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "目印",
+          "pronunciation": "（めじるし）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "決",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "めて　いつか",
+          "pronunciation": ""
+        },
+        {
+          "text": "取",
+          "pronunciation": "（と）"
+        },
+        {
+          "text": "りだすときの\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只得做下标记\n                    总有一日要再现世间的时候\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "合",
+          "pronunciation": "（あ）"
+        },
+        {
+          "text": "い",
+          "pronunciation": ""
+        },
+        {
+          "text": "言葉",
+          "pronunciation": "（ことば）"
+        },
+        {
+          "text": "は――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那暗号就是——\n",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「",
+          "pronunciation": ""
+        },
+        {
+          "text": "大好",
+          "pronunciation": "（だいす）"
+        },
+        {
+          "text": "きだよ」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“最喜欢你们了哟”\n",
+      "role": "合唱",
+      "color": ""
+    }
+  ],
+  "stickers": []
+}

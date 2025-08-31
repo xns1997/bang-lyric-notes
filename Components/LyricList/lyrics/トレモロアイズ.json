@@ -1,0 +1,2192 @@
+{
+  "id": 0,
+  "title": "トレモロアイズ",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "聞",
+          "pronunciation": "（き）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "きたいこと",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "聞",
+          "pronunciation": "（き）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "けず",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "听不见想听到的话",
+          "role": "市谷有咲",
+          "color": "#9A72B1"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "胸",
+          "pronunciation": "（むね）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "奥",
+          "pronunciation": "（おく）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "溜",
+          "pronunciation": "（た）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "まり",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "（つづ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "けた",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "不断地在内心深处积攒着",
+          "role": "市谷有咲",
+          "color": "#9A72B1"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんな",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "不安",
+          "pronunciation": "（ふあん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "じゃないの？",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "大家",
+          "role": "牛込里美",
+          "color": "#FF2A7E"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "は——",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "都不为未来担忧吗？",
+          "role": "牛込里美",
+          "color": "#FF2A7E"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "このままじゃだめなの？",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "这样下去不行吗？",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "急",
+          "pronunciation": "（きゅう）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "に",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "涙",
+          "pronunciation": "（なみだ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "止",
+          "pronunciation": "（と）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "まらなくなってた",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "眼泪突然间止不住地流下来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "変",
+          "pronunciation": "（か）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "わりたくないのは　わたしだけ？",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "只有我不想改变吗？",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "（Tremolo\n                        Eyes）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（Tremolo\n                        Eyes）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "新",
+          "pronunciation": "（あたら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "しい",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "自分",
+          "pronunciation": "（じぶん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "手招",
+          "pronunciation": "（てまね）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "きしている",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "崭新的自己正在招手",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（Flowers\n                        Bloom）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（Flowers\n                        Bloom）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "あとはほんの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "少",
+          "pronunciation": "（すこ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "し",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "勇気",
+          "pronunciation": "（ゆうき）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "（だ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "せば",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "接下来只要鼓起一些勇气",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつかあの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "空",
+          "pronunciation": "（そら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "に",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "届",
+          "pronunciation": "（とど）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "く",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "终有一日会传达到那片蓝天",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "震",
+          "pronunciation": "（ふる）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "える",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "瞳",
+          "pronunciation": "（ひとみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "真",
+          "pronunciation": "（ま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "っ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "直",
+          "pronunciation": "（す）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ぐ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つめて",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "笔直注视着那颤抖的双眼",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "それぞれの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "はきっと",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "各自的梦想",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "それぞれの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "道",
+          "pronunciation": "（みち）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "繋",
+          "pronunciation": "（つな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ぐよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "必将连结着各自的道路",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ためらうことも　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "突",
+          "pronunciation": "（つ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "き",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "進",
+          "pronunciation": "（すす）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "むことも",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "犹豫不决也好 勇往直前也罢",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "五人",
+          "pronunciation": "（ごにん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "選",
+          "pronunciation": "（えら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "んだ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "相信五个人所选择的未来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "信",
+          "pronunciation": "（しん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "じてた",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "絆",
+          "pronunciation": "（きずな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "照",
+          "pronunciation": "（て）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "らすから",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "因为纽带照亮着",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "違",
+          "pronunciation": "（ちが）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "う",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "場所",
+          "pronunciation": "（ばしょ）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "总会因为看法异于他人",
+          "role": "牛込里美",
+          "color": "#FF2A7E"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "てたこと　ずっと",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "後",
+          "pronunciation": "（うし）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ろめたかった",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "而倍感内疚",
+          "role": "牛込里美",
+          "color": "#FF2A7E"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "だけど",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "今",
+          "pronunciation": "（いま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "は",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "言",
+          "pronunciation": "（い）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "えるよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "但现在我可以说出来了",
+          "role": "市谷有咲",
+          "color": "#9A72B1"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の——",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "哪怕未来",
+          "role": "市谷有咲",
+          "color": "#9A72B1"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "景色",
+          "pronunciation": "（けしき）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "変",
+          "pronunciation": "（か）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "わっても",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "风景变幻",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちは　わたしたちなんだし",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "我们依然是我们",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "かけがえない",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "日々",
+          "pronunciation": "（ひび）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "蘇",
+          "pronunciation": "（よみがえ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "る",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "珍贵的时光浮现出脑海",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "（Tremolo\n                        Eyes）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（Tremolo\n                        Eyes）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "新",
+          "pronunciation": "（あたら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "しい",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "旅",
+          "pronunciation": "（たび）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "恐",
+          "pronunciation": "（おそ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "れなくていい",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "别惧怕崭新的旅程",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（Flowers\n                        Bloom）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（Flowers\n                        Bloom）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "出来",
+          "pronunciation": "（でき）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "たって",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "出来",
+          "pronunciation": "（でき）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "なくたって",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "无论成败与否",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "やりたいことをやって",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "生",
+          "pronunciation": "（い）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "きよう",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "都要随心所欲地活下去",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "戸惑",
+          "pronunciation": "（とまど）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "う",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "瞳",
+          "pronunciation": "（ひとみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ちょっぴリ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "怖",
+          "pronunciation": "（こわ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "いな",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "困惑的双眼 有些许可怕",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "それぞれの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "鍵",
+          "pronunciation": "（かぎ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "探",
+          "pronunciation": "（さが）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "し",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "找出每一把钥匙",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "それぞれの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "扉",
+          "pronunciation": "（とびら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "開",
+          "pronunciation": "（あ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ける",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "打开每一扇门",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ゆっくりでいい　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "今",
+          "pronunciation": "（いま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "すぐでもいい",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "慢慢来就好 马上也罢",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミが",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "かった",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "你所向往的未来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "みてた",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "鼓動",
+          "pronunciation": "（こどう）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "守",
+          "pronunciation": "（まも）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "るから",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "总会有梦中的悸动守护着你",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "日",
+          "pronunciation": "（ひ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "落",
+          "pronunciation": "（お）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ちて",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "夜",
+          "pronunciation": "（よる）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "越",
+          "pronunciation": "（こ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "え",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "夕阳西下 渡过黑夜",
+          "role": "市谷有咲",
+          "color": "#9A72B1"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "朝",
+          "pronunciation": "（あさ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "となり",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "",
+          "role": "牛込里美",
+          "color": "#FF2A7E"
+        },
+        {
+          "text": "次",
+          "pronunciation": "（つぎ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "季節",
+          "pronunciation": "（きせつ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "来",
+          "pronunciation": "（く）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "る",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "直至朝阳 ",
+          "role": "市谷有咲",
+          "color": "#9A72B1"
+        },
+        {
+          "text": "下一个季节即将来临",
+          "role": "牛込里美",
+          "color": "#FF2A7E"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つめようよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "愛",
+          "pronunciation": "（あい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "や",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "呐\n                    看着吧 爱与梦想",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "理想",
+          "pronunciation": "（りそう）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "や",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "祈",
+          "pronunciation": "（いの）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "りや",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "自由",
+          "pronunciation": "（じゆう）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "理想与祈祷 以及自由",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "全部",
+          "pronunciation": "（ぜんぶ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "叶",
+          "pronunciation": "（かな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "えよう　いつもキミと",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "一緒",
+          "pronunciation": "（いっしょ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "に",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "全部都会如愿以偿 永远与你同在",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "震",
+          "pronunciation": "（ふる）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "える",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "瞳",
+          "pronunciation": "（ひとみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "真",
+          "pronunciation": "（ま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "っ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "直",
+          "pronunciation": "（す）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ぐ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つめて",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "笔直注视着那颤抖的双眼",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "それぞれの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "はきっと",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "各自的梦想",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "それぞれの",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "道",
+          "pronunciation": "（みち）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "繋",
+          "pronunciation": "（つな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ぐよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "必将连结着各自的道路",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ためらうことも　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "突",
+          "pronunciation": "（つ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "き",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "進",
+          "pronunciation": "（すす）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "むことも",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "犹豫不决也好 勇往直前也罢",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "五人",
+          "pronunciation": "（ごにん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "選",
+          "pronunciation": "（えら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "んだ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "相信五个人所选择的未来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "信",
+          "pronunciation": "（しん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "じてた",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "絆",
+          "pronunciation": "（きずな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "照",
+          "pronunciation": "（て）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "らすから",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "因为纽带照亮着",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "震",
+          "pronunciation": "（ふる）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "える",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "瞳",
+          "pronunciation": "（ひとみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つめて——",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "注视着颤抖的双眼",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "聞",
+          "pronunciation": "（き）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "きたいこと",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "聞",
+          "pronunciation": "（き）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "けず",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "听不见想听到的话",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "胸",
+          "pronunciation": "（むね）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "奥",
+          "pronunciation": "（おく）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "溜",
+          "pronunciation": "（た）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "まり",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "（つづ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "けた",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "不断地在内心深处积攒着",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "だけど",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "今",
+          "pronunciation": "（いま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "は",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "言",
+          "pronunciation": "（い）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "えるよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "但现在我可以说出来了",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "瞳",
+          "pronunciation": "（ひとみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つめて——",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "注视着双眼",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    }
+  ],
+  "stickers": []
+}

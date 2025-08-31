@@ -1,0 +1,485 @@
+{
+  "id": 0,
+  "title": "前へススメ！",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "たとえ どんなに夢が遠くたって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你曾经说过 无论梦想还有多远"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あきらめないとキミは言った",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "也一定不要就这样放弃"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝く朝日に誓ってる「前へススメ!」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着灿烂的朝阳宣誓“朝未来前进”"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミらしく駆けぬけて!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "像你那样一往直前"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "好きで好きでたまらないよ\n                    今すぐ扉あけたいよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "喜欢的心情 怎么也按耐不住 现在就想要去推开那扇大门",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "でも踏みだせないのはなぜ…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但为什么没能付诸行动呢…",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "だけど三つのコードから\n                    キミと一つになれたよね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但从第三个和弦开始 就和你就成为一体了",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もう 夢はみんなのもの\n                    この心ふるわせたい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要让这颗心去感受到 梦想已经是大家共有的了",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星に願いをかけてはしゃいだ\n                    あの夜空は続いていく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "满怀热情向着星星许愿 这璀璨的夜空会一直在那里",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "正直になれそうな自分に\n                    キミが微笑んだ♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "好像变得直率了 你对着这样的自己微笑了",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そうだ\n                    どんなに今がつらくたって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是啊 无论现在有多么艰辛",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何もうまくいかなくたって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算任何事都做不好",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "積み重ねたもの忘れない「前へススメ!」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但请别忘记日积月累下来的东西 朝未来前进！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "全身全霊ただ前進!\n                    一心不乱に精一杯!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "全心全力 勇往直前！ 一心一意 拼尽全力！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "果てしなくても\n                    遠くても!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算前方没有尽头 就算前路还很遥远",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "見渡す限りに揺れる輝きが 待っている場所を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但那一望无际摇曳着的光辉"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢見ている 夢見ている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就在那梦想的彼岸等待着"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの日のこと忘れないよ\n                    背中を押してくれたキミ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你轻轻地推了我一下 告诉我不要忘记那一天",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢がなきゃもう生きられない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "没有梦想的日子已经过不下去了",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "心と心つなげたら\n                    届く気持ちをチューニング♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "把心与心连接起来 将彼此的心情定弦",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほら 夢が響きあった\n                    この感動伝えたい!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你瞧 梦想的声音奏响起来了 想要去传达这份感动",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "過去の全てにとらわれた日々\n                    一人悩むのはやめよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "被过去的种种束缚住 一个人暗自苦恼的日子就到此为止吧",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "やっと見つけた大切なもの\n                    今日も会えるかな?",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天也会与之邂逅么 那个好不容易发现的重要之物",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そうだ\n                    どんなに雨が強くたって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是啊 无论面对多大的暴雨",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どんなに風が強くたって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论经受多强的狂风",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何度も何度もつぶやいた「前へススメ!」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一次又一次 告诉自己 朝未来前进！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日の雨に打たれたって\n                    限界の風が吹いたって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算昨天遭受了冷雨 就算暴风阻挡了脚步",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "果てしなくても\n                    遠くても!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算前方没有尽头 就算前路还很遥远",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "雨があがったら ひろがる世界は",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "到了雨过天晴之时 这个广阔的世界"
+    },
+    {
+      "japanese": [
+        {
+          "text": "星空にも似た あのステージ あのステージ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这个眼前的舞台 就像那璀璨的星空一样"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星に願いをかけてはしゃいだ あの夜空は続いていく\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "满怀热情向着星星许愿 这璀璨的夜空会一直在那里",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "やっと見つけた大切なもの 今日も会えるかな?\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天也会与之邂逅么 那个好不容易发现的重要之物",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "だから\n                    どんなに夢が遠くたって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你曾经说过 无论梦想还有多远",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あきらめないとキミは言った",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "也一定不要就这样放弃",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝く朝日に誓ってる「前へススメ!」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以向着灿烂的朝阳宣誓 朝未来前进",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "右見て 前見て 左見て\n                    目と目を合わせ確かめた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看一眼右边 再看一眼左边 相交的视线告诉自己",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“わたしは一人じゃない”こと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“我不是孤身一人”",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "見渡す限りに揺れる輝きが 待っている場所へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "朝着梦想的彼岸 那一望无际摇曳着的光辉"
+    },
+    {
+      "japanese": [
+        {
+          "text": "向かいながら 向かいながら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "迈步脚步吧 勇往直前吧"
+    }
+  ],
+  "stickers": []
+}

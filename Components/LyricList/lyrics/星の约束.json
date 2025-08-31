@@ -1,0 +1,640 @@
+{
+  "id": 0,
+  "title": "星の約束",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0077DD" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "lalalala...\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "la\n                        la la la...",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "耳を澄ましてみた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如果试着去侧耳静听",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夜空の声は 今でもきっと呼んでる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夜空的声音 直到现在也仍然在呼唤着我",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(――ねえ\n                        聞こえる？)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(呐\n                        能听见吗)",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "辿り\n                    追いかけてた 夢の物語は",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一路追寻至今的 梦想的故事",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まだ終わりそうもないね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "好像还远未迎来终结呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(いつもキミを)感じていた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(一直以来都)感受着你的存在",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(今もキミに)ときめいて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(对此刻的你)感到心跳不已",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "胸焦がした あの頃のままで――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一直怀揣着如同那时的焦躁不安",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星の約束 煌めいて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星辰的约定闪耀着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちに降り注いだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "漫天光芒向着我们缓缓落下",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢みながら走っていた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "怀揣着梦想奔跑着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "繋いた指と指を その先に繋ごう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "用这已然紧握的手 一起去牵起未来吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星の約束 瞬いた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星辰的约定 依然闪烁着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手を伸ばせば届きそうだね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "伸出手去 仿佛就能触及到呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(まだ見えない)未来へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(朝着尚未见过的)未来 ",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ずっとずっと)声あわせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(永永远远)一同高唱",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "続くよ\n                    星の鼓動《STAR BEAT》",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让星之鼓动永远响彻吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "永遠を感じた夜に――。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这仿佛没有尽头的夜晚",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "道に迷ったとき",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不知道该去往何方的时候",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "始まりの歌 口ずさんで 目を閉じる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就哼唱起最初的歌曲 闭上眼睛",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(――ねえ\n                        聞こえた？)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(呐\n                        你听见了吗？)",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「ずっとそのままで」って",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“就这样一直下去”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの頃のあなたに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "对那时的你 ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "声をかけてあげたいな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "真想说出这句话啊",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(キミはいつも)寄り添ってる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(你一直陪伴在)我的身边",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(今もキミは)揺るがずに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(此刻的你也)毫不动摇",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "空見上げた 憧れのままで――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "仰望天空 那份向往未曾改变",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星の約束 巡ってる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星辰的约定 辗转在你我身边",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "広がり続ける世界で",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这愈发广阔的世界中",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "胸の奥で通じあってる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在我们的心灵中相通",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "繋いだ歌と歌は わたしたちの絆",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "连起来的歌与歌 是我们之间的羁绊",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星の約束 交わそうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星辰的约定 来进行交换吧 ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ただ一つの願いだから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为是仅此唯一的心愿",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(きらきらした)明日へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(闪耀着光芒)向着明天",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(どきどきして)飛びこもうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(激动不已地)去跃入其中吧",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "信じた\n                    星の鼓動《STAR BEAT》",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "相信着\n                    星之鼓动 ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "“これから”を感じた夜に――。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这感受到未来的夜晚",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢は終わらないから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为梦想还未结束",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "耳を澄ましてみる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去侧耳倾听吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ねえ......ねえキミ......)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(呐...呐..你啊)\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ねえ......聞こえるかな？)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(呐...能够听见吗)\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星の約束 誓ってる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星辰的约定 就此立下誓言",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "不意に涙がこぼれてた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不经意流下了泪水",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "上手く言えなくてごめんね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "没法好好的说出来 真是抱歉",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "見つめてる 夢みてる 愛し続けている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一直梦想着 寻找着 继续热爱着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星の約束 煌めいて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星辰的约定闪耀着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちに降り注いだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "漫天光芒向着我们缓缓落下",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(まだ見えない)未来へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(朝着尚未见过的)未来 ",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ずっとずっと)声あわせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(永永远远)一同高唱",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "繋ごう\n                    星の鼓動《STAR BEAT》",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "连起来吧 星之鼓动 ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "永遠を感じた夜に――。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这仿佛没有尽头的夜晚",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

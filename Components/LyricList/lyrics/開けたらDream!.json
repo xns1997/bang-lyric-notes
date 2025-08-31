@@ -1,0 +1,819 @@
+{
+  "id": 0,
+  "title": "開けたらDream!",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "ボクを見つけてよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来把我找出来吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Enjoy\n                        playing! Keep on smile!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（尽情玩乐！保持笑容！）",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ボクと遊ぼうよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来和我一起玩吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(こっちを向いて！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（快面朝这边来！）",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "男の子(Hi\n                        Hi Hi)聞こえてる？(Hi\n                        Hi)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "男孩子们(Hi Hi Hi)听见了吗？(Hi Hi)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "女の子(Hi\n                        Hi Hi)気付いてる？(Hi\n                        Hi)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "女孩子们(Hi Hi Hi)发现了吗？(Hi Hi)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「どこにいるの？　ボクたちはぐれてしまったよ」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“到底在哪里呢？我们好像走散了哦”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(迷子のうさぎさん！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（迷路了的兔子先生！）",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「ここにいるよ！　太鼓の音聞こえるでしょう？」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“就在这里哦！能听到太鼓的声音吧？”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(音の鳴るほうへ！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（向着响声走去！）",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢なの？　",
+          "pronunciation": ""
+        },
+        {
+          "text": "現（",
+          "pronunciation": "うつつ"
+        },
+        {
+          "text": "なの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "究竟是梦还是现实？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "嘘みたいな午後に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在像是谎言的午后",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "不思議がぎゅっとぎゅっと詰まってる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不停的收集不可思议",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ヒミツの箱を覗いてみよう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "稍微看一眼秘密的箱子里吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何が見つかる？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "找到什么了？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと出会えるのかな？(Open\n                        the box!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "能和你相遇吗？（打开盒子！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなで幸せの　ネジを巻こ(ぎゅっ)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家一起拧上幸福的螺丝（拧紧）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと　ぎゅっ　ぎゅっ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "再紧一些",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちょっとやそっとのキズならすぐ治るよ(心配ない！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "小小的伤口很快就能愈合（不用担心！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢の",
+          "pronunciation": ""
+        },
+        {
+          "text": "時間（",
+          "pronunciation": "とき"
+        },
+        {
+          "text": "を繋ぎ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "连接梦中的时间",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "男の子(Peace!)女の子(Love!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "男孩子们(Peace!)女孩子们(Love!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "おもちゃと(遊ぼう！)もう一度(Circling!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "和玩具（玩耍吧！）再一次（围圈吧！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミの仲間探そう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去寻找你的伙伴吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミを待ってる場所へ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去等待你的地方吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Hi!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Hi!)",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "男の子(Hi\n                        Hi Hi)元気かな？(Hi\n                        Hi)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "男孩子们(Hi Hi Hi)有元气吗？(Hi Hi)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "女の子(Hi\n                        Hi Hi)夢みてる？(Hi\n                        Hi)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "女孩子们(Hi Hi Hi)有做梦吗？(Hi Hi)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「やっと会えたね　それじゃまず何して遊ぼ？」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“终于遇见你了 那么首先要玩什么呢？”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(よりどりみどりさ)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（随便挑选）",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「おっとその前に！　お礼に一曲プレゼント」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“哦对了在这之前！先献上一份礼物(Present)”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ありがとうのマーチ)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（感谢的行进曲(March)）",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ゲームにブロックに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在玩游戏的方块上",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "お人形　おままごと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "用人偶玩过家家",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほら　夢中で遊んでいたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看吧 忘我的玩下去的话",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつの間にかトモダチ増えてる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不知不觉朋友就会变多哦！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "時間を超えて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在以后的时间里",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミとまた出会えるの？(Romantic)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还能和你相遇吗？（真浪漫）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなで思い出の　ネジを巻こ(ぎゅっ)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家一起拧上回忆的螺丝（拧紧）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと　ぎゅっ　ぎゅっ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "再紧一些",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "空にキラキラお星様のぼるころ(Wonderland)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "当星星升到空中时（仙境）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "その箱を飛びだせ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让那个箱子飞走吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "男の子(Peace!)女の子(Love!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "男孩子们(Peace!)女孩子们(Love!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "無邪気に(遊ぼう)夢みて(Circling!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "天真地（游玩吧）做梦吧（围圈吧！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと叶えたいよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想和你一起实现",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと迎えたいよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想和你一起面对",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Box!)箱を開けてみよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Box!)试试把箱子打开吧",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何が出るかな So fun!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "会出现什么呢 So fun!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Knock!)鍵を開けてみよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Knock!)试试把锁解开吧",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "笑顔見せてよ So good!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "展现你的笑容吧 So good!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰かのものじゃない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不被任何人拥有",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "おもちゃは皆のもの",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "玩具是大家共有的",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思い出ぎゅっとぎゅっと詰まってる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不停的收集回忆",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ヒミツの箱をひっくり返そう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "把秘密的箱子翻过来吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミを見つけた！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "终于找到你了！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ワクワク止まらないよ(Open the box!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "兴奋的心情停不下来（打开盒子！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなで幸せの　ネジを巻こ(ぎゅっ)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家一起拧上幸福的螺丝（拧紧）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと　ぎゅっ　ぎゅっ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "再紧一些",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちょっとやそっとのキズならすぐ治るよ(心配ない！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "小小的伤口很快就能愈合（不用担心！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢の",
+          "pronunciation": ""
+        },
+        {
+          "text": "時間（",
+          "pronunciation": "とき"
+        },
+        {
+          "text": "を繋ぎ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "连接梦中的时间",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "男の子(Peace!)女の子(Love!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "男孩子们(Peace!)女孩子们(Love!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "おもちゃと(遊ぼう！)もう一度(Circling!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "和玩具（玩耍吧！）再一次（围圈吧！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミの仲間探そう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去寻找你的伙伴吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミを待ってる場所へ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去等待你的地方吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ボクの声(Hi\n                        Hi Hi)聞こえてる？(Hi\n                        Hi)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我的声音(Hi Hi Hi)能听见吗？(Hi Hi)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "おもちゃ箱(Hi\n                        Hi Hi)開けたらDream!(Hi\n                        Hi)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "把玩具箱(Hi Hi Hi)打开就有梦想！(Hi Hi)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

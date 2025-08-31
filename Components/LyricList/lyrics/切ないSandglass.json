@@ -1,0 +1,576 @@
+{
+  "id": 0,
+  "title": "切ないSandglass",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "またたく間に　季節は駆ける",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "瞬息之间　四季轮转"
+    },
+    {
+      "japanese": [
+        {
+          "text": "切ない",
+          "pronunciation": ""
+        },
+        {
+          "text": "砂時計（\n",
+          "pronunciation": "sandglass"
+        }
+      ],
+      "chinese": "易逝的流光刻印在悲伤的沙漏中"
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰にも気付かれないままに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但却没人能够察觉到"
+    },
+    {
+      "japanese": [
+        {
+          "text": "落ちてゆく時間",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "时间之砂的徐徐滑落"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "過ぎ去ったら　何が残る？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "时过境迁　所剩何物"
+    },
+    {
+      "japanese": [
+        {
+          "text": "青春はどこへ？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "青春之翼又飞往了何方"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こんな夜は　キミの声が",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如此夜晚　只想听到"
+    },
+    {
+      "japanese": [
+        {
+          "text": "聞きたくて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你的细语声"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "すべて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这一切"
+    },
+    {
+      "japanese": [
+        {
+          "text": "幻めいて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如梦如幻"
+    },
+    {
+      "japanese": [
+        {
+          "text": "終わってしまう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "却又终将消逝"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ものだと知ってもなお",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "尽管这是人尽皆知的自然之理"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ああ　世界は",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "啊　这个世界"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛しく　優しい――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "温柔地映射出爱意"
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣いちゃいそうなほど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使泪光满盈的时刻"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まぶしい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "也是如此地耀眼夺目"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "春に泣いて　夏に決めた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "春天流下的泪水　化为夏日里"
+    },
+    {
+      "japanese": [
+        {
+          "text": "これからのこと――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "勇往直前的决心"
+    },
+    {
+      "japanese": [
+        {
+          "text": "秋に秘めて　冬に知った",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "秋风里撒下的秘密　变作冬雪里"
+    },
+    {
+      "japanese": [
+        {
+          "text": "これまでを――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "满载而归的收获"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "零れ落ちてしまうだけの青い砂",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那星落而散的蓝色砂尘"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝いてる　キラキラと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "熠熠生辉　绚烂缤纷"
+    },
+    {
+      "japanese": [
+        {
+          "text": "煌めいてる　いつまでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论何时都散发着耀眼的光芒"
+    },
+    {
+      "japanese": [
+        {
+          "text": "切なくて――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是透露着些许悲伤"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "空は青く　雲は白いよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "湛蓝天空之上　白云斑驳"
+    },
+    {
+      "japanese": [
+        {
+          "text": "優しい",
+          "pronunciation": ""
+        },
+        {
+          "text": "砂時計（\n",
+          "pronunciation": "sandglass"
+        }
+      ],
+      "chinese": "温柔的沙漏中　岁月之砂安静流过"
+    },
+    {
+      "japanese": [
+        {
+          "text": "掴めないと　わかっていても",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使知道难以握住"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手を伸ばしてみる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "却仍尝试伸出双手"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今のすべて　祈るように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如今的一切　都像在梦中一般"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切にしたい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要努力珍惜"
+    },
+    {
+      "japanese": [
+        {
+          "text": "歌いながら　笑いながら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不管是歌唱还是欢笑的时光"
+    },
+    {
+      "japanese": [
+        {
+          "text": "かみしめる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都想去细细回味"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そうだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是啊"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと一緒に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "正是那些和你一起"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんな一緒に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "和大家一起"
+    },
+    {
+      "japanese": [
+        {
+          "text": "空に手をかざそうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着天空挥手的日子"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ああ　未来は",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "啊　未来就是"
+    },
+    {
+      "japanese": [
+        {
+          "text": "広げた手のひら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "由交织的双手编织而成的天空"
+    },
+    {
+      "japanese": [
+        {
+          "text": "溢れてしまうほど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "投射而出的万丈光芒"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まぶしい！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "耀眼夺目"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "春に出会い　夏に思う",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "春风里的相遇　化为骄阳里"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そのままでいて――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "刻骨铭心的思念"
+    },
+    {
+      "japanese": [
+        {
+          "text": "秋に触れて　冬に願う",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "秋日里的相拥　终成寒风中"
+    },
+    {
+      "japanese": [
+        {
+          "text": "このままで――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "魂牵梦绕的祈愿"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "零れ落ちてしまうだけの青春は",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那四散飘零的青春之日"
+    },
+    {
+      "japanese": [
+        {
+          "text": "背伸びをして　追いかける",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要不惜一切将她寻回"
+    },
+    {
+      "japanese": [
+        {
+          "text": "かけがえないこの季節",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那无可替代的季节"
+    },
+    {
+      "japanese": [
+        {
+          "text": "切なくて…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是透露着些许寂寞"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "春の夢を　夏の空を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "春日的梦想　在夏空中"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まばゆい日々を――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "散发出绚烂的光芒"
+    },
+    {
+      "japanese": [
+        {
+          "text": "秋の恋を　冬の道を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "秋天的爱情　在冬日的小路上"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あるいてる――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "悄然无息地成长"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "零れ落ちてしまうだけの青春は",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那四散飘零的青春之日"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝いてる　キラキラと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "熠熠生辉　绚烂缤纷"
+    },
+    {
+      "japanese": [
+        {
+          "text": "煌めいてる　いつまでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论何时都散发着耀眼的光芒"
+    },
+    {
+      "japanese": [
+        {
+          "text": "切なくて――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是透露着些许悲伤…"
+    }
+  ],
+  "stickers": []
+}

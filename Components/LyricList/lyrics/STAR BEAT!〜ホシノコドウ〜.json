@@ -1,0 +1,434 @@
+{
+  "id": 0,
+  "title": "STAR BEAT!〜ホシノコドウ〜",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "Lalalala Lalalala…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Lalalala Lalalala…"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いくつもの夢を数えても 聞こえないふり続けてきた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算数着多少个梦想 也还是继续装作没听到的样子"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ねえキミ 聞こえる?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（呐 你听到了么？）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "本当はずっと気付いてた 記憶の底 小さな声聞こえる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "实际上一直很在意 能听到在记忆深处的细小的声音"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(その声 聞こえる 聞こえてくるから ねえ)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（能听到那声音 因为可以听到呢）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "星のコドウを そっとつかまえたなら その手でだきしめて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将星星的鼓动轻轻地抓住的话 用那双手抱住"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ もう離さない ずっと離したくない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "呐 已经不会放开了 一直不想放开"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちの STAR BEAT!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们的star beat!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "走ってた いつも走ってた ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在跑着 一直在跑着"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛と勇気を届けたい (あふれる思いで)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要传达爱和勇气（用溢出的想法）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "眠ってた声がいざなった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "沉睡的声音在邀请"
+    },
+    {
+      "japanese": [
+        {
+          "text": "風にゆれるキミの歌 (夢見るココロと)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "随风摇动的你的歌声（和梦见的内心）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "まぶた閉じて あきらめてたこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "闭上眼睛放弃什么的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いま歌って いま奏でて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如今唱的 如今演奏的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日までの日々にサヨナラする",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向直到昨天的日子说再见"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの日から聞こえ続けてる こぎだす舟 さえずる風",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从那天开始一直听得到 开始划的船 鸣出的风"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ねえキミ 聞こえる?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（呐 你听到了么？）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "懐かしい記憶をたぐって 星がめぐり届ける声 聞こえる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "顺着令人怀念的记忆 能够听到星星轮回传递的声音"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(その声 聞こえる 聞こえてくるから ねえ)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（能听到那声音 因为可以听到呢）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミのコドウに そっと歩幅を合わせ 明日を夢みてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着你的鼓动 渐渐地配合步幅 梦想着明天"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ ひとつの気持ち ずっとかかげ進もう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "呐 将同一个心情 一直高举着前进"
+    },
+    {
+      "japanese": [
+        {
+          "text": "声をあわせ STAR BEAT!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "配合着声音 star beat!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "走りだす 今日も走りだす",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "跑出去 今天也跑出去"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛と勇気を届けたい (高なるココロで)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要传递爱和勇气（用高昂的心情）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "眠ってる声が聞こえたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "听到了沉睡的声音的话"
+    },
+    {
+      "japanese": [
+        {
+          "text": "意志と勇気が切なくて (途切れる思いで)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "意志和勇气很难过（用中断的思念）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "まぶた閉じて あきらめてたこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "闭上眼睛放弃什么的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いま笑って いま赦して",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在笑了 现在原谅了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日までの日々にサヨナラする",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向直到昨天的日子说再见"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Lalalala Lalalala…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "遠くひとり 願うだけだった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是在远处一个人许愿"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢のかけら まもること（ねえキミ 聞こえる?）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "保护梦的碎片（呐 你听到了么）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっとひとり 祈るだけだった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一直一个人在祈祷"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと一緒に歌うこと（その声 聞こえる）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "能和你一起唱歌（那声音我听到了）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "走りだす いつか走りだす",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "跑出去 今天也跑出去"
+    },
+    {
+      "japanese": [
+        {
+          "text": "風にゆれるキミの歌（ねえキミ 聞こえる?）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "随风摇动的你的歌声（呐 你听到了么）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "走りだす いつか走りだす",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "跑出去 总有一天会跑出去"
+    },
+    {
+      "japanese": [
+        {
+          "text": "届けたい歌 キミの声（その声 聞こえる）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想传递的歌 你的声音（那声音我听到了）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "指をつなぎ 始まったすべて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "拉着手指开始的一切"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いま歌って いま奏でて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如今唱着 如今演奏着"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日までの日々にサヨナラする",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向直到昨天的日子说再见"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Lalalala Lalalala…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Lalalala Lalalala…"
+    }
+  ],
+  "stickers": []
+}

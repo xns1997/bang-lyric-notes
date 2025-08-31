@@ -1,0 +1,553 @@
+{
+  "id": 0,
+  "title": "夢を撃ち抜く瞬間に！",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0077DD" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "夢　撃ち抜く瞬間に　キミは何を思うの？\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将　梦想射穿的瞬间　你都在想些什么呢？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "lalala\n                        lalala…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "lalala lalala…"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "はしゃぎながら　いつでも追いかけてた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "总是一边嬉闹著　一边互相追赶跑跳著",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほのかに光る夢のかけら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "发出微小光芒的梦想碎片",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ぜんぶ拾い集めて　繋いでみた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "试著把全部给拾齐　拼凑了起来",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなを照らす星になった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "化成了照耀大家的闪亮星星",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "きらめく　思い出たち　抱きしめ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "闪耀无比　的众多回忆　拥入怀中",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "踏みだす　キミの背中　愛おしい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "迈步向前　你那背影　是如此迷人",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "だから――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以说——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰よりも（キミと）いつまでも（一緒に）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我比谁都想(和你)永远永远都(在一起)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今から（みんなで）唄うよ（せーので）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从现在(大家一起)歌唱吧(预备开始)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "これ以上　待てないから――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "已经无法　再继续等待了——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「せーのっ！」\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「预备！」",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "青い空に　Yes!\n                        BanG! Dream!（その夢）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "于青空下 Yes！ BanG！ Dream！(那梦想)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "風に揺れる　勇気のうた（撃ち抜け！）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "风都能撼动　的勇气之歌(给射穿吧！)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "約束したあの場所と　キミを繋いだメロディ\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在约定的那个场所　演奏出你与我相系的旋律"
+    },
+    {
+      "japanese": [
+        {
+          "text": "lalala\n                        lalala…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "lalala lalala…"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "白いキャンバスひろげ　描いてみた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将白色的油画布展开来　开始去描绘",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなの誓い　みんなの夢",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家的誓言　与大家的梦想",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いろんな色や形　バラバラでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "各式各样的色彩与形式　就算零零散散",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まるでひとつの絵になっていた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "也宛如变成一幅绘制的画作般",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "こぼれる　感情たち　拭って",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "满溢而出　众多感情　擦拭掉",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "前向く　みんなのこと誇らしい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向前看　对于大家的事感到骄傲",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "だから――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以说——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "everybody sing（キミと）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "everybody sing(和你)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "everybody play（一緒に）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "everybody play(在一起)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "everybody（まっすぐ）叫ぶよ（今から）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "everybody(笔直地)大声喊叫(从现在)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こんなに　愛している――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是那么如此的　深爱著——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「愛してる！」\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「我爱你！」",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "思いこめて\n                        Yes! BanG! Dream!（その夢）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "注入满满回忆 Yes！ BanG！ Dream！(那梦想)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "解き放とう　無敵のうた（撃ち抜け！）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将所有解放　的无敌之歌(给射穿吧！)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "胸騒ぎが止まらない！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "胸中的悸动停不下来！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢と出会えた日から\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从与梦想相遇的那天开始"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "lalala\n                        lalala…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "lalala lalala…"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あふれる　言葉たちを綴って",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "满溢而出　诸多的话语给点缀",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "戦う　キミの姿　美しい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "战斗　你的模样　如此美丽",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "だから――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以说——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何処までも（キミと）果てまでも（一緒に）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论到何处(与你)直到尽头为止(在一起)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何度も（唄おう）弾けて（飛びだせ！）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无数次(歌唱吧)弹奏出(跳跃飞翔！)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来のドアを開けて――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将未来的大门给开启——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「せーのっ！」\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「预备！」"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢みたなら\n                        Yes! BanG! Dream!（その夢）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看见梦想的话 Yes！ BanG！ Dream！(那梦想)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "続いていく　明日のうた（撃ち抜け！）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将持续下去　的明日之歌(给射穿吧！)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "約束したこの場所へ　キミを届けたメロディ\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在约定的这个场所　演奏出你与我相系的旋律"
+    },
+    {
+      "japanese": [
+        {
+          "text": "lalala\n                        lalala… lalala lalala…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "lalala lalala… lalala lalala…"
+    }
+  ],
+  "stickers": []
+}

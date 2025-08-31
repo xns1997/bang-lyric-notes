@@ -1,0 +1,906 @@
+{
+  "id": 0,
+  "title": "Time Lapse",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "陽",
+          "pronunciation": "ひ"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "落",
+          "pronunciation": "お"
+        },
+        {
+          "text": "ちて　",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌声",
+          "pronunciation": "うたごえ"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        },
+        {
+          "text": "星",
+          "pronunciation": "ほし"
+        },
+        {
+          "text": "となり",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夕阳西下 歌声化作星光"
+    },
+    {
+      "japanese": [
+        {
+          "text": "流",
+          "pronunciation": "なが"
+        },
+        {
+          "text": "れだす Time Lapse",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如同那缓慢流逝的慢镜头一般"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そう　",
+          "pronunciation": ""
+        },
+        {
+          "text": "感",
+          "pronunciation": "かん"
+        },
+        {
+          "text": "じ",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "つづ"
+        },
+        {
+          "text": "ける",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "用心去感受吧"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "oh oh…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "oh oh..."
+    },
+    {
+      "japanese": [
+        {
+          "text": "“",
+          "pronunciation": ""
+        },
+        {
+          "text": "止",
+          "pronunciation": "と"
+        },
+        {
+          "text": "まれ”のサインが",
+          "pronunciation": ""
+        },
+        {
+          "text": "焦",
+          "pronunciation": "じ"
+        },
+        {
+          "text": "れったい　",
+          "pronunciation": ""
+        },
+        {
+          "text": "焦",
+          "pronunciation": "じ"
+        },
+        {
+          "text": "れったい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "停止的标志 令人焦躁"
+    },
+    {
+      "japanese": [
+        {
+          "text": "感情",
+          "pronunciation": "かんじょう"
+        },
+        {
+          "text": "のスピードが",
+          "pronunciation": ""
+        },
+        {
+          "text": "加熱",
+          "pronunciation": "かねつ"
+        },
+        {
+          "text": "する　",
+          "pronunciation": ""
+        },
+        {
+          "text": "加熱",
+          "pronunciation": "かねつ"
+        },
+        {
+          "text": "する",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "情感的速度 不断升温"
+    },
+    {
+      "japanese": [
+        {
+          "text": "このへんで",
+          "pronunciation": ""
+        },
+        {
+          "text": "小休止",
+          "pronunciation": "しょうきゅうし"
+        },
+        {
+          "text": "かな？　そんな",
+          "pronunciation": ""
+        },
+        {
+          "text": "暇",
+          "pronunciation": "ひま"
+        },
+        {
+          "text": "ないと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是否在这稍微休息一下？ 没有这个时间了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢見",
+          "pronunciation": "ゆめみ"
+        },
+        {
+          "text": "るハートが",
+          "pronunciation": ""
+        },
+        {
+          "text": "加速",
+          "pronunciation": "かそく"
+        },
+        {
+          "text": "する　",
+          "pronunciation": ""
+        },
+        {
+          "text": "加速",
+          "pronunciation": "かそく"
+        },
+        {
+          "text": "する",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "追逐梦想的心跳 不断加速"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "oh oh…Time Lapse Starry Sky",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "oh oh…慢镜头里的星空"
+    },
+    {
+      "japanese": [
+        {
+          "text": "星",
+          "pronunciation": "ほし"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        },
+        {
+          "text": "回",
+          "pronunciation": "まわ"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "つづ"
+        },
+        {
+          "text": "けてる　キミも",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "み"
+        },
+        {
+          "text": "たの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你也看到了吧 那回转不息的群星"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "微速度",
+          "pronunciation": "びそくど"
+        },
+        {
+          "text": "のエモーション　",
+          "pronunciation": ""
+        },
+        {
+          "text": "追",
+          "pronunciation": "お"
+        },
+        {
+          "text": "いかけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "追逐着慢镜头下的情感"
+    },
+    {
+      "japanese": [
+        {
+          "text": "覚悟",
+          "pronunciation": "かくご"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "物語",
+          "pronunciation": "ものがたり"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "重",
+          "pronunciation": "かさ"
+        },
+        {
+          "text": "ねて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "充满决意的故事交织演绎"
+    },
+    {
+      "japanese": [
+        {
+          "text": "歌声",
+          "pronunciation": "うたごえ"
+        },
+        {
+          "text": "とトキメキが",
+          "pronunciation": ""
+        },
+        {
+          "text": "響",
+          "pronunciation": "ひび"
+        },
+        {
+          "text": "きあい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "歌声与心跳交相奏响"
+    },
+    {
+      "japanese": [
+        {
+          "text": "溢",
+          "pronunciation": "あふ"
+        },
+        {
+          "text": "れだす Time Lapse",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "以无法阻挡之势"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もう",
+          "pronunciation": ""
+        },
+        {
+          "text": "抑",
+          "pronunciation": "おさ"
+        },
+        {
+          "text": "えきれない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从慢镜头中满溢而出"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "oh oh…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "oh oh…"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢見",
+          "pronunciation": "ゆめみ"
+        },
+        {
+          "text": "る",
+          "pronunciation": ""
+        },
+        {
+          "text": "私",
+          "pronunciation": "わたし"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "止",
+          "pronunciation": "と"
+        },
+        {
+          "text": "めないで　",
+          "pronunciation": ""
+        },
+        {
+          "text": "止",
+          "pronunciation": "と"
+        },
+        {
+          "text": "めないで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "比起阻止我追梦的步伐"
+    },
+    {
+      "japanese": [
+        {
+          "text": "それより",
+          "pronunciation": ""
+        },
+        {
+          "text": "私",
+          "pronunciation": "わたし"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "付",
+          "pronunciation": "つ"
+        },
+        {
+          "text": "いてきて　",
+          "pronunciation": ""
+        },
+        {
+          "text": "付",
+          "pronunciation": "つ"
+        },
+        {
+          "text": "いてきて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "倒不如跟上我向前奔跑"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ここらへんでいいんでしょ？　そんなことないの",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "努力到这里就差不多了吧？才不是这样的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あきらめる",
+          "pronunciation": ""
+        },
+        {
+          "text": "私",
+          "pronunciation": "わたし"
+        },
+        {
+          "text": "をあきらめて！　あきらめて！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与轻易放弃的自己告别吧！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "oh oh…Time Lapse Memories",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "oh oh…慢镜头下的回忆"
+    },
+    {
+      "japanese": [
+        {
+          "text": "時",
+          "pronunciation": "とき"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        },
+        {
+          "text": "走",
+          "pronunciation": "はし"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "つづ"
+        },
+        {
+          "text": "けてる　",
+          "pronunciation": ""
+        },
+        {
+          "text": "感",
+          "pronunciation": "かん"
+        },
+        {
+          "text": "じるでしょ？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你也感受到了吧 那奔腾不息的时间"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "微",
+          "pronunciation": "び"
+        },
+        {
+          "text": "速度",
+          "pronunciation": "そくど"
+        },
+        {
+          "text": "でつかまえた",
+          "pronunciation": ""
+        },
+        {
+          "text": "情熱",
+          "pronunciation": "じょうねつ"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "慢镜头下捕捉到的热情"
+    },
+    {
+      "japanese": [
+        {
+          "text": "繋",
+          "pronunciation": "つな"
+        },
+        {
+          "text": "げた",
+          "pronunciation": ""
+        },
+        {
+          "text": "物語",
+          "pronunciation": "ものがたり"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        },
+        {
+          "text": "魅",
+          "pronunciation": "み"
+        },
+        {
+          "text": "せてよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "被交织的故事所吸引"
+    },
+    {
+      "japanese": [
+        {
+          "text": "光",
+          "pronunciation": "ひかり"
+        },
+        {
+          "text": "射",
+          "pronunciation": "さ"
+        },
+        {
+          "text": "し　",
+          "pronunciation": ""
+        },
+        {
+          "text": "花",
+          "pronunciation": "はな"
+        },
+        {
+          "text": "開",
+          "pronunciation": "ひら"
+        },
+        {
+          "text": "き　",
+          "pronunciation": ""
+        },
+        {
+          "text": "走",
+          "pronunciation": "はし"
+        },
+        {
+          "text": "りだす",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在阳光与花海中奔跑吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "めくるめく Time Lapse",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在花样年华中绽放青春"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もう",
+          "pronunciation": ""
+        },
+        {
+          "text": "留",
+          "pronunciation": "と"
+        },
+        {
+          "text": "めきれない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "已经不能止步不前"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "oh oh…Time Lapse Starry Sky",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "oh oh…慢镜头里的星空"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "ゆめ"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        },
+        {
+          "text": "溢",
+          "pronunciation": "あふ"
+        },
+        {
+          "text": "れ",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "つづ"
+        },
+        {
+          "text": "けてる　キミも",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "み"
+        },
+        {
+          "text": "たの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你也看到了吧 那满溢而出的梦想"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "微速度",
+          "pronunciation": "びそくど"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        },
+        {
+          "text": "追",
+          "pronunciation": "お"
+        },
+        {
+          "text": "いかけた",
+          "pronunciation": ""
+        },
+        {
+          "text": "光脈",
+          "pronunciation": "こうみゃく"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "慢镜头追逐的光线中"
+    },
+    {
+      "japanese": [
+        {
+          "text": "五人",
+          "pronunciation": "ごにん"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "物語",
+          "pronunciation": "ものがたり"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "重",
+          "pronunciation": "かさ"
+        },
+        {
+          "text": "ねて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "五人的故事互相交织"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷",
+          "pronunciation": "まよ"
+        },
+        {
+          "text": "わずに　",
+          "pronunciation": ""
+        },
+        {
+          "text": "止",
+          "pronunciation": "と"
+        },
+        {
+          "text": "まらずに　どこまでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论到达何处 不再迷茫 不再踌躇"
+    },
+    {
+      "japanese": [
+        {
+          "text": "巡",
+          "pronunciation": "めぐ"
+        },
+        {
+          "text": "りゆく Time Lapse",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为谁也无法阻止"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もう",
+          "pronunciation": ""
+        },
+        {
+          "text": "制",
+          "pronunciation": "せい"
+        },
+        {
+          "text": "しきれない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "时间长河滚滚流动"
+    },
+    {
+      "japanese": [
+        {
+          "text": "oh oh…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "oh oh…"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "陽",
+          "pronunciation": "ひ"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "落",
+          "pronunciation": "お"
+        },
+        {
+          "text": "ちて　",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌声",
+          "pronunciation": "うたごえ"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        },
+        {
+          "text": "星",
+          "pronunciation": "ほし"
+        },
+        {
+          "text": "となり",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夕阳西下 歌声化作星光"
+    },
+    {
+      "japanese": [
+        {
+          "text": "流",
+          "pronunciation": "なが"
+        },
+        {
+          "text": "れだす Time Lapse",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如同那缓慢流逝的慢镜头一般"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そう　",
+          "pronunciation": ""
+        },
+        {
+          "text": "感",
+          "pronunciation": "かん"
+        },
+        {
+          "text": "じ",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "つづ"
+        },
+        {
+          "text": "ける",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "用心去感受吧"
+    }
+  ],
+  "stickers": []
+}

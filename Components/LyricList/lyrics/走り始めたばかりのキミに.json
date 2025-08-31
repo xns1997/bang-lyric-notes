@@ -1,0 +1,390 @@
+{
+  "id": 0,
+  "title": "走り始めたばかりのキミに",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "果てしなく続くこの道に ひとつだけ 決めたことがある━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这条无尽延伸没有尽头的道路上仅有一件事绝不退让",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来 変えたいのなら  今を変えればいいだけど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如果想要去改变未来的话 那只要从现在开始改变就行了",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミは歌うように言うけれど 踏みだせなかったね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "尽管你就像在轻松的哼着歌词一样 但却没能跨出第一步吧",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつかあの",
+          "pronunciation": ""
+        },
+        {
+          "text": "場所",
+          "pronunciation": "ステージ"
+        },
+        {
+          "text": "に キミとなら立てる気がする",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我一直觉得，如果是你的话 总有一天能站上那个\n地方（\n）\n",
+      "role": "花园多惠",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ひとみの奥の強い光に今 思いがあふれだす",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在瞳孔中闪烁的光芒 正涌出无尽的思绪",
+      "role": "花园多惠",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日に向かって歌う\n                    my song",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "朝着未来尽情歌唱 my song",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "負けないでとささやく\n                    your heart",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "呢喃着绝不能放弃 your heart",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こぼれおちた夢のひとしずくが",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "散落的梦想的残片",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "\"終わらない\"と告げている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "传达着“绝不能就这样结束”",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "めくるめく季節ぬけだして\n                    泣きじゃくるキミを見つめてた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "度过光辉耀眼的季节 注视着正在痛哭流泪的你",
+      "role": "全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今はまだ届かなくたって\n                    終わらない",
+          "pronunciation": ""
+        },
+        {
+          "text": "音楽（",
+          "pronunciation": "キズナ"
+        },
+        {
+          "text": " 奏でよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算现在还没能传达到 但让我们奏响那永不结束的\n音乐（\n）\n吧",
+      "role": "全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "走り始めたばかりのキミに――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "致刚刚开始奔跑的你",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何かを失っても\n                    何かを得たいと願った",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "祈愿着就算失去了什么 也能相应的得到些什么",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "涙を拭いたその瞬間に\n                    ただ夢だけ見つめてた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在拭去眼泪的瞬间 映现出的只有梦想",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "風に向かって叫ぶ\n                    my song",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "迎着风尽情呼喊 my song",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "忘れないと誓った\n                    your heart",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "发誓着绝不能忘记 your heart",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちの五線譜をひらいて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "敞开的五线谱上的音符",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "\"止まらない\"と書いてみる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "描绘着“绝不能就这样停下”",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "めくるめく季節ぬけだして\n                    泣きじゃくるキミを見つめてた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "度过光辉耀眼的季节 注视着正在痛哭流泪的你",
+      "role": "全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今はまだ届かなくたって\n                    止まらない",
+          "pronunciation": ""
+        },
+        {
+          "text": "音楽（",
+          "pronunciation": "キズナ"
+        },
+        {
+          "text": " 奏でてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算现在还没能传达到 但让我们奏响那永不停歇的\n音乐（\n）\n吧",
+      "role": "全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "走り始めたばかりのキミに━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "致刚刚开始奔跑的你",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "果てしなく続くこの道に ひとつだけ 決めたことがある",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这条无尽延伸没有尽头的道路上 仅有一件事绝不退让",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "果てのない道にひるんでも ひとつだけ 決めたことがある",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算再怎么畏惧这条看不见尽头的道路 仅有一件事绝不退让",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "追いかける 信じ続けてる\n                    誓ってる 信じ続けてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "相信着我们将不断追赶 还相信着我们的誓言么",
+      "role": "全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "終わらない 信じ続けてる\n                    止まらない",
+          "pronunciation": ""
+        },
+        {
+          "text": "音楽（",
+          "pronunciation": "キズナ"
+        },
+        {
+          "text": " 奏でてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "相信着我们还没到终点 让我们奏响这永不停歇的\n音乐（\n）\n吧",
+      "role": "全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "走り始めたばかりのキミに━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "致刚刚开始奔跑的你",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

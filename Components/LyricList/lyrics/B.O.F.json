@@ -1,0 +1,426 @@
+{
+  "id": 0,
+  "title": "B.O.F",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "二人わけあう Life and\n                    Soul",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "共享着生活与灵魂的两人\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢あつめて今\n                    立ちあがる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "此刻汇集了梦想挺身而出！\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Believe\n                    Our Future!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "坚信属于我们的未来！\n",
+      "role": "户山香澄、花园多惠",
+      "color": "transparent"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "心と心つなぐ絆━━\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "联系着心与心的羁绊\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どうしたら生まれるんだろう？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "要怎么做才能产生呢？\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ケンカばかりしていた日々に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "于争吵不断的日子里\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミは悩んでいたけれど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你如此烦恼着",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢見るとき\n                    人は強くなれるんだね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "拥有梦想的时候人总能变得坚强呢",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ぶつかるたび\n                    わかりあっていくね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "下次产生摩抆时就互相理解对方吧",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミを守ったPride and\n                    Dream",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "守护着你的自尊与梦想\n",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの約束忘れない\n                    二人は誓う",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "两人誓言不会忘记那个约定\n",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ただひとつの未来を切り開くよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我们开创那独一无二的未来\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "立ち止まらず そう\n                    振り向かず",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要停下脚步没错 不要回头\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Believe\n                    Our Future!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "坚信属于我们的未来！\n",
+      "role": "户山香澄、花园多惠",
+      "color": "transparent"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "太陽みたいな情熱が\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如太阳般炽热的情感\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手を焼く相棒と出会った",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "遇见难以应付的伙伴\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大人はみんな\n                    秩序守れと言うけれど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大人们都说要遵守秩序\n",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この世界のルール\n                    決めたのは誰なの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "可决定这世界规则的人又是谁呢？",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミが向かったFinal\n                    Phase",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着最后前进的你\n",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この世界が仕組まれたものだとしても どん！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "纵然这个世界的运转已被安排妥当\n咚！",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手に入れたい未来を切り開くよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我们开创想要抓住的未来\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢あつめて今\n                    立ちあがる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "此刻汇集了梦想挺身而出！\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Believe\n                    and Fight!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "坚信并且战斗！\n",
+      "role": "户山香澄、花园多惠",
+      "color": "transparent"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Dreamers!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "怀有梦想之人！",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Go\n                    Fighting!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "奋斗吧！",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Shoot It!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夺下目标！",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっとMiracle!\n                    ドキドキさせて！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "再多一点奇迹！使我心动不已！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "二人わけあう Life and\n                    Soul",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "共享着生活与灵魂的两人\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手に入れたい 最高の瞬間\n                    いつか━━",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要抓住的最棒的瞬间终将到来",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミを守ったPride and\n                    Dream",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "守护着你的自尊与梦想\n",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの約束忘れない\n                    二人は誓う",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "两人誓言不会忘记那个约定\n",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ただひとつの未来を切り開くよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我们开创那独一无二的未来\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "立ち止まらず そう\n                    振り向かず",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要停下脚步没错 不要回头\n",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Believe\n                    Our Future!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "坚信属于我们的未来！\n",
+      "role": "户山香澄、花园多惠",
+      "color": "transparent"
+    }
+  ],
+  "stickers": []
+}

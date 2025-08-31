@@ -1,0 +1,1098 @@
+{
+  "id": 0,
+  "title": "ぽっぴん’しゃっふる",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "POPPING！ PAPPING！ もっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "熱",
+          "pronunciation": "（あつ）"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPPING！PAPPING！ 更加火热"
+    },
+    {
+      "japanese": [
+        {
+          "text": "踊",
+          "pronunciation": "（おど）"
+        },
+        {
+          "text": "れないのは キミだけじゃない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不会跳舞的不仅是你"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "がちなだけだよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是爱做梦而已"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "おきたら",
+          "pronunciation": ""
+        },
+        {
+          "text": "月曜",
+          "pronunciation": "（げつよう）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "朝",
+          "pronunciation": "（あさ）"
+        },
+        {
+          "text": " きがえて",
+          "pronunciation": ""
+        },
+        {
+          "text": "学校",
+          "pronunciation": "（がっこう）"
+        }
+      ],
+      "chinese": "一睁眼就是周一 穿上衣服去学校"
+    },
+    {
+      "japanese": [
+        {
+          "text": "駅",
+          "pronunciation": "（えき）"
+        },
+        {
+          "text": "でおりたみんなと ",
+          "pronunciation": ""
+        },
+        {
+          "text": "金曜",
+          "pronunciation": "（きんよう）"
+        },
+        {
+          "text": "のつづき",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "和下了车的大家 继续中断了的星期五"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "CLAPPING！ CLAPPING！ その",
+          "pronunciation": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "（て）"
+        },
+        {
+          "text": "をあげて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "CLAPPING！ CLAPPING！ 高抬双手"
+    },
+    {
+      "japanese": [
+        {
+          "text": "JUMPING！ STEPPING！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "乗",
+          "pronunciation": "（の）"
+        },
+        {
+          "text": "りおくれないで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "JUMPING！ STEPPING！ 别晚了班车"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "５人",
+          "pronunciation": "（ごにん）"
+        },
+        {
+          "text": "そろって POPPING！ PAPPING！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "5人一起 POPPING！ PAPPING！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "３",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "つならべた",
+          "pronunciation": ""
+        },
+        {
+          "text": "♪",
+          "pronunciation": "（おんぷ）"
+        },
+        {
+          "text": "でハネちゃえ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "三个串在一起的音符 乐动起来！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "踊",
+          "pronunciation": "（おど）"
+        },
+        {
+          "text": "りつづけたらキミが",
+          "pronunciation": ""
+        },
+        {
+          "text": "笑",
+          "pronunciation": "（わら）"
+        },
+        {
+          "text": "った。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们跳一跳 你就开始笑"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "次",
+          "pronunciation": "（つぎ）"
+        },
+        {
+          "text": "のやすみ",
+          "pronunciation": ""
+        },
+        {
+          "text": "時間",
+          "pronunciation": "（じかん）"
+        },
+        {
+          "text": "に ステップもっとホップきっとアタック！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在休息时间 比起节奏更多跳跃一定很强劲！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "教室",
+          "pronunciation": "（きょうしつ）"
+        },
+        {
+          "text": "をでて ",
+          "pronunciation": ""
+        },
+        {
+          "text": "廊下",
+          "pronunciation": "（ろうか）"
+        },
+        {
+          "text": "をぬけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "冲出教室 穿过走廊"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きみの",
+          "pronunciation": ""
+        },
+        {
+          "text": "手前",
+          "pronunciation": "（てめえ）"
+        },
+        {
+          "text": "で ストップそっとタッチやっぱアタック！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在你的面前停下 悄悄地拨动琴弦果然还是强劲地拨！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "月曜",
+          "pronunciation": "（げつよう）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "朝",
+          "pronunciation": "（あさ）"
+        },
+        {
+          "text": "は ",
+          "pronunciation": ""
+        },
+        {
+          "text": "金曜日",
+          "pronunciation": "（きんようび）"
+        },
+        {
+          "text": "のつづき",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星期一的早上是星期五的继续"
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPPING DANCE！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "追",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "いかけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPPING DANCE!追赶着"
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPPING GO！ いつまでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPPING GO!不管到什么时候"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "待",
+          "pronunciation": "（ま）"
+        },
+        {
+          "text": "って！ だって！ ちょっと！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "聞",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "いて！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "等下！ 因为！ 稍微！ 听一下！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "踊",
+          "pronunciation": "（おど）"
+        },
+        {
+          "text": "れないのは キミだけじゃない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不会跳舞的不仅是你"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "がちなだけだよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是爱做梦而已"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "午後",
+          "pronunciation": "（ごご）"
+        },
+        {
+          "text": "のやすみ",
+          "pronunciation": ""
+        },
+        {
+          "text": "時間",
+          "pronunciation": "（じかん）"
+        },
+        {
+          "text": "には ",
+          "pronunciation": ""
+        },
+        {
+          "text": "屋上",
+          "pronunciation": "（おくじょう）"
+        },
+        {
+          "text": "にいこう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "下午的休息时间去屋顶吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だれにもバレないように そのドアをあけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要被任何人察觉 悄悄地打开那扇门"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "CLAPPING！ CLAPPING！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "待",
+          "pronunciation": "（ま）"
+        },
+        {
+          "text": "ちきれないよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "CLAPPING！ CLAPPING！ 等不下去了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "JUMPING！ STEPPING！ リズム",
+          "pronunciation": ""
+        },
+        {
+          "text": "追",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "いかけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "JUMPING！ STEPPING！ 跟上节奏"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "♪",
+          "pronunciation": "（おたまじゃくし）"
+        },
+        {
+          "text": "が POPPING！ PAPPING！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（音符）在 POPPING！ PAPPING！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "３",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "つ",
+          "pronunciation": ""
+        },
+        {
+          "text": "並",
+          "pronunciation": "（なら）"
+        },
+        {
+          "text": "んでハネてる ハネてる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "三个串在一起 乐动！乐动！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "踊",
+          "pronunciation": "（おど）"
+        },
+        {
+          "text": "りつづけたらシャッフル",
+          "pronunciation": ""
+        },
+        {
+          "text": "日和",
+          "pronunciation": "（ひより）"
+        },
+        {
+          "text": "。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "跳着跳着就化为了适合shuffle的天气"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "空",
+          "pronunciation": "（そら）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "一番",
+          "pronunciation": "（いちばん）"
+        },
+        {
+          "text": "ちかく だまってもっとラッシュきっとアタック！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "天空的最近旁 小声加快果然还是很强劲！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "風",
+          "pronunciation": "（かぜ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "感",
+          "pronunciation": "（かん）"
+        },
+        {
+          "text": "じて ",
+          "pronunciation": ""
+        },
+        {
+          "text": "髪",
+          "pronunciation": "（かみ）"
+        },
+        {
+          "text": "をほどいて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "感受着风 解开头发"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きみに",
+          "pronunciation": ""
+        },
+        {
+          "text": "伝",
+          "pronunciation": "（つた）"
+        },
+        {
+          "text": "える かまってダッシュやっぱちょっとストップ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "传达给你 调戏逃跑果然还是停下来"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あのわた",
+          "pronunciation": ""
+        },
+        {
+          "text": "菓子",
+          "pronunciation": "（がし）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "追",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "いかけてみたい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想追赶那个棉花糖"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(POPPING DANCE！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "追",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "いかけて PAPPING GO！ どこまでも)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（POPPING DANCE！追赶着 PAPPING GO！无论何处)\n"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "待",
+          "pronunciation": "（ま）"
+        },
+        {
+          "text": "って！ だって！ ずっと！ ここで！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "等下！ 因为！ 一直！ 在这里！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "タテ ヨコ ナナメ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "（て）"
+        },
+        {
+          "text": "をのばしたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "竖着的 横着的 斜着的 伸出手的话"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どんな",
+          "pronunciation": ""
+        },
+        {
+          "text": "景色",
+          "pronunciation": "（けしき）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "えるの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "会看到怎样的景色？"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "５",
+          "pronunciation": "（いつ）"
+        },
+        {
+          "text": "つの",
+          "pronunciation": ""
+        },
+        {
+          "text": "音",
+          "pronunciation": "（おと）"
+        },
+        {
+          "text": "が POPPING！ PAPPING！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "五个音符 POPPING！ PAPPING！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "♪",
+          "pronunciation": "（おたまじゃくし）"
+        },
+        {
+          "text": "がハネてる ハネてる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(音符)在 乐动！乐动！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "踊",
+          "pronunciation": "（おど）"
+        },
+        {
+          "text": "りつづけたらキミが",
+          "pronunciation": ""
+        },
+        {
+          "text": "笑",
+          "pronunciation": "（わら）"
+        },
+        {
+          "text": "った。",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们跳一跳 你就开始笑"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "鐘",
+          "pronunciation": "（かね）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "鳴",
+          "pronunciation": "（な）"
+        },
+        {
+          "text": "りだす",
+          "pronunciation": ""
+        },
+        {
+          "text": "前",
+          "pronunciation": "（まえ）"
+        },
+        {
+          "text": "に ステップもっとホップきっとアタック！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在铃声响起之前 比起节奏更多跳跃一定很强劲！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "校舎",
+          "pronunciation": "（こうしゃ）"
+        },
+        {
+          "text": "からでて ",
+          "pronunciation": ""
+        },
+        {
+          "text": "校庭",
+          "pronunciation": "（こうてい）"
+        },
+        {
+          "text": "ぬけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "冲出教学楼 穿过校园"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きみの",
+          "pronunciation": ""
+        },
+        {
+          "text": "手前",
+          "pronunciation": "（てまえ）"
+        },
+        {
+          "text": "で ストップそっとタッチやっぱアタック！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在你的面前停下 悄悄地拨动琴弦果然还是强劲地拨！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "終",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "わらない",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "へ",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "（つづ）"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不会结束的歌一直响到明天"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(POPPING DANCE！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "終",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "わらない PAPPING GO！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "へと)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(POPPING DANCE！ 不会结束 PAPPING GO！ 迈向明天)\n"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "一番",
+          "pronunciation": "（いちばん）"
+        },
+        {
+          "text": "近",
+          "pronunciation": "（ちか）"
+        },
+        {
+          "text": "く だまってもっとラッシュきっとアタック！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在梦想的最近旁 小声加快果然还是很强劲！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夕陽",
+          "pronunciation": "（ゆうひ）"
+        },
+        {
+          "text": "がのばす",
+          "pronunciation": ""
+        },
+        {
+          "text": "影",
+          "pronunciation": "（かげ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "つめて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "凝视着被夕阳拉长的影子"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きみに伝",
+          "pronunciation": ""
+        },
+        {
+          "text": "",
+          "pronunciation": "（）"
+        },
+        {
+          "text": "える かまってダッシュやっぱちょっとストップ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "传达给你 调戏逃跑果然还是停下来"
+    },
+    {
+      "japanese": [
+        {
+          "text": "終",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "わらない",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "へ",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "（つづ）"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不会结束的歌一直响到明天"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(POPPING DANCE！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "終",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "わらない PAPPING GO！ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "へと)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(POPPING DANCE！ 不会结束 PAPPING GO！ 迈向明天)\n"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "待",
+          "pronunciation": "（ま）"
+        },
+        {
+          "text": "って！ だって！ ずっと！ ここで！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "等下！ 因为！ 一直！ 在这里！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "タテ ヨコ ナナメ ",
+          "pronunciation": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "（て）"
+        },
+        {
+          "text": "をのばしたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "竖着的 横着的 斜着的 伸出手的话"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どんな",
+          "pronunciation": ""
+        },
+        {
+          "text": "景色",
+          "pronunciation": "（けしき）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "えるの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "会看到怎样的景色？"
+    }
+  ],
+  "stickers": []
+}

@@ -1,0 +1,426 @@
+{
+  "id": 0,
+  "title": "勇気Limit！",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "さあ　さあ　さあ　さあ　さあ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来吧 来吧\n                    来吧\n                    来吧\n                    来吧\n",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どきどきLimitわくわくLimitきらきらLimit\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "心动不已Limit\n                        激动难耐Limit 闪闪发光Limit",
+      "role": "除香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "どうして勇気がでない？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为什么没法鼓起勇气呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "足がすくんじゃったときは（ゆっくり深呼吸）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为害怕而不敢迈出脚步的时候\n                (就冷静下来深呼吸)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "言葉よりピュアな言霊　お腹から絞りだそう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "超越语言本身的神秘力量\n                    让我仿佛说不出话来",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "（Tell\n                        Me Why）時間はLimited",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Tell\n                        Me Why) 时间是有限的",
+      "role": "花园多惠&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "（Tell\n                        Me More）キミの限界はこんなもの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Tell\n                        Me More) 你的极限就到此为止了吗?",
+      "role": "花园多惠&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "恥ずかしがらずに（上手にできるかな？）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要害羞\n                    (能顺利地说出来吗?)",
+      "role": "花园多惠&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "きみの優しさや努力を　みんなわかっているんだよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你的温柔还有付出的努力\n                    大家都已经看在眼里了哦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日　青く晴れた空の下で",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "明天\n                    在湛蓝的晴空下",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（みんなに聞かせてね）夢の続きを！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(让大家听到吧)\n                    这梦想的后续!",
+      "role": "花园多惠&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "楽しさのLimit外しちゃおうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快乐的界限\n                    将它打破吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "頑張るだけじゃない（笑顔で頑張りたいよ）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不只是拼命而已\n                (想笑着去努力啊)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "勇気Limit飛びこえちゃおうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "勇气的界限\n                    将其跨越吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "マイクはそこにあるよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "话筒就在那里哦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほら\n                    大切な人たちに（届きますように）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来吧 向重要的人们\n                (为了能够传达到)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "声張っていこうよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "鼓起勇气大声地说出来吧!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "可愛さLimit元気のLimit優しさLimit\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "可爱的Limit\n                        活力的Limit 温柔的Limit",
+      "role": "除香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "嬉しさUnlimited",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快乐是无限的",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "はみ出しちゃったこの気持ち（何だってできちゃう）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这份流露出的心情\n                (感觉让人无所不能)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大好きなことばっかりを始めよう　キミと今すぐ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "开始我们最喜欢的事吧 与你一起\n                    就在此刻",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "もしも明日　雨が降ってきても",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使明天会下起大雨",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（みんなで手を繋いで）虹を架けよう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(只要大家牵起手来) 就能架起彩虹!",
+      "role": "花园多惠&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大好きLimit！外しちゃう？飛びこえちゃおうよ\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "最喜欢的Limit!\n                要打破吗?\n                        去跨越它吧",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛しさLimit！（Come on!\n                Come on! Come on!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "惹人怜爱Limit!\n                (Come on! Come on! Come\n                    on!)",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だってみんな大好き！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为最喜欢大家了!\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "楽しさのLimit　外しちゃおうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快乐的界限\n                    将它打破吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつも見ているよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "会一直注视着你的哦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（今だって見ているから）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(即使现在也在一直看着)\n",
+      "role": "除香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "勇気Limit飛びこえちゃおうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "勇气的界限\n                    将其跨越吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "マイクは受け取ったよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "已经接下了这话筒哦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "頑張りすぎて疲れたら（チヨコレイトで）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如果努力过头累了的话\n                (就来点巧克力)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一休みしようよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "稍微休息一下吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "さあ　さあ　さあ　さあ　さあ　Let's\n                        Sing！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来吧 来吧\n                    来吧\n                    来吧\n                    来吧\n                        Let's Sing！",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    }
+  ],
+  "stickers": []
+}

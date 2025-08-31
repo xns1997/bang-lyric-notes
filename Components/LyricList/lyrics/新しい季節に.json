@@ -1,0 +1,364 @@
+{
+  "id": 0,
+  "title": "新しい季節に",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "ねえ　キミの抱く不安や　キミの寂しさに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "呐 你心中的不安\n                    你心中的那些落寞",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたし気付けているのかな？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我是否有注意到呢?",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "忙しない季節は　なんだか切ないね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这忙碌的季节\n                    不知为何让人感伤呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "新しい道みつけて　前だけ見てるのに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使明知找到了新的道路\n                    就只需一心向前",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "無邪気に変わっていく景色\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "面对这无情变换的风景\n",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミは何感じているの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你的心里又在想些什么？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "歩く速度はそれぞれで　声は遠く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "用各自不同的步速走着\n                    声音渐行渐远",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ　喜びも辛さも　揺れてる気持ちも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是啊 喜悦也好痛苦也好\n                    还有这摇摆不定的心绪也好",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（一緒に　一緒に）分けあおうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就让我们一起合力\n                    来分担吧",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "新しい季節に　キミの言葉なら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这崭新的季节里\n                    你说出的那些话语",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（何度も　何度も）思い出せるから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（无论多少次\n                        无论多少回）我都会回想起来",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちはいつまでも　わたしたちって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们无论何时\n                    都会保持自我",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "約束もないのに　あの場所へ向かった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使没有约定\n                    也会向着那个方向前进",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "うまく喋れているかな？　気持ち届いたかな？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有好好地说出来吗?\n                    心意传达到了吗?",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "足りない時を埋めるように\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为了填补那空缺的时光\n",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いろんな音を集めて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将各种各样的声音汇集起来",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "不安なら一緒に行こう　忘れないで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "感到不安的话就一同前行吧\n                    可不要忘记啊",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ　変わっていくことも　新しい道も",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是啊 改变的事物也好\n                    崭新的道路也好",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（本当は　本当は）嬉しいよね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（真的\n                        真的）让人很开心呢",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "切なさはそのまま　寂しくてもいい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "哪怕悲伤一如既往\n                    感到寂寞也罢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（何度も　何度も）ここに集まろう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（无论多少次\n                        无论多少回）都在这里集合吧",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミの言葉嬉しくて　笑ったんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你的话语总是令人开心\n                    让我露出笑容",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "どんなときも　ねえ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论何时\n                    呐",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミの抱く不安や　キミの寂しさに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你心中的不安\n                    你心中的那些落寞",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたし気付けているのかな？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我是否有注意到呢？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "新しい季節に　キミの言葉なら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这崭新的季节里\n                    你说出的那些话语",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（何度も　何度も）思い出せるから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（无论多少次\n                        无论多少回）我都会回想起来",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちはいつまでも　わたしたちって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们无论何时\n                    都会保持自我",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

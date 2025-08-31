@@ -1,0 +1,653 @@
+{
+  "id": 0,
+  "title": "Jumpin'",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "夕暮れ　空を見上げ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "仰望被夕阳渲染的天空",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなで手を伸ばしてみよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一起试著伸出手来吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来　つかまえたい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "怀著「想捉住未来」的心情",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思いと一緒に　今から——",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在就——\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「飛ぶよー！」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「飞起来吧！」",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    girls！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    high!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    high！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    sky!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    sky！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日へ（夢見てる　Jump\n                        up!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "迈向明天(心怀梦想 Jump\n                    up！)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（わくわくで　Step\n                        up!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(期待万分 Step\n                    up！)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日も強くなれた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天也变得更加强大",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなの笑顔をみつけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "寻找大家的笑容",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ニコニコで　Smile\n                        up!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(笑容满满 Smile\n                    up！)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "信じてもいいかな？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "可以去相信吧？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「永遠」とか「可能性」とか",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「永远」或是「可能性」之类的",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ふたつとも　Mash\n                        up!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(两个一起 Mash\n                    up！)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Flyin'\n                    girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Flyin'\n                    girls！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Flyin'\n                    mode!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Flyin'\n                    mode！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Flyin'\n                    time!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Flyin'\n                    time！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "はやる気持ちを",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无法抑制住\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "抑えきれそうにない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "变得高昂的心情",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来へ　誰よりも早く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "比谁都想快点\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "フライング気味に！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "飞向未来！\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もしも未来映す",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如果获得了\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "望遠鏡　手に入れたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "能映出未来的望远镜",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ドキドキで　Look\n                        up!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(心动不已 Look\n                    up！)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そっと覗いてみよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就让我们悄悄窥视",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そこには「希望」しかないよね？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "望远镜的另一端只有「希望」对吧？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ふみだそう　Start\n                        up!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(踏出步伐 Start\n                    up！)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    girls！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    high!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    high！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    sky!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    sky！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ベリーロールで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我们一同\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一緒に飛び越えよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "奋身一跃吧\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何が起きても大丈夫",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "发生什么事都无所谓",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Go\n                    ahead!　そうでしょ？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Go\n                    ahead！　没错吧？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夜が落ちる前に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在夜幕降下前\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もう一度　高く飛んでみる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "试著再一次　飞得更高",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きらり　いちばん星",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在就去捉住\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今すぐ　つかまえに行こうよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "天空中第一颗闪耀的星星！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Flyin'\n                    girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Flyin'\n                    girls！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Flyin'\n                    mode!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Flyin'\n                    mode！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Flyin'\n                    time!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Flyin'\n                    time！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "はやる気持ちを",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无法抑制住\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "抑えきれそうにない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "变得高昂的心情",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来へ　フライング気味に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要飞向未来！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    girls！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    jump!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    jump！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Jumpin'\n                    jump!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Jumpin'\n                    jump！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ベリーロールで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我们一同\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一緒に飛び越えよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "奋身一跃吧\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何が起きても大丈夫",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "发生什么事都无所谓",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Go\n                    ahead!　そうでしょ？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Go\n                    ahead！　没错吧？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

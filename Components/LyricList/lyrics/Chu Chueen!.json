@@ -1,0 +1,2273 @@
+{
+  "id": 0,
+  "title": "Chu Chueen!",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "絶対",
+          "pronunciation": "（ぜったい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "、",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "",
+          "role": "花园多惠",
+          "color": "#0067B7"
+        },
+        {
+          "text": "泣",
+          "pronunciation": "（な）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "かないよ――",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "绝对\n                    不可以哭哦――",
+          "role": "花园多惠",
+          "color": "#0067B7"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu Chueen Chueen",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu Chueen Chueen",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "普段",
+          "pronunciation": "（ふだん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "はしゅっとおっとりクール",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "平时俏皮温顺又冷静",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ゆえ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "故",
+          "pronunciation": "（ゆえ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "にギャップ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "萌",
+          "pronunciation": "（も）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "え",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "却也因此有种反差萌",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "DaDa\n                    をこねる",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "仕草",
+          "pronunciation": "（しぐさ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "耍性子撒娇的举止",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "Super Lovely, Very Cute",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "超级可爱 非常可爱",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "予想",
+          "pronunciation": "（よそう）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "超",
+          "pronunciation": "（こ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "えてかわいいアイツ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "那位出乎意料可爱的孩子",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほっとけないタイプさ",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "属于放不下心的类型",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "今",
+          "pronunciation": "（いま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "にも",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "泣",
+          "pronunciation": "（な）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "きだしそうなバニーちゃん",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "眼看快要哭出来的小兔子",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "怖",
+          "pronunciation": "（こわ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "いもんの",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "一",
+          "pronunciation": "（ひと）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つや",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "二",
+          "pronunciation": "（ふた）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "害怕的东西 总有一两个",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "逃",
+          "pronunciation": "（に）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "げちゃダメダメ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "我慢",
+          "pronunciation": "（がまん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "しなきゃ）",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（不能逃跑\n                        要忍耐才行）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "耳",
+          "pronunciation": "（みみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "をつんざく",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "金属",
+          "pronunciation": "（きんぞく）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "音",
+          "pronunciation": "（おん）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "震耳欲聋的金属声",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "忍",
+          "pronunciation": "（しの）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "び",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "寄",
+          "pronunciation": "（よ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "る",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "銀",
+          "pronunciation": "（ぎん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "のドリル）",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（银色钻头正偷偷靠近）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "にかっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "笑",
+          "pronunciation": "（わら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "うサツジン",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "医師",
+          "pronunciation": "（いし）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "呲牙发笑的杀人医生",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（Dr.Death\n                        です Death Death）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（是Dr.Death啊\n                        Death Death）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "結局",
+          "pronunciation": "（けっきょく）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "まいったするかしないかはキミシダイ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "最后做还是不做取决于你",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                    Chu Chueen　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "のそばにいてあげる",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu Chu Chueen 我会陪在你身边",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "誰",
+          "pronunciation": "（だれ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "も",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "知",
+          "pronunciation": "（し）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "らない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "弱",
+          "pronunciation": "（よわ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さを",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "せてよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "让我见识 你更多不为人知的弱点",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "Kyu\n                    Kyu Kyueen　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "名前",
+          "pronunciation": "（なまえ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "呼",
+          "pronunciation": "（よ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ばれるまで",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Kyu Kyu Kyueen 直到你的名字被喊到之前",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ぎゅっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "（て）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "握",
+          "pronunciation": "（にぎ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "って",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "離",
+          "pronunciation": "（はな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "離",
+          "pronunciation": "（はな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "握紧我的手 不要松开 不要松开",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "離",
+          "pronunciation": "（はな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "一生",
+          "pronunciation": "（いっしょう）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "永远不要松开 一辈子",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ったよりハンパない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "痛",
+          "pronunciation": "（いた）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "み",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "比想象中更剧烈的疼痛",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "なりふり",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "構",
+          "pronunciation": "（かま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "わず Cry Out",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "别在意别人 哭出来吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "人生",
+          "pronunciation": "（じんせい）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "のド",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "修羅場",
+          "pronunciation": "（しゅらば）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "は",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "覚悟",
+          "pronunciation": "（かくご）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "上",
+          "pronunciation": "（うえ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "Death",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "为人生的修罗场做好觉悟 Death",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "とはいえど",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "極限",
+          "pronunciation": "（きょくげん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "状態",
+          "pronunciation": "（じょうたい）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "然而在极端状态下",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "この",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "世",
+          "pronunciation": "（よ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "終",
+          "pronunciation": "（お）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "わりみたいな",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "顔",
+          "pronunciation": "（かお）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "で",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "作出一副世界末日般的表情",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "こっちを",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "てる",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "好",
+          "pronunciation": "（す）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "き",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "喜欢你看着我的样子",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "甘",
+          "pronunciation": "（あま）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "いもんの",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "一",
+          "pronunciation": "（ひと）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つや",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "二",
+          "pronunciation": "（ふた）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "つ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "甜蜜的东西 总有一两个",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "食",
+          "pronunciation": "（た）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "べちゃダメダメ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "我慢",
+          "pronunciation": "（がまん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "しなきゃ）",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（不能吃掉\n                        要忍耐才行）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "泣",
+          "pronunciation": "（な）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "いてばっかじゃ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "始",
+          "pronunciation": "（はじ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "まらない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "只顾哭泣便无法开始",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "何",
+          "pronunciation": "（なん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "言",
+          "pronunciation": "（い）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "っても",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "上",
+          "pronunciation": "（うわ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "空",
+          "pronunciation": "（そら）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "）",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（不管怎么说都心不在焉）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "命",
+          "pronunciation": "（いのち）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "あっての",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "物種",
+          "pronunciation": "（ものだね）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "Death",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "活着就有希望 Death",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "痛",
+          "pronunciation": "（い）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "いの",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "飛",
+          "pronunciation": "（と）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "んでけ　お",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "願",
+          "pronunciation": "（ねが）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "い Death）",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（疼痛快飞走吧\n                        拜托了 Death）",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "結局",
+          "pronunciation": "（けっきょく）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "最後",
+          "pronunciation": "（さいご）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "に",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "逃",
+          "pronunciation": "（に）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "げださないかはキミシダイ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "最后要不要逃跑取决于你",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                    Chu Chueen　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "なら",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "乗",
+          "pronunciation": "（の）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "り",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "越",
+          "pronunciation": "（こ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "えられる",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu Chu Chueen 你会挺过去的",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "誰",
+          "pronunciation": "（だれ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "も",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "知",
+          "pronunciation": "（し）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "らない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "強",
+          "pronunciation": "（つよ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さを",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "せてよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "让我见识 你更多不为人知的坚强",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "Kyu\n                    Kyu Kyueen　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "最後",
+          "pronunciation": "（さいご）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "はついていけないよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Kyu Kyu Kyueen 最后快要跟不上了哦",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "（て）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "のぬくもり",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "忘",
+          "pronunciation": "（わす）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "れない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "忘",
+          "pronunciation": "（わす）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "れない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "你手心的温暖 不会忘怀 不会忘怀",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "忘",
+          "pronunciation": "（わす）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "れない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "永遠",
+          "pronunciation": "（えいえん）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "永远不会忘怀 永远",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "そう　その",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "試練",
+          "pronunciation": "（しれん）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "乗",
+          "pronunciation": "（の）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "り",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "越",
+          "pronunciation": "（こ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "えたら",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "没错\n                    只要你克服了这场考验",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "との",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "旅",
+          "pronunciation": "（たび）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "に",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "（で）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "る",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "準備",
+          "pronunciation": "（じゅんび）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "はできてる",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "我已准备好和你一起踏上这段旅程",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "今日",
+          "pronunciation": "（きょう）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "のこのとき",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "い",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "（で）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "になれ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "让今日此刻 成为一段回忆",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "最期",
+          "pronunciation": "（さいご）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "が",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "と",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "一緒",
+          "pronunciation": "（いっしょ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "なら",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "悪",
+          "pronunciation": "（わる）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "くない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "如果最后与你同在 那也不错",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                    Chu Chueen　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "のそばにいてあげる",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu Chu Chueen 我会陪在你身边",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "誰",
+          "pronunciation": "（だれ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "も",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "知",
+          "pronunciation": "（し）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "らない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "弱",
+          "pronunciation": "（よわ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さを",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "せてよ",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "让我见识 你更多不为人知的弱点",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "Kyu\n                    Kyu Kyueen　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "の",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "名前",
+          "pronunciation": "（なまえ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "呼",
+          "pronunciation": "（よ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "ばれるまで",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Kyu Kyu Kyueen 直到你的名字被喊到之前",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ぎゅっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "手",
+          "pronunciation": "（て）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "を",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "握",
+          "pronunciation": "（にぎ）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "って",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "離",
+          "pronunciation": "（はな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "離",
+          "pronunciation": "（はな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "握紧我的手 不要松开 不要松开",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "離",
+          "pronunciation": "（はな）",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "さない",
+          "role": "",
+          "color": "",
+          "pronunciation": ""
+        },
+        {
+          "text": "一生",
+          "pronunciation": "（いっしょう）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "永远不要松开 一辈子",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu Chueen Chueen",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu Chueen Chueen",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu\n                        Chu Chu Chu Chu Chu",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "Chu\n                    Chueen",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "Chu Chueen",
+          "role": "花园多惠",
+          "color": "#0067B7"
+        }
+      ]
+    }
+  ],
+  "stickers": []
+}

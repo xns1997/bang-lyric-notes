@@ -1,0 +1,896 @@
+{
+  "id": 0,
+  "title": "CiRCLING",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "まって！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "放したくない！",
+          "pronunciation": "はなしたくない！"
+        }
+      ],
+      "chinese": "等一下！　请不要放手！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この夢だけは　ちょっと",
+          "pronunciation": "このゆめだけは　ちょっと"
+        },
+        {
+          "text": "(ちょっと)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只要这份梦想还在",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "CiRCLING！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "回り続ける",
+          "pronunciation": "まわりつづける"
+        }
+      ],
+      "chinese": "CiRCLING！ 你和我之间的故事",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミとわたしの物語は",
+          "pronunciation": "キミとわたしのものがたりは\n"
+        }
+      ],
+      "chinese": "就会一直不停上演着",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "神様　約束します――",
+          "pronunciation": "かみさま　やくそくします――\n"
+        }
+      ],
+      "chinese": "神啊　约好了哦――",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "私たち　今ひとつになって",
+          "pronunciation": "わたしたち　いまひとつになって\n"
+        }
+      ],
+      "chinese": "现在我们的心紧紧连在一起",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "世界を勇気づける",
+          "pronunciation": "せかいをゆうきづける"
+        },
+        {
+          "text": " Love song",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向这个世界展现我们的勇气\n                    Love song",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(どんな時も前向きに)",
+          "pronunciation": "(どんなときもまえむきに)"
+        },
+        {
+          "text": "唄う",
+          "pronunciation": "うたう"
+        }
+      ],
+      "chinese": "(无论何时都要向着前方)歌唱吧",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(夢はみんなのものでしょ？)",
+          "pronunciation": "(ゆめはみんなのものでしょ？)\n"
+        }
+      ],
+      "chinese": "(毕竟这是我们大家的梦想啊？)",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "鳴らす",
+          "pronunciation": "ならす"
+        },
+        {
+          "text": "(響く！)",
+          "pronunciation": "(ひびく！)"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "踊る",
+          "pronunciation": "おどる"
+        },
+        {
+          "text": "(はねる！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "奏响吧(响彻着世界！)　舞动吧(让青春跃动！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "叫ぶ",
+          "pronunciation": "さけぶ"
+        },
+        {
+          "text": "(生きる！)",
+          "pronunciation": "(いきる！)"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "生き続けていく",
+          "pronunciation": "いきつづけていく"
+        }
+      ],
+      "chinese": "呼喊吧(坚强的生活！)　继续这样奋斗下去吧",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輪（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "みんな手を繋ごう",
+          "pronunciation": "みんなてをつなごう"
+        }
+      ],
+      "chinese": "大家手拉手\n                    连成圈",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "和（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "絆を感じたら",
+          "pronunciation": "きずなをかんじたら"
+        }
+      ],
+      "chinese": "感受到那羁绊的和睦",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "音楽のチカラで",
+          "pronunciation": "おんがくのチカラで"
+        }
+      ],
+      "chinese": "那是音乐的力量",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Believe(me！) Make(wa！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Believe(me！) Make(wa！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっともっと！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "再热烈一点吧！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "環（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "受け取った愛は",
+          "pronunciation": "うけとったあいは"
+        }
+      ],
+      "chinese": "这连接成环的相互的爱",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "巡り続ける世界への愛だ",
+          "pronunciation": "めぐりつづけるせかいへのあいだ"
+        }
+      ],
+      "chinese": "就是那把世界包裹着的爱啊",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(きっと)",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢は",
+          "pronunciation": "ゆめは"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "(巡り)",
+          "pronunciation": "(めぐり)"
+        },
+        {
+          "text": "回り続け",
+          "pronunciation": "まわりつづけ"
+        }
+      ],
+      "chinese": "这份梦想一定会一直回转下去",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "CiRCLING！　永遠の途中――",
+          "pronunciation": "CiRCLING！　えいえんのとちゅう――"
+        }
+      ],
+      "chinese": "CiRCLING！　这永远中的一部分――",
+      "role": "",
+      "color": "margin-left:0.333em;letter-spacing:0.333em"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だって！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "伝えたいから",
+          "pronunciation": "つたえたいから"
+        }
+      ],
+      "chinese": "因为！　因为想要传达出来",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "唄う前に　緊張",
+          "pronunciation": "うたうまえに　きんちょう\n"
+        },
+        {
+          "text": "(Max！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "歌唱之前　十分紧张(Max！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "CiRCLING！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "円陣組もう",
+          "pronunciation": "えんじんくもう"
+        }
+      ],
+      "chinese": "CiRCLING！　组成圆阵时的我们",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "終わりのない形だからね",
+          "pronunciation": "おわりのないかたちだからね"
+        }
+      ],
+      "chinese": "就是那永远没有终结的环啊",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "神様　約束どおり",
+          "pronunciation": "かみさま　やくそくどおり\n"
+        }
+      ],
+      "chinese": "神啊\n                    如我们所约定的",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "私たち　ひとつになれました",
+          "pronunciation": "わたしたち　ひとつになれました"
+        }
+      ],
+      "chinese": "现在我们的心紧紧连在了一起",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ありったけ詰めこんだ Love song",
+          "pronunciation": "ありったけつめこんだ Love song"
+        }
+      ],
+      "chinese": "故事的每一页都已经填满\n                    Love song",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(あきらめたらそれまでよ)",
+          "pronunciation": ""
+        },
+        {
+          "text": "唄う",
+          "pronunciation": "うたう"
+        }
+      ],
+      "chinese": "(放弃的话就到此为止了哦)歌唱吧",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(志をわすれずに)",
+          "pronunciation": "(こころざしをわすれずに)\n"
+        }
+      ],
+      "chinese": "(不要忘记心中的目标)",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "強く",
+          "pronunciation": "つよく"
+        },
+        {
+          "text": "(深く！)",
+          "pronunciation": "(ふかく！)"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "走る",
+          "pronunciation": "はしる"
+        },
+        {
+          "text": "(早く！)",
+          "pronunciation": "(はやく！)"
+        }
+      ],
+      "chinese": "打起精神(无穷无尽！)　跑起来(快一点！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "生きる",
+          "pronunciation": "いきる"
+        },
+        {
+          "text": "(放つ！)",
+          "pronunciation": "(はなつ！)"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "激しく輝く",
+          "pronunciation": "はげしくかがやく"
+        }
+      ],
+      "chinese": "奋斗下去(出发吧！)　发出耀眼的光芒吧",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輪（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "大きな輪になって",
+          "pronunciation": "おおきなわになって"
+        }
+      ],
+      "chinese": "让我们手拉手组成耀眼的光环",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "和（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢を包みこもう",
+          "pronunciation": "ゆめをつつみこもう"
+        }
+      ],
+      "chinese": "包裹着我们那温暖的梦想",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "音楽の魔法で",
+          "pronunciation": "おんがくのまほうで"
+        }
+      ],
+      "chinese": "这就是音乐的魔法吧",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Dream(on！) Make(wa！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Dream(on！) Make(wa！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "振り向かせる！",
+          "pronunciation": "ふりむかせる！"
+        }
+      ],
+      "chinese": "让我们重新出发！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "環（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "受け取った愛を",
+          "pronunciation": "うけとったあいを"
+        }
+      ],
+      "chinese": "这连接成环的相互的爱",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ふたたび誰かに渡せる日まで",
+          "pronunciation": "ふたたびだれかにわたせるひまで"
+        }
+      ],
+      "chinese": "在再次传递给别人之前",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ずっと)わたし(たちは)　止まらないよ",
+          "pronunciation": "(ずっと)わたし(たちは)　とまらないよ"
+        }
+      ],
+      "chinese": "会一直在我们之间不停的循环吧",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いちばん行きたいところへ――",
+          "pronunciation": "いちばんいきたいところへ――"
+        }
+      ],
+      "chinese": "向着那最想到达的地方――",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ひとつの場所　ひとつの道",
+          "pronunciation": "ひとつのばしょ　ひとつのみち\n"
+        }
+      ],
+      "chinese": "那同样的地方　那同样的道路",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ひとつの愛　ひとつだけ選んだ夢――",
+          "pronunciation": "ひとつのあい　ひとつだけえらんだゆめ――"
+        }
+      ],
+      "chinese": "那同样的爱　那唯一的梦想――",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Festa day)　たくさんのひとつがここに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Festa\n                    day)　无数的共同在此处交织",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Special day)　",
+          "pronunciation": ""
+        },
+        {
+          "text": "うねるように集まっている",
+          "pronunciation": "うねるようにあつまっている\n"
+        }
+      ],
+      "chinese": "(Special\n                    day)　如同波浪般从四方汇聚",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(こんな日には)",
+          "pronunciation": "(こんなひには)"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "祈らせてくれるかな？",
+          "pronunciation": "いのらせてくれるかな？"
+        }
+      ],
+      "chinese": "(那样的一天)　让我们祈祷吧？",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“Forever lasting friends！”",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“Forever\n                    lasting friends！”",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輪（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "小さな輪になって",
+          "pronunciation": "ちいさなわになって"
+        }
+      ],
+      "chinese": "这手拉手组成的小小的圆环",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "和（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "体温めよう",
+          "pronunciation": "からだあたためよう"
+        }
+      ],
+      "chinese": "感受着相互传递的体温",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "音楽のチカラで",
+          "pronunciation": "おんがくのチカラで"
+        }
+      ],
+      "chinese": "这就是音乐的力量吧",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Believe(you！) Make(wa！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Believe(you！) Make(wa！)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "信じてみる",
+          "pronunciation": "しんじてみる"
+        }
+      ],
+      "chinese": "就这样坚信着",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "環（",
+          "pronunciation": "わ"
+        },
+        {
+          "text": "！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "心つながれば",
+          "pronunciation": "こころつながれば"
+        }
+      ],
+      "chinese": "大家的心连成环的话",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どんなに遠く離れても",
+          "pronunciation": "どんなにとおくはなれても"
+        }
+      ],
+      "chinese": "无论相距多远都能感受得到",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢は",
+          "pronunciation": "ゆめは"
+        },
+        {
+          "text": "(きっと)　",
+          "pronunciation": ""
+        },
+        {
+          "text": "巡り",
+          "pronunciation": "めぐり"
+        },
+        {
+          "text": "(回る)",
+          "pronunciation": "(まわる)"
+        }
+      ],
+      "chinese": "梦想　在我们之间",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "五人のなか CiRCLING！",
+          "pronunciation": "ごにんのなか CiRCLING！"
+        }
+      ],
+      "chinese": "循环往复\n                    CiRCLING！",
+      "role": "",
+      "color": "margin-left:0.083em;letter-spacing:0.083em"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日を待ってる――",
+          "pronunciation": "あしたをまってる――"
+        }
+      ],
+      "chinese": "等待着未来的到来――",
+      "role": "",
+      "color": "margin-left:0.083em;letter-spacing:0.083em"
+    }
+  ],
+  "stickers": []
+}

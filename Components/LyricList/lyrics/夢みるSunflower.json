@@ -1,0 +1,406 @@
+{
+  "id": 0,
+  "title": "夢みるSunflower",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "ありったけの思い 胸に秘めて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将所有的思念隐藏在心中"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつしか季節は変わっていく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不知不觉季又到了下一个季节"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "遠い夢 見あげていた(blue sky)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "抬头望见那遥远的梦想 (blue sky)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの空へいつか行こう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "总有一天会前往那片天空"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いま growing 芽がでて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在成长(growing) 结出花芽"
+    },
+    {
+      "japanese": [
+        {
+          "text": "blooming 膨らみ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "花苞绽放(blooming) 渐渐成长"
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰より大きな花を 咲かせたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "盛开出比谁都要大的花朵"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミに夏を知らせたい(shining)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要让你感受到夏天的气息(shining)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "両手をひろげて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "全力张开双手"
+    },
+    {
+      "japanese": [
+        {
+          "text": "高く 強く 熱く 遠く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想着更高更远"
+    },
+    {
+      "japanese": [
+        {
+          "text": "でも(けど)たぶん まだ届かないみたい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但是 好像还有点够不到"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "高く 強く 熱く 遠く(遠く!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "更高更远用尽全力"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まぶしすぎる光を もっと(もっと!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "抓住更多耀眼的光芒"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あつめて ゆっくり背伸びしている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "收集起来 慢慢地往上生长"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日を夢見る ひまわりのように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "对明天满怀梦想 就像那向日葵一样"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "精一杯の夢 握りしめて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "紧紧抓住 那竭尽全力的梦想"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日も太陽を追いかけてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天也要去追逐太阳"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "君が隣にいるから(no fear)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "正因为有你在身旁(no fear)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ふがいなさ許せたんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "原谅了我的不争气"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いま wake up 目覚めて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在醒来(wake up) 睁开双眼"
+    },
+    {
+      "japanese": [
+        {
+          "text": "start up 飛びだし",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就此开始(start up) 一跃而出"
+    },
+    {
+      "japanese": [
+        {
+          "text": "風に身をまかせ 旅をはじめよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "委身于微风 开始新的旅程吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと夏を探したい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要和你一起去寻找夏天的气息"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "かなしかった日もあったよね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "虽然也有过伤心难过的日子"
+    },
+    {
+      "japanese": [
+        {
+          "text": "振り向かず 前向いて走る!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要回头 抬起头向前奔跑吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "うれしかった日があったよね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "也有过开心快乐的日子"
+    },
+    {
+      "japanese": [
+        {
+          "text": "溶けだした 未来――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这一切都与未来融为一体"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "両手をひろげて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "全力张开双手"
+    },
+    {
+      "japanese": [
+        {
+          "text": "高く 強く 熱く 遠く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着更高更远"
+    },
+    {
+      "japanese": [
+        {
+          "text": "でも(けど)たぶん まだ伝えきれないな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但是 好像还没有完全传达到"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "高く 強く 熱く 遠く(遠く!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "更高更远用尽全力"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まぶしすぎる光を もっと(もっと!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "抓住更多耀眼的光芒"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あつめて ゆっくり背伸びしている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "收集起来 慢慢地往上生长"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日を夢見る ひまわりのように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "对明天满怀梦想 就像那向日葵一样"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(愛と勇気!)ハート doki! doki!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(爱和勇气！)心跳不已"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(届けたいな)キミと happy! happy!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(想要传达到)和你一起happy！happy！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(見つけだして!)sunflower! smiling!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(终于找到了！)sunflower！smiling！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(忘れないよ!)キミと出会えた季節――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(绝不会忘记！)与你相遇的季节"
+    }
+  ],
+  "stickers": []
+}

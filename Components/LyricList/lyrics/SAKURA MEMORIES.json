@@ -1,0 +1,636 @@
+{
+  "id": 0,
+  "title": "SAKURA MEMORIES",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "SAKURA MEMORIES！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SAKURA MEMORIES！",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミのものだよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "全都归属于你",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この瞬間も　過去もぜんぶ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不论是这一刻 还是昔日的一切",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなに伝えたいこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想传递给你的那段留言",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなに伝えたかったこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "和早就想传达给你的那些信息",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ひらひら花が舞い散る ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一齐飘散为繁花缤纷",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "心揺れる季節に―― ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这心旌摇摆的季节里——",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "小さな　偶然が\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将小小的巧合",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "集まり　育ったら\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "汇聚 成长",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "'奇跡'になるんだね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "“奇迹”就会盛开吧",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "歓びも(悔し泣きも)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有欢喜(也有悔恨的哭泣)",
+      "role": "牛込里美",
+      "color": "#FF00FF"
+    },
+    {
+      "japanese": [
+        {
+          "text": "過ちも(笑い声も)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有过错(也有喜悦的笑声)",
+      "role": "市谷有咲",
+      "color": "#B15BFF"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もらい泣きの(時も)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还有感伤相泣的时候",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今も(そうだ)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在也是",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "育っていくんだね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "正不断地成长当中",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(花咲くここから)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(花儿从此绽放)",
+      "role": "除香澄外全員",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "SAKURA\n                    MEMORIES！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SAKURA MEMORIES！",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ただ追いかけた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是埋头追逐",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "無限にひらく　",
+          "pronunciation": ""
+        },
+        {
+          "text": "眩（",
+          "pronunciation": "まばゆ"
+        },
+        {
+          "text": "い未来",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那无垠的闪耀未来",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "THEY ARE\n                    STILL GROWING UP！ ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "她们仍在茁壮成长！",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "奇跡はここに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "奇迹就在这里",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日より美しい　花を咲かせよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "绽放出比昨日更绚丽的花儿吧",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "はじめて見つけた景色",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "第一次见到的风景",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "気づいた温かい気持ち",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "察觉到他人温暖的心意",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰かに教えたくなる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都好想倾诉出去",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "心踊る季節に――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这动人心弦的季节里——",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "出会った　始まりが\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将相遇的起始",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "導く　必然を\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不断由必然引导 ",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "'奇跡'へと変えよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "化为“奇迹”吧",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "憧れも(やるせなさも) \n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有憧憬(也有郁闷的忧愁)",
+      "role": "牛込里美",
+      "color": "#FF00FF"
+    },
+    {
+      "japanese": [
+        {
+          "text": "戸惑いも(懐かしさも)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有困惑(也有怀念的回忆)。",
+      "role": "市谷有咲",
+      "color": "#B15BFF"
+    },
+    {
+      "japanese": [
+        {
+          "text": "嬉し泣きの(時も)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还有热泪盈眶的时候",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今も(そうだ)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在也是",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大きく育てよう ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "茁壮地成长吧",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(花咲く場所へと)\n                    ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(到花开的地方去)",
+      "role": "除香澄外全員",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "SAKURA\n                    MEMORIES！ ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SAKURA MEMORIES！",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミのものだよ\n                ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "全都归属于你",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "この瞬間も　過去もぜんぶ ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不论是这一刻 还是昔日的一切",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "THEY ARE\n                    STILL GROWING UP！ ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "她们仍在茁壮成长！",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "繋がっていく\n                ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不断联系起来",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何気ない毎日が　宝物だった ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无意度过的每天都是珍宝",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(どきどき\n                        GROWING UP！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(心动不已 GROWING UP！)",
+      "role": "除香澄外全員",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "この想いだけは ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将这份想法",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(世界に\n                        FALL IN LOVE！) ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(全世界都 FALL IN LOVE！) ",
+      "role": "除香澄外全員",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "本当のわたしの ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "用我真心的话语",
+      "role": "户山香澄",
+      "color": "#FF0000"
+    },
+    {
+      "japanese": [
+        {
+          "text": "コトバで伝えたい\n                    ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "传达予你",
+      "role": "除香澄外全員",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "SAKURA\n                    MEMORIES！ ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SAKURA MEMORIES！ ",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "この瞬間を\n                ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "珍惜这一刻",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わかち合う友　大切にしてね ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "同你我共甘苦的友人",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "THEY ARE\n                    STILL GROWING UP！ ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "她们仍在茁壮成长！",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "奇跡はここに\n                ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "奇迹就在这里",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日より美しい　花を咲かせよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "绽放出比昨日更绚丽的花儿吧",
+      "role": "合唱",
+      "color": ""
+    }
+  ],
+  "stickers": []
+}

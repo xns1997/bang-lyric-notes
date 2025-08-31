@@ -1,0 +1,753 @@
+{
+  "id": 0,
+  "title": "夏空 SUN! SUN! SEVEN!",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "POPIPA PIPOPA POPIPA　のヒミツ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPA PIPOPA POPIPA的秘密"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ユメのチカラ　POPIPA PA PIPOPA!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "梦想的力量POPIPA PA PIPOPA!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "コエをアワセ　POPIPA!　でうたお!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一齐把POPIPA的歌唱出来吧!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "SUN! SUN! SHINING! SUN! SHINE!\n                SHINING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SUN! SUN! SHINING! SUN! SHINE! SHINING!\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "た♪か♪ま♪れ♪パーティタイム♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "派对时间气氛高涨起来吧♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "TALALALALALALALA♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "TALALALALALALALA♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夏の空に　SUN! SUN! SUN! SUN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夏日的天空中 SUN! SUN! SUN! SUN!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "TALALALALALALALA♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "TALALALALALALALA♪"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日の靴ぬいで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "脱掉昨日的鞋子"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(言っちゃって　言っちゃって　ホントのキモチ　言っちゃって)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（说出来了 说出来了 把那真正的心意说出来了）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夏にきがえてみた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "换上了看着像夏天的衣服"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(会っちゃった　会っちゃった　ホントの私　会っちゃった)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（遇见了啊 遇见了啊 遇见了那真正的自己）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "七色　虹のアーチ腰かけて (キミを) 待っているよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "坐在那七色彩虹之上等待着和你一起"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もぎたて　RISING SUN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去摘下那升起的太阳!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "決定的な瞬間まで",
+          "pronunciation": ""
+        },
+        {
+          "text": "何秒（",
+          "pronunciation": "どれ"
+        },
+        {
+          "text": "くらい?　(どれくらいなの?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "距离那决定性的一刻大概还有几秒呢？（还要多久呢）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "センセーショナルな幕開け!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "拉开那美妙演出的帷幕!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "SUN! SUN!　光る　七つの海を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SUN! SUN! 那彩虹映照的海洋"
+    },
+    {
+      "japanese": [
+        {
+          "text": "時をこえ　地平をこえて　駆けぬける!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "超越时间 跨过地平线 乘风破浪吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "DREAMING! DREAMING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "DREAMING! DREAMING!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "熱くなれるものはなあに?",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是什么东西变得如此热情高涨呢?"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷ってる?　もう迷わない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还在困扰吗? 已经不再困惑了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思いこんじゃえ　DESTINY",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "下定决心吧 DESTINY"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "FEELING! FEELING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "FEELING! FEELING!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "感じたこと　わすれない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那种感觉不会被忘记"
+    },
+    {
+      "japanese": [
+        {
+          "text": "その髪 (HUU!)　かきあげた (CUTE!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将那凌乱的头发梳理整齐"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミに今すぐ会える!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在将要与你相见"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANAGO!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANAGO!)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "TALALALALALALALA!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "TALALALALALALALA!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夏の空に　SUN! SUN! SUN! SUN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夏日的天空中 SUN! SUN! SUN! SUN! "
+    },
+    {
+      "japanese": [
+        {
+          "text": "TALALALALALALALA!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "TALALALALALALALA!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夕日を追いかけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要追上那夕阳"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(言っちゃって　言っちゃって　ホントのキモチ　言っちゃって)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（说出来了 说出来了 那真正的心意说出来了）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "海に行きたかった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "曾想去大海中遨游"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ふんじゃった　ふんじゃった　コネコのシッポ　ふんじゃった)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（踩到了啊 踩到了啊 踩到小猫的尾巴了）"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "気まぐれ風まかせ　気がつけば (キミを) 見つけだした",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "任凭那无常的风儿从身边吹过 如果当时能注意到你的话"
+    },
+    {
+      "japanese": [
+        {
+          "text": "きらめき　SHOOTING STAR!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就最终能发现 那闪耀着的流星"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "決定的な瞬間まで",
+          "pronunciation": ""
+        },
+        {
+          "text": "何秒（",
+          "pronunciation": "どれ"
+        },
+        {
+          "text": "くらい?　(どれくらいなの?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "距离那决定性的一刻 大概还有几秒呢?（还要多久呢?）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "センセーショナルな打ち上げ!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那美妙演出的落下帷幕!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "さんさん光る　五つの色が",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SUN SUN映着五人颜色的光芒"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢をこえ　自分をこえて　駆けあがる!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "超越梦想 超越自己 穿越星空吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "DREAMING! DREAMING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "DREAMING! DREAMING!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢みたこと　忘れないで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "梦中所见无法被忘却"
+    },
+    {
+      "japanese": [
+        {
+          "text": "隠してた?　もう隠せない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还要掩饰下去吗? 已经无法掩饰了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと一緒にいるから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为我的身边有你同行"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "FEELING! FEELING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "FEELING! FEELING!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "感じること　止まらない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这种感觉经久不息"
+    },
+    {
+      "japanese": [
+        {
+          "text": "人ごみ (HUU!)　かきわけて (RISE!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "穿过那熙熙攘攘的人群"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミにもうすぐ会える!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在即将要与你相见!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "DREAMING! DREAMING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "DREAMING! DREAMING!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "熱くなれるものはなあに?",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是什么东西变得如此热情高涨呢?"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷ってる?　もう迷わない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还在困扰吗? 已经不再困惑了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思いこんじゃえ　DESTINY",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "下定决心吧 DESTINY"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "FEELING! FEELING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "FEELING! FEELING!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "感じたこと　わすれない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那种感觉不会被忘记"
+    },
+    {
+      "japanese": [
+        {
+          "text": "その髪 (HUU!)　かきあげた (CUTE!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将那凌乱的头发梳理整齐"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミに今すぐ会える!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在将要与你相见"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANANA!)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANAGO!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(HEADS UP! CLAP YOUR HANDS!\n                NANANANANANAGO!)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "TALALALALALALALA♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "TALALALALALALALA♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夏の空に　SUN! SUN! SUN! SUN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夏日的天空中 SUN! SUN! SUN! SUN! "
+    },
+    {
+      "japanese": [
+        {
+          "text": "TALALALALALALALA♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "TALALALALALALALA♪"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPA PIPOPA POPIPA　のヒミツ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPA PIPOPA POPIPA的秘密"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ユメのチカラ　POPIPA PA PIPOPA!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "梦想的力量POPIPA PA PIPOPA!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "コエをアワセ　POPIPA!　でうたお!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一齐把POPIPA的歌唱出来吧!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "SUN! SUN! SHINING! SUN! SHINE!\n                SHINING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "SUN! SUN! SHINING! SUN! SHINE! SHINING!\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "た♪か♪ま♪れ♪パーティタイム♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "派对时间气氛高涨起来吧♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(POPIPA! PIPOPA! POPIPA! PA! PIPOPA!)\n"
+    }
+  ],
+  "stickers": []
+}

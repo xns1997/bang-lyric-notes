@@ -1,0 +1,943 @@
+{
+  "id": 0,
+  "title": "ほな！",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "じゃん×9\n                        Jump!(Jump!)　ちゃん×9\n                        Chance!(Chance!)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "锵×9\n                        Jump!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Jump!)\n                    ",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "恰×9\n                        Chance!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Chance!)",
+          "role": "除户山香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "だん×9\n                        Dance!(Dance!)　ぴー×9\n                        Peace!(Peace!)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "铛×9\n                        Dance!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Dance!)\n                    ",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "噼×9\n                        Peace!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Peace!)",
+          "role": "除户山香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "自信がなくて返事もできず（すぐに顔が赤くなる）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "没有自信\n                    也答不上话",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（马上就会害羞脸红）",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "そんな（わたし）サヨナラするの（誰のこと？）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "要与这样的",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "我",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        },
+        {
+          "text": "告别",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（是在说谁呢？）",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "きらびやかなあの街へ行けば（毎日お祭り騒ぎ）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "只要去往那条灿烂夺目的街道",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（每一天都如同庆典般热闹）",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "あれ　チャウチャウちゃう？",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "咦\n                    不不不是那样？",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちゃうちゃう　チャウチャウちゃうんちゃうん？",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "不不不不不不是的？",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ほんまに）待っててくれたん？",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（真的吗）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "一直都等待着我？",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ほんとに）私　成長してる",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "我",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "真的",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "有在成长啊",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（元祖も）本家も（どっちも）最高",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（元祖也好）",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        },
+        {
+          "text": "本家也好",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（都是）",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        },
+        {
+          "text": "最棒的",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（一口）食べたら（ほっぺた）落ちそう",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "只要尝上",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "一口 脸蛋",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        },
+        {
+          "text": "就仿佛快要融化掉",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "みたいな気持ち　君に教えてあげたくて",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "如此这般的心情\n                    想要让你知晓",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほな　お先に　ほな　待ってる",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "掰掰 先行一步 掰掰\n                    等待着",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "好奇心の赴くまま　踏みだそうよ",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "保持着好奇心\n                    迈出脚步吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ほな！）この街の元気（ほな！）全部吸い込んで",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（掰掰！）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "将这条街的活力",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（掰掰！）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "全部吸收进来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの頃できずにいたけど　もっともっと大きな私に",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "尽管那时没能实现\n                    因为想去见到",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "会いに行きたいから　ぼちぼち行こうか！",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "有了更多成长的我\n                    那就一步步地向前走吧！",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "どて煮　豚まん　串カツ　粉もん",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "土手煮 猪肉包 炸串儿\n                    点心烧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（バッテラ　てっちり　ベビーカステラ）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（鲭鱼寿司 河豚火锅\n                    小蛋糕）",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "お腹減ったら歌えないの（ライブとは別腹）",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "肚子饿了的话就唱不出歌了",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（演唱会的是另一个胃）",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "（どないしょ？）だけど内緒",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（怎么办？）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "但这是秘密",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（『でも』って）迷ったらその先へ",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（说什么“但是”）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "如果迷茫的话就向着前方",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（みんなで）食べたら（100倍）美味しい",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "大家",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        },
+        {
+          "text": "一起享用的话 ",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "就会有100倍",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "的美味",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "（みんなで）歌えば（1000倍）楽しい",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "大家",
+          "role": "牛込里美",
+          "color": "#FF55BB"
+        },
+        {
+          "text": "一同歌唱的话 ",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "就会有1000倍",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "的快乐",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "みたいな奇跡　君と一緒にかなえたくて",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "如此这般的奇迹\n                    想要和你一起实现啊",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほな　おおきに　ほな　失礼",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "掰掰 谢谢你啊 拜拜\n                    先告辞了",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "やる前から諦めるの　よくないよね",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "在行动前就放弃\n                    可是不好的呢",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ほな！）この街みたいな（ほな！）エネルギーためて",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（掰掰！）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "将如这一条街一样的",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（掰掰！）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "能量都积攒起来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの頃気付かずいたけど　今の私失敗したって",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "尽管那时侯还没注意到\n                    现在的我失败了",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "挑戦したいんだ　ぼちぼち行こうか！",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "但仍有挑战之心\n                    那就一步步向前走吧！",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "ほな　お先に　ほな　待ってる",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "掰掰 先行一步 掰掰\n                    等待着",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "落ち着いたら空みあげて　笑ってみよう",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "冷静下来的话 就抬头仰望天空\n                    展露笑容吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ほな！）この街の元気（ほな！）全部吸い込んで",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "（掰掰！）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "将这条街的活力",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        },
+        {
+          "text": "（掰掰！）",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "全部吸收进来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの頃できずにいたけど　もっともっと大きな私に",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "尽管那时没能实现\n                    因为想去见到",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "会いに行きたいから　ぼちぼち行こうか！",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "有了更多成长的我\n                    那就一步步地向前走吧！",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "じゃん×9\n                        Jump!(Jump!)　ちゃん×9\n                        Chance!(Chance!)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "锵×9\n                        Jump!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Jump!)\n                    ",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "恰×9\n                        Chance!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Chance!)",
+          "role": "除户山香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "だん×9\n                        Dance!(Dance!)　ぴー×9\n                        Peace!(Peace!)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "铛×9\n                        Dance!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Dance!)\n                    ",
+          "role": "除户山香澄外全员",
+          "color": ""
+        },
+        {
+          "text": "噼×9\n                        Peace!",
+          "role": "香澄×里美",
+          "color": ""
+        },
+        {
+          "text": "(Peace!)",
+          "role": "除户山香澄外全员",
+          "color": ""
+        }
+      ]
+    }
+  ],
+  "stickers": []
+}

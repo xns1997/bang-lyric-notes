@@ -1,0 +1,71 @@
+.info-row {
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+  /* margin-bottom: 16px; */
+  justify-content: center;
+  align-items: center;
+  height: 42px;
+  padding: 0 10px;
+}
+.info-row > span {
+  height: 24px;
+  line-height: 24px;
+}
+.info-row .label {
+  background: #666666;
+  border-radius: 10px;
+
+  padding: 0 10px;
+  color: #ffffff;
+}
+.info-row .value {
+  flex: 1;
+  padding: 0 10px;
+}
+.info-container {
+  padding: 0 10px;
+}
+.info-container > * {
+  margin-bottom: 20px;
+}
+
+.lyric-page .lyric-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.lyric-page .lyric-title > div {
+  height: 32px;
+  line-height: 32px;
+  margin-bottom: 10px;
+}
+
+.lyric-page .lyric-title .lyric-title-text {
+  font-size: 18px;
+  height: 36px;
+  line-height: 36px;
+  border: solid 4px #ffffff;
+  border-radius: 18px;
+  margin-top: 10px;
+  padding: 0 10px;
+  background-color: #ff3b72;
+  box-shadow: 0px 0px 4px 4px #00000022;
+  margin: 0 16px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+.lyric-page .lyric-title .lyric-performer {
+  font-size: 16px;
+  color: #666666;
+}
+.lyric-page .lyric-row {
+  font-size: 16px;
+}
+
+.lyric-page .lyric-row .lyric-zh {
+  margin-bottom: 24px;
+}
+
+.lyric-page .lyric-row .lyric-zh.empty {
+  margin-bottom: 0;
+}

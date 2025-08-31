@@ -1,0 +1,558 @@
+{
+  "id": 0,
+  "title": "キラキラだとか夢だとか ～Sing Girls～",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "夢の途中キミと出会った!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在梦想的途中与你相遇",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そのときから はじけそうな胸の予感",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从那时起 我的内心就怦然有了预感",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと膨らみ続けてた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不断地膨胀着",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "まだ誰も知らないこの歌",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这首仍未有人知道的歌",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつの日にか 世界中に届けたいな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "希望有一天 能让全世界都听到",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと願っていたとしたら? キミが訊いた (だからね)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "要是一直都是这样呢？你如此问了我(所以说呢)\n",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰にだって負けない\n                    この気持ちを",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这份心情将不会输给任何人",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ぎゅっとつめて\n                ぜんぶあつめて Believing!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "紧紧聚集起来\n                全部聚集起来",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "時よ動きだせ! Final\n                    Countdown! (10, 9, 8, 7, 6, 5,)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "时间啊开始流转！最后倒数！ (10, 9, 8, 7, 6, 5,)",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あと5秒!\n                (4, 3, 2, 1――Ready Go!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还有5秒！\n                (4, 3, 2, 1――Ready Go!)",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キラキラだとか夢だとか 希望だとかドキドキだとかで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "靠着闪闪发光 靠着梦想 靠着希望 靠着怦然心动",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この世界は まわり続けている!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让这个世界得以继续运转！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日は今日になって 明日になって 未来になって 永遠になってた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "昨天将化为今天 化为明天 化为未来 将会化为永远",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "世界中の勇気\n                    あつめて行こう!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一同收集这世上的勇气吧！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をあわせ\n                    肩よせあって (いつも) ステキに Girls! Girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们彼此携手并肩 永远是最美好的\n                Girls！Girls！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢を奏でよう\n                (キミと) 大好きなこの場所で",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就在我们喜欢的地方 与你一起演奏梦想吧",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢のつぼみ\n                    そっと膨らんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "梦想的花蕾 悄然间绽放",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛おしくて 大事なもの\n                    枯れないように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "希望我视为珍宝的一切 永远都不会枯萎凋谢",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一人強く育て続けた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一个人坚强的培育它长大",
+      "role": "",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ホントのこと伝えたかった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一直想传达自己真正的心情",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いまはまだね この想いが足りないかな?",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不过却不是现在 现在我的梦想还不够强大",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつか追いかけ続けたいと キミは言った (だけどね)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "总有一天想要一直追寻下去 你曾那么说过 (可是呢)",
+      "role": "",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "誰より本気だよ\n                    この気持ちを",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这份心情比任何人还要认真喔",
+      "role": "",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "もうこれ以上\n                きっと待てない Starting!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "肯定无法 再等待了",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "時は動きだす! Final\n                    Countdown! (Sing! Sing! Sing! Sing! Sing Girls!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "时间将开始流动 最后倒数！(Sing! Sing! Sing! Sing! Sing\n                Girls!)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今すぐ! (4,\n                3, 2, 1――Ready Go!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就是现在 (4, 3, 2, 1――Ready Go!)",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ためらいだとか不安だとか 挫折だとか焦燥感だとかで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那些踌躇 那些不安 那些挫折 那些焦躁感",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あふれだした涙\n                    とまらないの",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "盈满眼眶的泪水停不下来",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "それでも優しくて まぶしくて愛おしくて 心強いんだね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "尽管如此还是 那么温柔 那么耀眼 如此可爱 而坚强呢",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "かみしめてた 仲間がいるってこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "咬牙忍住了 因为有伙伴在身边",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をかさね\n                    声かけあって (いつも) 夢みる Girls! Girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将手交叠互相呼唤 一直追逐梦想的Girls！Girls！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと歌いたい♪\n                (キミの) 大切なこの場所で♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这对你而言很重要的地方 想和你一起放声歌唱",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "かたく閉ざされた最後の (届かない)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "要怎么样才能打开最后的门扉呢？(无法触及)",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "とびら解き放つものはなに? (それはなに?)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "得以重获自由的是什么？(要怎么办呢？)",
+      "role": "",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢の地図をぜんぶつなぎあわせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将梦想的地图全部拼在一起",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "\"",
+          "pronunciation": ""
+        },
+        {
+          "text": "音楽（",
+          "pronunciation": "キズナ"
+        },
+        {
+          "text": "\"という魔法の鍵を見つけること!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去寻找名为\n音乐（\n）\n的魔法钥匙吧！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Sing! Sing! Sing! Sing Girls!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Sing！ Sing！ Sing！ Sing Girls！)\n"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キラキラだとか夢だとか\n                    希望だとかドキドキだとかで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "靠着闪闪发光 靠着梦想 靠着希望 靠着怦然心动",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この世界は まわり続けている!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让这个世界得以继续运转！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日は今日になって 明日になって 未来になって 永遠になってた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "昨天将化为今天 化为明天 化为未来 将会化为永远",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "これ以上は 時よ進まないで!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "时间不要继续前进",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をあわせ\n                    肩よせあって (いつも) ステキに Girls! Girls!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们彼此携手并肩 永远是最美好的 Girls！Girls！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢を奏でよう♪\n                (キミの) 大好きなこの場所で♪ ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在我们喜欢的地方 和你一起演奏梦想吧！",
+      "role": "",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Sing\n                    Girls♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Sing Girls",
+      "role": "",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

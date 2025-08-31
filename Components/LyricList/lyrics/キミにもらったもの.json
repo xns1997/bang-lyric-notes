@@ -1,0 +1,390 @@
+{
+  "id": 0,
+  "title": "キミにもらったもの",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "夢みたこともあったけど　自信なくて…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "虽然曾经拥有梦想却没有自信…"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まわり道して帰った",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "绕着原路回到了家"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつも気付いてくれた「おかえり」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "而你一如往常察觉到了并道声「欢迎回来」"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "黙りこみ　目を伏せるわたしに(優しく)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看见低下头来什么也不说的我（温柔地）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "生まれたてのメロディ　聴かせてくれた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你弹奏出宛若新生的旋律"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣きそうなときも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快要哭出来的时候"
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣いちゃったときも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不小心落泪的时候"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミがいてくれたね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你都在我身旁呢"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“はぐれないでね”と",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "说着「别走散啰」"
+    },
+    {
+      "japanese": [
+        {
+          "text": "寄りそい　手を引いてくれた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "牵着手伴我前进的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切な人――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "重要的人"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "見つめるだけでよかった　この場所から",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是从这里注视着就满足了"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まぶしくて　ほこらしくて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如此耀眼充满骄傲"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あこがれているだけでよかった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是憧憬着就很满足了"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "それなのに　こんなにも　心を(伝って)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "尽管如此为什么那道旋律（传递出来）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ふるえさせるメロディ　どうしてですか？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如此震颤着心灵呢？"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ありったけの情熱",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所有的激情"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こぼれおちる熱情",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "满溢而出的热情"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミにもらったもの",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你所赠予之物"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“怖れないでね”と",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "说着「不要害怕」"
+    },
+    {
+      "japanese": [
+        {
+          "text": "とまどう背を　押してくれた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "推了迷惘的我一把的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切な人――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "重要的人"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣きそうなときも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快要哭出来的时候"
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣いちゃったときも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不小心落泪的时候"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミがいてくれたね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你都在我身旁呢"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“はぐれないでね”と",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "说着「别走散啰」"
+    },
+    {
+      "japanese": [
+        {
+          "text": "寄りそい　手を引いてくれて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "牵着手伴我前进"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ありがとう――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "谢谢你"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ありったけの情熱",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所有的激情"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こぼれおちる熱情",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "满溢而出的热情"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミにもらったもの",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你所赠予之物"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“怖れないでね”と",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "说着「不要害怕」"
+    },
+    {
+      "japanese": [
+        {
+          "text": "とまどう背を　押してくれた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "推了迷惘的我一把的"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切な人――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "重要的人"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(いつも　今も　ありがとう)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（过去和现在都谢谢你了）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミにもらったものが、今",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你所赠予之物此刻"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(いつも　今も　ありがとう)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（过去和现在都谢谢你了）"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちを走らせている――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "使我们继续向前奔跑"
+    }
+  ],
+  "stickers": []
+}

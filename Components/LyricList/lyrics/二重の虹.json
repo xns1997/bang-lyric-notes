@@ -1,0 +1,606 @@
+{
+  "id": 0,
+  "title": "二重の虹(ダブル レインボウ)",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "雨上がり　傘を捨てて",
+          "pronunciation": "あめあがり　かさをすてて"
+        }
+      ],
+      "chinese": "雨过天晴，将伞丢掉吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "羽ばたく夢を",
+          "pronunciation": "はばたくゆめを"
+        },
+        {
+          "text": " ",
+          "pronunciation": ""
+        },
+        {
+          "text": "(見たんだ)",
+          "pronunciation": "(みたんだ)"
+        }
+      ],
+      "chinese": "那振翅高飞的梦想 (便见到了)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "虹の先の未来へ！",
+          "pronunciation": "にじのさきのみらいへ！"
+        }
+      ],
+      "chinese": "飞向彩虹那端的未来！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの日のキラキラ　覚えてますか？",
+          "pronunciation": "あのひのキラキラ　おぼえてますか？"
+        }
+      ],
+      "chinese": "还记得那一天的万丈光芒吗？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "それは　もう思い出ですか？",
+          "pronunciation": "それは　もうおもいでですか？"
+        }
+      ],
+      "chinese": "那是否已然成为回忆了呢？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "タイムマシンで行く場所は　ひとつ",
+          "pronunciation": "タイムマシンでいくばしょは　ひとつ"
+        }
+      ],
+      "chinese": "乘着时光机器要前往的地方仅有一处",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“",
+          "pronunciation": ""
+        },
+        {
+          "text": "現在（",
+          "pronunciation": "いま"
+        },
+        {
+          "text": "”しかないんだ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那就是「现在」！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "新しい",
+          "pronunciation": "あたらしい"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "私たちに",
+          "pronunciation": "わたしたちに"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "少しだけ",
+          "pronunciation": "すこしだけ"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "戸惑ったら",
+          "pronunciation": "とまどったら"
+        }
+      ],
+      "chinese": "一新的　我们　还在有少许　迷惘的话\n",
+      "role": "",
+      "color": "margin-left:0.625em;letter-spacing:0.625em"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まずは　ドキドキ　",
+          "pronunciation": ""
+        },
+        {
+          "text": "集めよう",
+          "pronunciation": "あつめよう"
+        }
+      ],
+      "chinese": "那首先就　那些雀跃心跳吧　收集",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "天気雨　通り抜けて",
+          "pronunciation": "てんきあめ　とおりぬけて"
+        }
+      ],
+      "chinese": "在太阳雨中横跨着的",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "二重にかかる",
+          "pronunciation": "ふたえにかかる"
+        },
+        {
+          "text": " ",
+          "pronunciation": ""
+        },
+        {
+          "text": "(七色)",
+          "pronunciation": "(なないろ)"
+        }
+      ],
+      "chinese": "双重的 （七色的）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "奇跡みたい",
+          "pronunciation": "きせきみたい"
+        },
+        {
+          "text": " (Double Rainbow)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "犹如奇迹一般的 (二重之虹)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をつなぎ　目と目あわせ　感じ続ける",
+          "pronunciation": "てをつなぎ　めとめあわせ　かんじつづける"
+        }
+      ],
+      "chinese": "携手并肩、四目相接、这股感觉会持续下去",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この気持ち",
+          "pronunciation": "このきもち"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "この瞬間",
+          "pronunciation": "このしゅんかん"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "この思い",
+          "pronunciation": "このおもい"
+        }
+      ],
+      "chinese": "这份心情　这个瞬间　这种想法"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“今”を生きてる",
+          "pronunciation": "“いま”をいきてる"
+        }
+      ],
+      "chinese": "要好好活在「现在」这个当下",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何も言えないのは　言葉だけが",
+          "pronunciation": "なにもいえないのは　ことばだけが"
+        }
+      ],
+      "chinese": "仅因为满溢出来的话语而无法做出抉择",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あふれて　選べないから",
+          "pronunciation": "あふれて　えらべないから\n"
+        }
+      ],
+      "chinese": "什么也说不出口",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手紙になんて書く？",
+          "pronunciation": "てがみになんてかく？"
+        }
+      ],
+      "chinese": "而信纸上又该写些什么内容呢？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷う前に　会いにいけばいい",
+          "pronunciation": "まようまえに　あいにいけばいい"
+        }
+      ],
+      "chinese": "在这迷惘的前方只要为相遇而勇往直前就好了",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "新しい",
+          "pronunciation": "あたらしい"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "私たちに",
+          "pronunciation": "わたしたちに"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "一秒で",
+          "pronunciation": "いちびょうで"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "変わってゆく",
+          "pronunciation": "かわってゆく"
+        }
+      ],
+      "chinese": "一新的　我们　就在这一秒内　地改变着\n",
+      "role": "",
+      "color": "margin-left:0.625em;letter-spacing:0.625em"
+    },
+    {
+      "japanese": [
+        {
+          "text": "“今”を",
+          "pronunciation": "“いま”を"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "今こそ",
+          "pronunciation": "いまこそ"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "始めよう",
+          "pronunciation": "はじめよう"
+        }
+      ],
+      "chinese": "「现在」　正是现在　启程吧",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと出会った",
+          "pronunciation": "キミとであった"
+        }
+      ],
+      "chinese": "与你相遇",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢をわけあった",
+          "pronunciation": "ゆめをわけあった"
+        }
+      ],
+      "chinese": "一同共享梦想",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何があったって",
+          "pronunciation": "なにがあったって"
+        }
+      ],
+      "chinese": "无论发生什么",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この瞬間がある",
+          "pronunciation": "このしゅんかんがある"
+        }
+      ],
+      "chinese": "在现在这个当下有",
+      "role": "花园多惠",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(just now！) できたてのスコア\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(就是现在！) 刚谱好的乐章\n",
+      "role": "牛込里美、市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(just now！) できたてのリリック\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(就是现在！) 刚完成的歌词\n",
+      "role": "花园多惠、山吹沙绫",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(just now！) ",
+          "pronunciation": ""
+        },
+        {
+          "text": "キミに届けたい！",
+          "pronunciation": "キミにとどけたい！"
+        }
+      ],
+      "chinese": "(就是现在！) 想全部传达给你！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "雨上がり　傘を捨てて",
+          "pronunciation": "あめあがり　かさをすてて"
+        }
+      ],
+      "chinese": "雨过天晴，将伞丢掉吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "二重にかかる",
+          "pronunciation": "ふたえにかかる"
+        },
+        {
+          "text": " ",
+          "pronunciation": ""
+        },
+        {
+          "text": "(七色)",
+          "pronunciation": "(なないろ)"
+        }
+      ],
+      "chinese": "天空便挂上了二重的 (七色的)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝いてる",
+          "pronunciation": "かがやいてる"
+        },
+        {
+          "text": " (Double Rainbow)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "闪耀着的 (二重之虹)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "手をつなぎ　目と目あわせ　準備いいかな？",
+          "pronunciation": "てをつなぎ　めとめあわせ　じゅんびいいかな？"
+        }
+      ],
+      "chinese": "携手并肩、四目相接、都准备好了吗？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今すぐに",
+          "pronunciation": "いますぐに"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "踏みだして",
+          "pronunciation": "ふみだして"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "踏みしめて",
+          "pronunciation": "ふみしめて"
+        }
+      ],
+      "chinese": "现在马上　迈步向前　脚踏实地",
+      "role": "",
+      "color": "margin-left:0.25em;letter-spacing:0.25em"
+    },
+    {
+      "japanese": [
+        {
+          "text": "虹を渡ろう！",
+          "pronunciation": "にじをわたろう！"
+        }
+      ],
+      "chinese": "跨过那道彩虹吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "蒼い空に",
+          "pronunciation": "あおいそらに"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "手を伸ばして、",
+          "pronunciation": "てをのばして、"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "耳を澄ませば、",
+          "pronunciation": "みみをすませば、"
+        }
+      ],
+      "chinese": "蓝的天空　伸出双手　侧耳而听的话\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "始まりの音がした――。",
+          "pronunciation": "はじまりのおとがした――。\n"
+        }
+      ],
+      "chinese": "就会听见那起始的声音——。",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

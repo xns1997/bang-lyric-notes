@@ -1,0 +1,578 @@
+{
+  "id": 0,
+  "title": "Photograph",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "来週生まれる　うさぎの赤ちゃん",
+          "pronunciation": "らいしゅううまれる　うさぎのあかちゃん"
+        }
+      ],
+      "chinese": "兔子的小宝宝　下星期将会诞生",
+      "role": "花园多惠",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "教務棟の甘すぎ缶コーヒー",
+          "pronunciation": "きょうむとうのあますぎかんコーヒー"
+        }
+      ],
+      "chinese": "教学楼里太过甜的罐装咖啡",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "学食のメニュー　カレー派？　パスタ派？",
+          "pronunciation": "がくしょくのメニュー　カレーは？　パスタは？"
+        }
+      ],
+      "chinese": "学生餐厅的菜单　咖哩派？　义大利面派？",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この門で出会った",
+          "pronunciation": "このもんでであった"
+        },
+        {
+          "text": "キミの吐息",
+          "pronunciation": "キミのといき"
+        }
+      ],
+      "chinese": "在这门前碰见你发出的叹息",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切な友だちと　仲直りできた日――",
+          "pronunciation": "たいせつなともだちと　なかなおりできたひ――"
+        }
+      ],
+      "chinese": "与最重要的好朋友们　重修旧好的那一天――",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あれもしたい　これもしたいよね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这件事想要做　那件事也想尝试呢",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(前より)",
+          "pronunciation": "(まえより)"
+        },
+        {
+          "text": "キミは(よくばり)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(比起之前)更加的(贪心的你)",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ときめき溢れた日――",
+          "pronunciation": "ときめきあふれたひ――"
+        }
+      ],
+      "chinese": "充满喜悦悸动的那天――",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Photograph",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Photograph",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "思い出は色あせないままで",
+          "pronunciation": "おもいではいろあせないままで"
+        }
+      ],
+      "chinese": "装著过去的回忆依然生动不退色",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今のわたしたちへと",
+          "pronunciation": "いまのわたしたちへと"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "繋がってる",
+          "pronunciation": "つながってる"
+        }
+      ],
+      "chinese": "将现今的我们紧紧地　连系在一起",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Photograph",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Photograph",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛おしい記憶のかけらたち",
+          "pronunciation": "いとおしいきおくのかけらたち\n"
+        }
+      ],
+      "chinese": "令人怜爱的那些记忆的碎片",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "とびっきりの一枚は",
+          "pronunciation": "とびっきりのいちまいは\n"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "まだこの先に",
+          "pronunciation": "まだこのさきに"
+        }
+      ],
+      "chinese": "最为出色的那枚回忆　由现在开始编织",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まだこの先に――",
+          "pronunciation": "まだこのさきに――"
+        }
+      ],
+      "chinese": "由现在开始编织――",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "放課後みんなでどこか出かけよう",
+          "pronunciation": "ほうかごみんなでどこかでかけよう"
+        }
+      ],
+      "chinese": "放学之后我们大家找个地方逛逛吧",
+      "role": "花园多惠",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "話は尽きなくて行きそびれた",
+          "pronunciation": "はなしはつきなくていきそびれた"
+        }
+      ],
+      "chinese": "聊天聊得太过尽兴不小心忘了时间",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "初めてのライブ　緊張しすぎて",
+          "pronunciation": "はじめてのライブ　きんちょうしすぎて"
+        }
+      ],
+      "chinese": "初次参加的Live　太过紧张了",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "震えていたキミの",
+          "pronunciation": "ふるえていたキミの"
+        },
+        {
+          "text": "手を握った",
+          "pronunciation": "てをにぎった"
+        }
+      ],
+      "chinese": "将你那不停颤抖的手紧紧地握住",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何でもない景色がレンズの向こう側",
+          "pronunciation": "なんでもないけしきがレンズのむこうがわ"
+        }
+      ],
+      "chinese": "映照在镜头另一侧那平淡无味的景色",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "時を戻す　カメラ手に入れて",
+          "pronunciation": "ときをもどす　カメラてにいれて"
+        }
+      ],
+      "chinese": "就让时光倒流　拿起手中的照相机",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(永遠)",
+          "pronunciation": "(えいえん)"
+        },
+        {
+          "text": "そっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "(閉じ込め)",
+          "pronunciation": "(とじこめ)"
+        }
+      ],
+      "chinese": "(永远)轻轻地(将它封入)",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "胸の奥にしまう",
+          "pronunciation": "むねのおくにしまう"
+        }
+      ],
+      "chinese": "将它收藏在内心深处",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Photograph",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Photograph",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "フィルムが　まだまだ足りないよ",
+          "pronunciation": "フィルムが　まだまだたりないよ"
+        }
+      ],
+      "chinese": "拿来纪录的 底片还远远地不够呢",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "目に映るもの全部",
+          "pronunciation": "めにうつるものぜんぶ"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "残したいから",
+          "pronunciation": "のこしたいから"
+        }
+      ],
+      "chinese": "想将映在眼里的一切　全部都保留下来",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Photograph",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Photograph",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミのこともっともっと知りたい",
+          "pronunciation": "キミのこともっともっとしりたい"
+        }
+      ],
+      "chinese": "还要想知道更多关于你的事情",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日はどんな笑顔を",
+          "pronunciation": "きょうはどんなえがおを\n"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "見せてくれるの？",
+          "pronunciation": "みせてくれるの？"
+        }
+      ],
+      "chinese": "你今天会向我展露　什么样的笑容呢?",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "この校舎に初めて",
+          "pronunciation": "このこうしゃにはじめて"
+        },
+        {
+          "text": "(入った日)",
+          "pronunciation": "(はいったひ)"
+        }
+      ],
+      "chinese": "自从初次踏进这校舍(的那一天)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "全てがキラキラして見えた",
+          "pronunciation": "すべてがキラキラしてみえた"
+        },
+        {
+          "text": "(白い壁さえも)",
+          "pronunciation": "(しろいかべさえも)"
+        }
+      ],
+      "chinese": "所经历的一切全部都闪闪发光(连这面白色的墙也)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Photograph　",
+          "pronunciation": ""
+        },
+        {
+          "text": "覚えてますか？",
+          "pronunciation": "おぼえてますか？"
+        }
+      ],
+      "chinese": "Photograph　你还记得吗?",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Photograph",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Photograph",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思い出",
+          "pronunciation": "おもいで"
+        },
+        {
+          "text": "がわたしたちを",
+          "pronunciation": ""
+        },
+        {
+          "text": "形作（",
+          "pronunciation": "つく"
+        },
+        {
+          "text": "る",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这本由回忆编织名为我们的相簿",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ときどき取りだしては",
+          "pronunciation": "ときどきとりだしては"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "確かめてみる",
+          "pronunciation": "たしかめてみる"
+        }
+      ],
+      "chinese": "不时地将它翻开去感受　回味过去的自己",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Photograph",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Photograph",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛おしい記憶のかけらたち",
+          "pronunciation": "いとおしいきおくのかけらたち\n"
+        }
+      ],
+      "chinese": "令人怜爱的那些记忆的碎片",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "とびっきりの一枚は",
+          "pronunciation": "とびっきりのいちまいは\n"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "まだこの先に",
+          "pronunciation": "まだこのさきに"
+        }
+      ],
+      "chinese": "最为出色的那枚回忆　由现在开始编织",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まだこの先に――",
+          "pronunciation": "まだこのさきに――"
+        }
+      ],
+      "chinese": "由现在开始编织――",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

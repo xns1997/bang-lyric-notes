@@ -1,0 +1,487 @@
+{
+  "id": 0,
+  "title": "ガールズコード",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "明日みんな　なに着て行くの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家明天会穿着怎么样的衣服呢？"
+    },
+    {
+      "japanese": [
+        {
+          "text": "真夜中メッセージおくったのに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "其实半夜里已经发了短信"
+    },
+    {
+      "japanese": [
+        {
+          "text": "既読はゼロ(^^;)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "然而并没有被看到(^^;)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "久しぶり　フツーの日曜日",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "久违的普通的周日"
+    },
+    {
+      "japanese": [
+        {
+          "text": "女の子のコード　思いだして",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "脑海中回想起 那属于少女的暗语"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "買い物して　映画観て王道で泣く？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是商店购物之后 看电影时如同惯例一般的哭泣？"
+    },
+    {
+      "japanese": [
+        {
+          "text": "お誕生日　近い人特別な席に座って",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还是生日的时候 亲近的人坐在特别的座位上"
+    },
+    {
+      "japanese": [
+        {
+          "text": "別腹リクエストする？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要多吃一点的心情？"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ガールズコード♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "少女们的暗语♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "季節の変わり目　暗黙の了解",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "安静地感受着这季节的流转"
+    },
+    {
+      "japanese": [
+        {
+          "text": "寂しいことも　泣いちゃうことも言わない約束なのに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "明明都已经约好了 别说那孤单又伤心的话"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしは　もしかしてみんなと　出会うため",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "或许我正是因为遇见了大家"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ギターを好きになったの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "才开始喜欢上的吉他也说不定？"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そんなことを真顔で　言わないでよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "别用那么认真地表情说出这些话啦"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "キラプリから　ドリンクバーへ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从闪闪发亮的甜点到自助饮料"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ヒゲはマシ　アイスはマシマシ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "拿了又拿的冰淇凌 吃到嘴边都生出了白胡子"
+    },
+    {
+      "japanese": [
+        {
+          "text": "お腹イタイ(^^;)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "肚子好痛(^^;)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "その笑顔ずるいよ　でも好き",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这个笑容太狡猾啦 可是却很喜欢"
+    },
+    {
+      "japanese": [
+        {
+          "text": "悩みごととか　忘れてしまおう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "烦心事什么的 全都抛在脑后了"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "握るのは寿司とマイク！　カラオケ行こう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "手里握着寿司与话筒！ 去唱卡拉OK吧！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ハモりハモられシアワセ一秒ごと　感じている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你和我的声音调谐在一起的每一秒 都能感受到幸福"
+    },
+    {
+      "japanese": [
+        {
+          "text": "混じりっけのない休日",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这才是纯粹的休息日啊"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ガールズコード♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "少女们的暗语♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "真夏と秋では　歌う曲が違う",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "仲夏跟秋天相比 要唱的歌也不一样"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Check Check One Two！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Check Check One Two!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Check Check Check One Two！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Check Check Check One Two!"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思い切り羽根のばして",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "尽情地展开双翅飞翔吧"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "急に寂しくって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "突然间陷入了沉寂"
+    },
+    {
+      "japanese": [
+        {
+          "text": "このまま　帰りたくないって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是还不想就这样结束"
+    },
+    {
+      "japanese": [
+        {
+          "text": "言わないように我慢していたことを言いそうです",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快要忍不住说出那一直忍耐着说不出来的话了"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "もう夏がすぎ　秋の風が吹いてた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "夏天就要过去 秋风已悄然而至"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日またね　また明日ね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "明天再见呢 明天再见吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "月に向かってハイ！チーズしたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "拿出手机向着月亮喊出“嗨茄子”的话"
+    },
+    {
+      "japanese": [
+        {
+          "text": "笑顔をつくってくれた気がした",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "应该就能在拍下的照片中创造笑容了吧"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ガールズコード♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "少女们的暗语♪"
+    },
+    {
+      "japanese": [
+        {
+          "text": "休日のキミに　サプライズはいらない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "休息日的你 并不需要什么惊喜"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ステキな言葉　愉快な仕草",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "说着开心的话 举止也十分愉快"
+    },
+    {
+      "japanese": [
+        {
+          "text": "無敵の笑顔　全開！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无敌的笑容全开！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "急に嬉しくって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "突然间开心了起来"
+    },
+    {
+      "japanese": [
+        {
+          "text": "抱きついたり抱きつかれたり",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有时抱紧着有时又被抱着的感觉"
+    },
+    {
+      "japanese": [
+        {
+          "text": "でもどうしよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "可是该怎么办啊"
+    },
+    {
+      "japanese": [
+        {
+          "text": "帰りたくない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不想就这样回家"
+    },
+    {
+      "japanese": [
+        {
+          "text": "お願い あと少しだけ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "拜托了 再一小会就好"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ベンチに腰かけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这长凳上再坐会吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あと五分だけ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就五分钟就好"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "呐"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夜を止めて夜を止めて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让时间停在这个夜晚吧"
+    }
+  ],
+  "stickers": []
+}

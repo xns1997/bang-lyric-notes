@@ -1,0 +1,1214 @@
+{
+  "id": 0,
+  "title": "イントロダクション",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0077DD" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "今",
+          "pronunciation": "（いま）"
+        },
+        {
+          "text": "もずっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "覚",
+          "pronunciation": "（おぼ）"
+        },
+        {
+          "text": "えているんだよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "直到今天我都还记着哦",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "それはずっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "描",
+          "pronunciation": "（えが）"
+        },
+        {
+          "text": "いてた ",
+          "pronunciation": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）"
+        },
+        {
+          "text": "のイントロ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那是一直描绘的 未来的序曲",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "奇跡",
+          "pronunciation": "（きせき）"
+        },
+        {
+          "text": "みたいだね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就像奇迹一样呢",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "どこまでもほら",
+          "pronunciation": ""
+        },
+        {
+          "text": "行",
+          "pronunciation": "（い）"
+        },
+        {
+          "text": "こう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不论哪里都一起去吧",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ、",
+          "pronunciation": ""
+        },
+        {
+          "text": "始",
+          "pronunciation": "（はじ）"
+        },
+        {
+          "text": "まりはきっと ",
+          "pronunciation": ""
+        },
+        {
+          "text": "遥",
+          "pronunciation": "（はる）"
+        },
+        {
+          "text": "か",
+          "pronunciation": ""
+        },
+        {
+          "text": "昔",
+          "pronunciation": "（むかし）"
+        },
+        {
+          "text": "からずっと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "呐，开端一定是 早在遥远的过去",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "神様",
+          "pronunciation": "（かみさま）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "決",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "めてたこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就已经被神明大人决定的事",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "なんて",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "うほど",
+          "pronunciation": ""
+        },
+        {
+          "text": "素敵",
+          "pronunciation": "（すてき）"
+        },
+        {
+          "text": "な",
+          "pronunciation": ""
+        },
+        {
+          "text": "毎日",
+          "pronunciation": "（まいにち）"
+        }
+      ],
+      "chinese": "我每天都会这么想着",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ、それでも",
+          "pronunciation": ""
+        },
+        {
+          "text": "時々",
+          "pronunciation": "（ときどき）"
+        }
+      ],
+      "chinese": "呐，即使如此",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣",
+          "pronunciation": "（な）"
+        },
+        {
+          "text": "きたくなる",
+          "pronunciation": ""
+        },
+        {
+          "text": "日",
+          "pronunciation": "（ひ）"
+        },
+        {
+          "text": "もあるけど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "偶尔也会有想要哭泣的日子",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつでもみんながいるから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为一直有大家在身旁",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "前",
+          "pronunciation": "（まえ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）"
+        },
+        {
+          "text": "いて",
+          "pronunciation": ""
+        },
+        {
+          "text": "歩",
+          "pronunciation": "（ある）"
+        },
+        {
+          "text": "けんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "便又能向前迈进了",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "五",
+          "pronunciation": "（いつ）"
+        },
+        {
+          "text": "つ",
+          "pronunciation": ""
+        },
+        {
+          "text": "重",
+          "pronunciation": "（かさ）"
+        },
+        {
+          "text": "なる",
+          "pronunciation": ""
+        },
+        {
+          "text": "音",
+          "pronunciation": "（おと）"
+        }
+      ],
+      "chinese": "五个声音交叠在一起",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "響",
+          "pronunciation": "（ひび）"
+        },
+        {
+          "text": "くメロディーがあれば",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只要有如此奏响的旋律",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつでもほらどこでも",
+          "pronunciation": ""
+        },
+        {
+          "text": "何度",
+          "pronunciation": "（なんど）"
+        },
+        {
+          "text": "でも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论何时无论何地无论多少次",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そう",
+          "pronunciation": ""
+        },
+        {
+          "text": "私",
+          "pronunciation": "（わたし）"
+        },
+        {
+          "text": "たちのステージになる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都会成为我们的舞台",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "単純",
+          "pronunciation": "（たんじゅん）"
+        },
+        {
+          "text": "な",
+          "pronunciation": ""
+        },
+        {
+          "text": "日々",
+          "pronunciation": "（ひび）"
+        },
+        {
+          "text": "がキラキラ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "简单的日子在闪闪发光",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今",
+          "pronunciation": "（いま）"
+        },
+        {
+          "text": "退屈",
+          "pronunciation": "（たいくつ）"
+        },
+        {
+          "text": "なんて",
+          "pronunciation": ""
+        },
+        {
+          "text": "要",
+          "pronunciation": "（い）"
+        },
+        {
+          "text": "らないね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在完全不需要寂寞呢",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつでも",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "っていること",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我一直都在想着",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "出会",
+          "pronunciation": "（であ）"
+        },
+        {
+          "text": "えたことが",
+          "pronunciation": ""
+        },
+        {
+          "text": "本当",
+          "pronunciation": "（ほんとう）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "嬉",
+          "pronunciation": "（うれ）"
+        },
+        {
+          "text": "しいんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "能与大家相遇真是太好了",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日",
+          "pronunciation": "（きょう）"
+        },
+        {
+          "text": "だってなんかドキドキしてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天也不知为何心动不已",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切",
+          "pronunciation": "（たいせつ）"
+        },
+        {
+          "text": "なものが",
+          "pronunciation": ""
+        },
+        {
+          "text": "増",
+          "pronunciation": "（ふ）"
+        },
+        {
+          "text": "えてく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "重要的事物还在不断增加",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "これからもずっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "変",
+          "pronunciation": "（か）"
+        },
+        {
+          "text": "わらず",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今后也想一如既往的 ",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "騒",
+          "pronunciation": "（さわ）"
+        },
+        {
+          "text": "がしい",
+          "pronunciation": ""
+        },
+        {
+          "text": "毎日",
+          "pronunciation": "（まいにち）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将这吵吵闹闹的每一天",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ぎゅっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "抱",
+          "pronunciation": "（だ）"
+        },
+        {
+          "text": "きしめていたいよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都紧紧抱在怀中",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "いが",
+          "pronunciation": ""
+        },
+        {
+          "text": "溢",
+          "pronunciation": "（あふ）"
+        },
+        {
+          "text": "れすぎて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为满溢的思念 ",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "涙",
+          "pronunciation": "（なみだ）"
+        },
+        {
+          "text": "流",
+          "pronunciation": "（なが）"
+        },
+        {
+          "text": "れたあの",
+          "pronunciation": ""
+        },
+        {
+          "text": "日",
+          "pronunciation": "（ひ）"
+        },
+        {
+          "text": "もきっとほら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "而流泪的那天也一定",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今",
+          "pronunciation": "（いま）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "繋",
+          "pronunciation": "（つな）"
+        },
+        {
+          "text": "がる ",
+          "pronunciation": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "続",
+          "pronunciation": "（つづ）"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "连接着现在 延续向未来",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "前",
+          "pronunciation": "（まえ）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "見",
+          "pronunciation": "（み）"
+        },
+        {
+          "text": "えなくなりそうな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使是看不见前路的时候 ",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "時",
+          "pronunciation": "（とき）"
+        },
+        {
+          "text": "も",
+          "pronunciation": ""
+        },
+        {
+          "text": "大丈夫",
+          "pronunciation": "（たいじょうぶ）"
+        },
+        {
+          "text": "だって",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "うのは",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "也觉得没有关系",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんながいるから\n                    ",
+          "pronunciation": ""
+        },
+        {
+          "text": "一人",
+          "pronunciation": "（ひとり）"
+        },
+        {
+          "text": "じゃない！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是因为有大家在 我不是孤身一人！",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ねえ、",
+          "pronunciation": ""
+        },
+        {
+          "text": "覚",
+          "pronunciation": "（おぼ）"
+        },
+        {
+          "text": "えてるかな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "呐，还记得吗",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "あんなことこんなこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这样那样的点点滴滴",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "振",
+          "pronunciation": "（ふ）"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "返",
+          "pronunciation": "（かえ）"
+        },
+        {
+          "text": "れば",
+          "pronunciation": ""
+        },
+        {
+          "text": "色",
+          "pronunciation": "（いろ）"
+        },
+        {
+          "text": "んな",
+          "pronunciation": ""
+        },
+        {
+          "text": "出来事",
+          "pronunciation": "（できこと）"
+        }
+      ],
+      "chinese": "回望过去各种各样的事情",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "続",
+          "pronunciation": "（つづ）"
+        },
+        {
+          "text": "きを",
+          "pronunciation": ""
+        },
+        {
+          "text": "書",
+          "pronunciation": "（か）"
+        },
+        {
+          "text": "き",
+          "pronunciation": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "（だ）"
+        },
+        {
+          "text": "そうよ",
+          "pronunciation": ""
+        },
+        {
+          "text": "何回",
+          "pronunciation": "（なんかい）"
+        },
+        {
+          "text": "でも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我们一起书写后续吧",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "バイバイそれじゃまた",
+          "pronunciation": ""
+        },
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        }
+      ],
+      "chinese": "说完「拜拜 我们明天见」后",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "帰",
+          "pronunciation": "（かえ）"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "道",
+          "pronunciation": "（みち）"
+        },
+        {
+          "text": "で",
+          "pronunciation": ""
+        },
+        {
+          "text": "口",
+          "pronunciation": "（くち）"
+        },
+        {
+          "text": "ずさんだ",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "は",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在回家的路上哼唱的那首歌",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "初",
+          "pronunciation": "（はじ）"
+        },
+        {
+          "text": "めましてのメロディー",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都是初次见面时的旋律",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "早",
+          "pronunciation": "（はや）"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        },
+        {
+          "text": "聴",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "かせたいな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "好想快点让大家听到",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "早",
+          "pronunciation": "（はや）"
+        },
+        {
+          "text": "く",
+          "pronunciation": ""
+        },
+        {
+          "text": "会",
+          "pronunciation": "（あ）"
+        },
+        {
+          "text": "いたいな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "好想快点见到大家",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "単純",
+          "pronunciation": "（たんじゅん）"
+        },
+        {
+          "text": "な",
+          "pronunciation": ""
+        },
+        {
+          "text": "日々",
+          "pronunciation": "（ひび）"
+        },
+        {
+          "text": "がキラキラ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "简单的日子在闪闪发光",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今",
+          "pronunciation": "（いま）"
+        },
+        {
+          "text": "退屈",
+          "pronunciation": "（たいくつ）"
+        },
+        {
+          "text": "なんて",
+          "pronunciation": ""
+        },
+        {
+          "text": "要",
+          "pronunciation": "（い）"
+        },
+        {
+          "text": "らないね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在完全不需要寂寞呢",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつでも",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "っていること",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我一直都在想着",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "出会",
+          "pronunciation": "（であ）"
+        },
+        {
+          "text": "えたことが",
+          "pronunciation": ""
+        },
+        {
+          "text": "本当",
+          "pronunciation": "（ほんとう）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "嬉",
+          "pronunciation": "（うれ）"
+        },
+        {
+          "text": "しいんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "能与大家相遇真是太好了",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日",
+          "pronunciation": "（きょう）"
+        },
+        {
+          "text": "だってなんかドキドキしてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天也在心动不已",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切",
+          "pronunciation": "（たいせつ）"
+        },
+        {
+          "text": "なもの",
+          "pronunciation": ""
+        },
+        {
+          "text": "溢",
+          "pronunciation": "（あふ）"
+        },
+        {
+          "text": "れてく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "重要的事物还在不断增加",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "これからもずっと",
+          "pronunciation": ""
+        },
+        {
+          "text": "変",
+          "pronunciation": "（か）"
+        },
+        {
+          "text": "わらず",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今后也想一如既往的 ",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "騒",
+          "pronunciation": "（さわ）"
+        },
+        {
+          "text": "がしい",
+          "pronunciation": ""
+        },
+        {
+          "text": "毎日",
+          "pronunciation": "（まいにち）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将这吵吵闹闹的每一天",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大好",
+          "pronunciation": "（だいす）"
+        },
+        {
+          "text": "きな",
+          "pronunciation": ""
+        },
+        {
+          "text": "君",
+          "pronunciation": "（きみ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将最喜欢的你们",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "出会",
+          "pronunciation": "（であ）"
+        },
+        {
+          "text": "えた",
+          "pronunciation": ""
+        },
+        {
+          "text": "奇跡",
+          "pronunciation": "（きせき）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将相遇的奇迹",
+      "role": "合唱",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "抱",
+          "pronunciation": "（だ）"
+        },
+        {
+          "text": "きしめていたいんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都紧紧地抱在怀中",
+      "role": "合唱",
+      "color": ""
+    }
+  ],
+  "stickers": []
+}

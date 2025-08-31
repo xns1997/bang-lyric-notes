@@ -1,0 +1,1049 @@
+{
+  "id": 0,
+  "title": "ぽっぴん'どりーむ！",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0077DD" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "上手にできるかな？(Yeah!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "能够漂亮地完成吗？(Yeah!)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAPIPOPAN!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAPIPOPAN!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPON!\n                        PIPAPON!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPON!\n                        PIPAPON!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPOPIPAPON!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPOPIPAPON!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "地球はまあるくて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "圆滚滚的地球",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "真っすぐ立っていられない？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "仿佛让人一刻都站不住？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ころころ転がって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "咕噜咕噜地转动着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "気がつけば君とぶつかった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "才发觉已经碰上了你",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAPIPOPAN!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAPIPOPAN!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPON!\n                        PIPAPON!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPON!\n                        PIPAPON!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPOPIPAPON!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPOPIPAPON!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "どこへでも行けちゃうパスポート",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "仿佛能够去往天涯海角的护照",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "空と海が出会う島へ行こう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与天空和海洋相会 向着岛屿进发吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Take Me On(Take\n                        On Me)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Take Me On(Take\n                        On Me)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Make My Dream(Make\n                        Your Dream)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Make My Dream(Make\n                        Your Dream)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "一人じゃできないこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "独自一人无法做到的事情",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなでやろう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家一起来完成吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "初めてのこと始めよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让我们开始最初的尝试吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "宇宙に向かって Peace!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着宇宙 摆出Peace!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(DokiDoki\n                        Dive)Poppin’Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(DokiDoki\n                        Dive)Poppin’Dream!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(KiraKira\n                        La)Rockin’Smile!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(KiraKira\n                        La)Rockin’Smile!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ready\n                        Go!)せーので夢追いかけよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Ready\n                        Go!)去追逐梦想吧",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(DoとMiとSol)Poppin’Style!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Do和Mi和Sol)Poppin’Style!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ReとFaとLa)奏でるコードは",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Re和Fa和La)为了将奏响的和弦",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Far\n                        Away)遠く 届けるように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Far\n                        Away)传递到更远的地方",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "跳ねまわる夢たち！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不停跃动的无数梦想！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAPIPOPAN!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAPIPOPAN!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "“大好き”を追いかけよう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去追寻所爱之物吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAPIPOPAN!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAPIPOPAN!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPON!\n                        PIPAPON!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPON!\n                        PIPAPON!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPOPIPAPON!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPOPIPAPON!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "パンはパンだけど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "面包就是面包哦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "食べられないパンはなに？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "什么面包是不能吃的？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ジャパン？ フライパン？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Japan？ Frypan？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ううん違うの It is POPPINPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不是哦\n                    It is POPPINPAN!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAPIPOPAN!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAPIPOPAN!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPON!\n                        PIPAPON!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPON!\n                        PIPAPON!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPOPIPAPON!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPOPIPAPON!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "可愛く\n                    優しく 楽しいこと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "可爱的\n                    温柔的 让人开心的事情",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "喉元まで出かけている言葉",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快要从口中说出的话语",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "言っちゃいな(やっちゃいな)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "说出来吧(动起来吧)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "行っちゃいな(ノッちゃいな)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "出发吧(乘上去吧)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "乗り遅れないでね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要迟到了哦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あのバスにだけは",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只有那辆巴士",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "待って！ ねえちょっと待って",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "等等！\n                    呐再等一下",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "世界の果てまで Chase!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "直到世界尽头 追赶!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(DokiDoki\n                        Dive)Poppin’Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(DokiDoki\n                        Dive)Poppin’Dream!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(KiraKira\n                        La)Rockin’Smile!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(KiraKira\n                        La)Rockin’Smile!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ready\n                        Go!)えいやで夢を描こうよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Ready\n                        Go!)去描绘梦想吧！",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(WakuWaku\n                        Time)Poppin’Flight",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(WakuWaku\n                        Time)Poppin’Flight",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(FuwaFuwa\n                        Wa)Rockin’Cloud",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(FuwaFuwa\n                        Wa)Rockin’Cloud",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Take\n                        Off)遠く 羽ばたけ空へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Take\n                        Off)展翅 向着更遥远的天空",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢をうちあけたい",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想大声喊出我们的梦想",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN! POPIPAPIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN! POPIPAPIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "“大好き”をつかまえよう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "紧紧抓住所爱之物吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "DOKI\n                        DOKI JUMP!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "DOKI\n                        DOKI JUMP!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Poppin’Dream!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Poppin’Dream!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAPIPOPAN!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAPIPOPAN!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPON!\n                        PIPAPON!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPON!\n                        PIPAPON!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "PAPIPOPIPAPON!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "PAPIPOPIPAPON!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "どこへでも行けちゃう女の子",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "仿佛能够去往天涯海角的女孩们",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "青と白\n                    輝く島へ行こう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着那苍蓝和纯白 闪耀的岛屿出发吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Take Me On(Take\n                        On Me)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Take Me On(Take\n                        On Me)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Make My Dream(Make\n                        Your Dream)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Make My Dream(Make\n                        Your Dream)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "乗り遅れないでね",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不要迟到了哦",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "飛行機だけには",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只有在飞机上",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝く街見下ろそう(いいかも)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向下望去 看看那闪亮的街道吧(行吧)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いいよね？(いいでしょ？)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "可以吗？(可以吧？)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いいかな？(いいってば！)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "可以吗？(好吧！)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "眩しい空から Yes!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从耀眼的天空看下去 Yes!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(DokiDoki\n                        Dive)Poppin’Dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(DokiDoki\n                        Dive)Poppin’Dream!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(KiraKira\n                        La)Rockin’Smile!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(KiraKira\n                        La)Rockin’Smile!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ready\n                        Go!)せーので夢追いかけよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Ready\n                        Go!)去追逐梦想吧",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(DoとMiとSol)Poppin’Style!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Do和Mi和Sol)Poppin’Style!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(ReとFaとLa)奏でるコードは",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Re和Fa和La)为了将奏响的和弦",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Far\n                        Away)遠く 届けるように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Far\n                        Away)传递到更远的地方",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "跳ねまわる夢たち！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不停跃动的无数梦想！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAN!\n                        PIPOPAN!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAN!\n                        PIPOPAN!",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "POPIPAPIPOPAN!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "POPIPAPIPOPAN!\n",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "“大好き”を抱きしめよう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去抱紧所爱之物吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "上手にできました！(Yeah!)\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "漂亮地完成了！(Yeah!)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

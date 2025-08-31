@@ -1,0 +1,861 @@
+{
+  "id": 0,
+  "title": "アニバーサリー",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "去年の今日を　思いだして（唄おう）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "回想起去年的今日（歌唱吧）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Anniversary\n                    Day!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Anniversary\n                    Day!（纪念日）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Happy time, Happy\n                    live,",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Happy time, Happy\n                    live,",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Happy\n                    thing　仕掛けよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Happy thing\n                    让我们着手开始吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Happy life, Happy\n                    dayのサプライズ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Happy life, Happy\n                    day的surprise！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日は何記念日だっけ？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "今天是什么纪念日来着？",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（わかる人いますか？）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（有人知道吗？）",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "大事な想い出　かみしめる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "细细回味这些宝贵的回忆",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（特別）アニバーサリー",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(特别的)\n                    Anniversary",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "お揃いのリストバンド",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一致的腕带\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（内緒のプレゼント）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（秘密的礼物）",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "見つめてる　ずっと宝物だよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我们所注视的那些\n                    一直都是宝物",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "五人で唄った――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "五人和声歌唱\n",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "初めてお泊まり――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "第一次借宿\n",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "初めてトモダチができた――\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "第一次交到朋友",
+      "role": "花园多惠&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何年経っても　何世紀過ぎても",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论经过多少年\n                    多少世纪",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ずっと忘れたくない（覚えていようよ）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "都从未想忘记\n                    （会一直铭记哟）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "たぶんそんな　記念日！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大概这就是纪念日吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そうだ（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "没错(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "果てしなくて（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使没有尽头(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "遠くたって\n                        （Yeah!）",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使遥不可及(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝き待ってる場所を（夢見ている）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那闪耀期待的地方（会如梦中所见）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの日誓ったように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如那天起誓的一样",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "前へ進もうね（Yes!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "勇往前行(Yes!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "記念日は（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "纪念日(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "増えていく（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还在不断增多(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "宝物は増えていく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "宝物在不断增多",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（サプライズ気味に）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（我想送给你surprise）",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちの　素敵な出会いを　祝おう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为我们美好的相遇\n                    献上祝福",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "よみがえる一体感（なんて緊張感！）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "焕然一新的一体感（甚至还有紧张感！）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ポピパピポパポピパパピポパ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "popipa pipopa\n                    popipapapipopa！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（ドキドキ）焼き付いている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（心动不已）刻在骨子里",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなで立ったステージ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家一起登台\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（感動がフラッシュバック）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（感动flash\n                    back）",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "かけがえない記憶　キラキラしてる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无可替代的记忆闪闪发亮",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "放課後おしゃべり――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "放课后的闲聊\n",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "勇気をもらった――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "给予我勇气\n",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "中庭でお弁当食べた――\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在院子里一起吃便当",
+      "role": "花园多惠&市谷有咲",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "にっこり笑った　キミがいてくれたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "微笑的\n                    你在我身边的话",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "他に何もいらない（そばにいてほしい）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就已心满意足\n                    (想让你陪伴在身旁)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "たぶんそんな　記念日！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大概这就是纪念日吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "もっと（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "更多地(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "思い出を（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去增添(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "増やそうよ（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "回忆吧(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝き待ってる場所を（夢見ながら）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那闪耀期待的地方（会如梦中所见）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの日誓ったように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如那天起誓的一样",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "前へ進もうね（Yes!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "勇往前行(Yes!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "パーティは（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Party(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "続いてく（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还在继续(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来へと続いていく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着未来不断前行",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（五人だけじゃない）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（不止五人）\n",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちの　素敵な未来を　祈ろう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为我们美好的的未来\n                    祈愿吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "Happy time, Happy\n                    live,",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Happy time, Happy\n                    live,",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Happy\n                    thing　仕掛けよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Happy thing\n                    让我们着手开始吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Happy life, Happy\n                    dayのサプライズ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Happy life, Happy\n                    day的surprise",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何年経っても　何時代になっても",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论经过多少年\n                    多少世纪",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "変わらないと思える（不変のミラクル）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我想它都不会改变（不变的miracle）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "たぶんそんな　記念日！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大概这就是纪念日吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "そうだ（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "没错(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "果てしなくて（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使没有尽头(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "遠くたって（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即使遥不可及(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝き待ってる場所を（夢見ている）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那闪耀期待的地方（会如梦中所见）",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの日誓ったように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "如那天起誓的一样",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "前へ進もうね（Yes!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "勇往前行(Yes!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "記念日は（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "纪念日(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "増えていく（Yeah!）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还在不断增多(Yeah!)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "宝物は増えていく",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "宝物在不断增多",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（サプライズ気味に）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（我想送给你surprise）",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちの幸せな",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向我们幸运的\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（巡り合いに感謝しながら）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（同时感谢这段邂逅）",
+      "role": "除户山香澄外全员",
+      "color": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちの　Anniversary Day　祝おう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "属于我们的Anniversary Day\n                    献上祝福吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

@@ -1,0 +1,741 @@
+{
+  "id": 0,
+  "title": "What's the POPIPA!?",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0077DD" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "Don't\n                        let me down,",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Don't let me down,",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Let\n                        me sing, Let me dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Let me sing, Let me dream!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Shout!\n                        Poppin'dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Shout! Poppin'dream!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "It's\n                        the band,\"POPIPA\"",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "It's the band,\"POPIPA\"",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キボウ行きの電車で\n                    Sing out!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在开往希望的电车上 Sing out!\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Welcome!　飛べ！ハナゾノへ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Welcome!　飞向花园吧！",
+      "role": "花园多惠",
+      "color": "#0077DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつかのポケットのチョコレイト",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不知何时放在口袋中的巧克力",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんなで分けあって\n                    Heart beat!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与大家相通的 Heart beat!",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちょままちょまままじ\n                    Lovin' you",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "等、等等等等等一下 真的Lovin' you",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "カラダ中　駆け巡る",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在身体内 来回奔跑",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "できたての\n                    Melody",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "新鲜出炉的 Melody",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "指先　伝って",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "指尖所承载的",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "無我夢中\n                    Poppin'fighting blues",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "浑然忘我 Poppin'fighting blues",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "禁断の\n                        \"What's the POPIPA?\"",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "禁断的 \"What's the POPIPA?\"",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミに届けよう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向你传达吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "触れるものは　すべて未来だ\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所能触及之物 皆是未来",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そろそろ　覚悟を決めろ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "快是时候 做好觉悟了吧！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Yeah!\n                        Yeah! Yeah!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Yeah! Yeah! Yeah!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "止まらない\n                        Power girl!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不会停下的 Power girl!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "勝ちか負けか　勝負つかずか？\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是输是赢 来一决胜负吧",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "決めるのは　キミ自身だ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "作出决定的 是你自己啊！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今さら愛を待つな！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "莫到如今还在等待爱！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今すぐ愛に向かえ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "即刻起身向爱前行吧！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今日はなんかちょっと\n                    Teardrops",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "感觉今天有点 Teardrops",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "二重（",
+          "pronunciation": "ふたえ"
+        },
+        {
+          "text": "の虹架かる CiRCLING!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "由双重彩虹架起的 CiRCLING!",
+      "role": "花园多惠",
+      "color": "#0077DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キラキラとか夢が\n                    Jumpin'",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "闪闪发光怀着梦想 Jumpin'",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "走り始めたら STAR\n                    BEAT!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "开始奔跑的 STAR BEAT!",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ちょまままま　前へススメ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "等等等等等一下 前进吧！",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "背中に降り注ぐ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "落在后背上的",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "五色の\n                    Spotlight",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "五色的 Spotlight",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "時代を照らして",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "照映着时代",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "覚醒の Poppin'\n                    so sweet blues",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "觉醒的 Poppin' so sweet blues",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "秘密だよ\n                        \"What's the POPIPA?\"",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是秘密哟 \"What's the POPIPA?\"",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミに聞かせたい！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "想要让你听到",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "たった一度　人生だから\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为人生仅有一次",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そろそろ　覚悟の時だ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是时候觉悟了吧！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Yeah!\n                        Yeah! Yeah!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Yeah! Yeah! Yeah!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "輝ける\n                        Gold song!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "闪耀的 Gold song!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "青春とは　足掻くものだぜ\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所谓青春　可是十分艰苦之事",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そこから　這い上がるんだ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从那开始　才要向上攀爬！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今さら風を待つな！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "莫到如今还在等着风！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今すぐ風に向かえ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "立马动身迎风前进吧！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつでも　走りながら考えている",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一直以来 都在一边奔跑一边思考",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どうして　わたしは生まれたの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我是为何生存于世的？",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "We can't\n                    understand",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "We can't understand",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ただひとつ\n                        I can only say",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我所能断言的 仅有一事",
+      "role": "花园多惠&牛込里美&山吹沙绫&市谷有咲",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "未来は無限大！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "未来是无限的！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "星は回り続け　待ってる\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "星辰回转 等待着",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そろそろ　覚悟はいいかい？\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "差不多做好觉悟了吧？",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Yeah!\n                        Yeah! Yeah!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Yeah! Yeah! Yeah!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "止まらない\n                        Power girl!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不会停下的 Power girl!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "勝ちか負けか　勝負つかずか？\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是输是赢 来一决胜负吧",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "決めるのは　キミ自身だ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "作出决定的 是你自己啊！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今さら夢を待つな！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "莫到如今还在空等梦想！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "今すぐ夢に向かえ！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在出发追逐梦想吧！",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Don't\n                        let me down,",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Don't let me down,",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Let\n                        me sing, Let me dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Let me sing, Let me dream!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Shout!\n                        Poppin'dream!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Shout! Poppin'dream!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "It's\n                        the band,\"POPIPA\"",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "It's the band,\"POPIPA\"",
+      "role": "合唱",
+      "color": "#0B614B"
+    }
+  ],
+  "stickers": []
+}

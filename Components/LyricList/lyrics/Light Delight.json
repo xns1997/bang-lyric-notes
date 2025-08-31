@@ -1,0 +1,566 @@
+{
+  "id": 0,
+  "title": "Light Delight",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "ため息色　染まる天井",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "天花板染上了叹息的颜色",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一人ぼっちのベッドから見上げ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一个人独自躺在床上看着房顶",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "声をだせず　前を向けず",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "没有呼喊 也无法前进",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ふがいのない　涙がこぼれる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不中用的自己 泪水划过眼角",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "何も聞こえないほど",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "堵住了自己的耳朵",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "耳ふさいだ(だけど)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让自己听不到任何声音(可是)",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日になればすべてがなかったように",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为了明天能够把这些统统抛之脑后",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "笑顔で唄うよ　だから…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "能够笑着歌唱 那么就…",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣いて泣いて泣いて泣いて(自分を)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "哭个痛痛快快哭个稀里哗啦吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "抱いて抱いて抱いて抱いて(抱きしめ)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "紧紧地抱着痛哭流涕的自己",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Search for the light delight!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Search for the light delight!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "取り戻そうとした(声が)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去找回自己曾经的声音",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Song for the light delight!(叫ぶよ)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Song for the light delight!(呼喊吧)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Song for the light delight!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Song for the light delight!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ひとつだけ(キミと)約束をしたいんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "为了履行那与你唯一的约定",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まずは私が勇気だすから――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "首先一定要拿出我的勇气来——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「おはよう」から始まる朝",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一天的早晨从「早上好」开始",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ありふれた物語が続く",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "继续着普普通通的故事",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "励ましたり　叱られたり",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有着鼓励 也有斥责",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "微笑んだり　笑わせあったり",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有过微笑 也有嘲笑",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "一人きりじゃないんだ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "自己不是孤身一人啊",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "空見上げて(思う)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "看着天空这样想着",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "孤独なふりをするのはもうやめよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以别再假装着孤独逞强了",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "笑顔で唄うよ　だから――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "笑着歌唱吧 所以——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣いて泣いて泣いて泣いて(朝まで)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "哭个痛痛快快哭个稀里哗啦地迎接明天吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "抱いて抱いて抱いて抱いて(全てを)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "紧紧地抱着自己所珍视的一切",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Search for the light delight!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Search for the light delight!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "孤独にとらわれて(いても)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "就算被孤独所桎梏",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Song for the light delight!(明日は)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Song for the light delight!(将来)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Song for the light delight!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Song for the light delight!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "つらいこと(キミに)素直にうちあけよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向你坦率地吐露自己的悲伤",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まずは私が変わらなければ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "总之我还是会坚持自我",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "「大丈夫だよ　一人じゃないよ」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「没关系的啦 你又不是一个人」",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「あきらめないで　もう少しだけ！」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「就差一点了 不要放弃啊！」",
+      "role": "花园多惠",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「一緒にいれば　素直になれる！」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「大家一起的话 一定会更坦率地面对！」",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "「自分のこと好きになれるよ　だから」",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "「肯定会变得喜欢现在的自己的 所以」",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣いて泣いて泣いて泣いて(一緒に)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家一起哭个痛痛快快哭个稀里哗啦吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "泣いて泣いて泣いて泣いて(一緒に)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一起哭到笑容浮现雨过天晴",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "こんなふうにきっとずっと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在一起的时光肯定会持续下去",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一番そばにいて(ほしい)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只想紧紧靠在大家身边",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Search for the light delight!(一緒に！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Search for the light delight!(一起！)\n",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Search for the light delight!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Search for the light delight!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "生きていく(キミに)信じてほしいことを",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那倾尽一生所要让你相信的东西",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "まずは私が信じる",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我是会第一个相信的",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "この世界は一人じゃないよ――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这世界上你不是孤身一人哟——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "一人じゃないよ――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "不是孤身一人哦——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

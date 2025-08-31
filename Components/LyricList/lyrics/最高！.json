@@ -1,0 +1,469 @@
+{
+  "id": 0,
+  "title": "最高(さあ行こう)!",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "最高(さあ行こう)！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着最高前进吧！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと",
+          "pronunciation": ""
+        },
+        {
+          "text": "呼吸（",
+          "pronunciation": "いき"
+        },
+        {
+          "text": "をあわせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你我一起同心前"
+    },
+    {
+      "japanese": [
+        {
+          "text": "一・神・同・体！　神！　バディファイト！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "同·心·协·力！神！Buddy Fight！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日からは何を始めるの？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "明天开始会发生什么呢？"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷う前にカラダ動かしてみよう",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与其犹豫不如付前不诸行动吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "友だち増えて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "同伴越来越多"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ライバルもできたなら　ミライは忙しい！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "若是对手也是如此的话 未来会很忙碌的！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "ふとした出会いは運命の時！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "意外的相遇竟是命运的时间"
+    },
+    {
+      "japanese": [
+        {
+          "text": "抜けだし　飛びだせ　超走りだせ(走りだせ！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "摆脱现在 飞向未来 快开始大干一场吧"
+    },
+    {
+      "japanese": [
+        {
+          "text": "新しいこと始めよう(スタート！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "全新的事物即将出现 (Start!)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ゴー(スタート！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Go (Start!)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "駆け抜けよう！(ゴー！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "奔向前方吧！ (Go!)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢だけはゆずれない！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只有梦想一物不可辜负！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミとならどこまでもいける",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与你同行的话就可以无往不前"
+    },
+    {
+      "japanese": [
+        {
+          "text": "追いかけて　手をのばし　限界に挑め！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "挑战极限　伸出双手　不断超越吧！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "やりきって　突き抜けて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "努力突破到最后"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと組めば無敵になれる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你我联手则天下难有敌手！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "果てしなく続く(果てない夢の)道を往け！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在一望无际的梦想的道路上继续前进吧！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "気がついたら　キミと繋がってた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "注意至的时候早已与你紧紧相连"
+    },
+    {
+      "japanese": [
+        {
+          "text": "昨日までまるで他人だったなんて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "过去的日子恍若别人的经历一般"
+    },
+    {
+      "japanese": [
+        {
+          "text": "友情の歌に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "友情的歌中"
+    },
+    {
+      "japanese": [
+        {
+          "text": "バチバチが加わったら　ミライは輝く！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "若能加入一分果断的话　未来一定会闪闪发光！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "今できることをやってみなくちゃ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "现在能做到的事情现在就去尝试！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日は明日の風に向かう(風を切り)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "待到明日来临就去迎风向前势如破竹吧！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "立ち上がるんだ　前を向け(スタート！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "打起精神来　向着前方出发吧！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そう(スタート！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "没错 (Srart!)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いざ出陣！(ゴー！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那就出阵吧！ (Go!)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつまでも迷ってちゃ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一直迷茫不前的时候"
+    },
+    {
+      "japanese": [
+        {
+          "text": "始まらない　どんなことでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "做什么都难开始的时候"
+    },
+    {
+      "japanese": [
+        {
+          "text": "戸惑いをおきざりに　限界に挑め！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那就把困惑抛之脑后　去挑战极限吧！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "約束を果たさなきゃ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那担率的感情与梦想无法忘记！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "笑われる　大切なキミに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一定要实现我们的约定"
+    },
+    {
+      "japanese": [
+        {
+          "text": "真っ直ぐな気持ち(真っ直ぐな夢)忘れない！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那笑着的你是如此地重要"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "最高！(さあ行こう そうだ走れ！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着最高前进吧！ (没错 跑起来)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷うことはない(信じ抜いてみる)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "前方的路上没有迷惘 (相信到最后)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "最強！(さあ生きよう)(誰にも負けるな！)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "以最强的姿态活着吧！ (别向任何人认输！)"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつか時は満ちる(その日が来るよ)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那一刻总会到来 (那一天会来临的)"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "全・力・全・開・全・神・全・霊・全・戦・全・勝！！！！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "全·力·全·开·全·心·全·力·百·战·百·胜!!!!"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢だけはゆずれない！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只有梦想一物不可辜负！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミとならどこまでも行ける",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "与你同行的话就可以无往不前"
+    },
+    {
+      "japanese": [
+        {
+          "text": "追いかけて　手をのばし　限界に挑め！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "挑战极限　伸出双手　不断超越吧！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "やりきって　突き抜けて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "努力突破到最后"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと組めば無敵になれる！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你我联手则天下难有敌手！"
+    },
+    {
+      "japanese": [
+        {
+          "text": "失ったものを(大切なもの)取り戻せ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将那遗失的重要之物夺回吧！"
+    },
+    {
+      "japanese": [],
+      "chinese": ""
+    },
+    {
+      "japanese": [
+        {
+          "text": "出・発・神・行！　神！　バディファイト！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "出·发·神·行！神！Buddy Fight！"
+    }
+  ],
+  "stickers": []
+}

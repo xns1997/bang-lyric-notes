@@ -1,0 +1,1380 @@
+{
+  "id": 0,
+  "title": "TARINAI",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "火種",
+          "role": "",
+          "color": "",
+          "pronunciation": "うまれたばっかのひだねを"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "不久之前才燃起的火苗",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "守",
+          "role": "",
+          "color": "",
+          "pronunciation": "たやさずそっとまもっている"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "为了不让它熄灭而默默守护",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "巡",
+          "role": "",
+          "color": "",
+          "pronunciation": "いつかキミとめぐりあうそのときまで"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "直至与你相遇的那一天到来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "雨",
+          "role": "",
+          "color": "",
+          "pronunciation": "ぬるいあめにうたれたって"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "哪怕被温润的雨击打",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "湿",
+          "role": "",
+          "color": "",
+          "pronunciation": "しめったかぜにふかれたって"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "哪怕被潮湿的风吹拂",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "不安",
+          "role": "",
+          "color": "",
+          "pronunciation": "どんなふあんもやぶるためにあれ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "无论面对怎样的不安都要将其击破",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "音",
+          "role": "",
+          "color": "",
+          "pronunciation": "おとのなるほうへてをのばして"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "向声音响起的地方伸出了手",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "夢",
+          "role": "",
+          "color": "",
+          "pronunciation": "ゆめのかけらをにぎりしめて"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "将梦想的碎片牢牢把握",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "勝負",
+          "role": "",
+          "color": "",
+          "pronunciation": "そろそろしょうぶといきますか"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "差不多该一决胜负了吗？",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "声",
+          "role": "",
+          "color": "",
+          "pronunciation": "こえをあつめて！"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "把声音聚集起来！",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "本気",
+          "role": "",
+          "color": "",
+          "pronunciation": "みんなのほんきはどんなもの？"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "大家的全力究竟如何?",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "本気",
+          "role": "",
+          "color": "",
+          "pronunciation": "わたしのほんきについてきてね"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "请跟上我的全力吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "TARINAI\n                        こんなもんじゃない",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "远远不够\n                        不应该止步于此",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "TARINAI\n                        ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "まだ終わりじゃない",
+          "pronunciation": "まだおわりじゃない",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "远远不够\n                        还不能就此结束",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "声",
+          "role": "",
+          "color": "",
+          "pronunciation": "もっとキミのこえをきかせてよ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "让我再多听听你的声音吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "限界",
+          "role": "",
+          "color": "",
+          "pronunciation": "げんかいまでおとをだせ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "竭尽全力都要响彻音乐",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "喉",
+          "role": "",
+          "color": "",
+          "pronunciation": "のどをからしこえをだせ！"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "声嘶力竭也要放声高歌！",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "All\n                    Out, I'm Going All Out! ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "一緒",
+          "role": "",
+          "color": "",
+          "pronunciation": "いっしょにいこうよ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "All Out, I'm\n                    Going All Out!那就一起出发吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "仄",
+          "role": "",
+          "color": "",
+          "pronunciation": "ほのぐらいあおいほのおが"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "黯淡且青涩的火焰",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "広",
+          "role": "",
+          "color": "",
+          "pronunciation": "じわりじわりとひろがって"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "正逐渐地蔓延起来",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "世界",
+          "role": "",
+          "color": "",
+          "pronunciation": "やがてせかいをまっあかにもやしつくす"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "终将这世界染成赤红\n                    燃烧殆尽",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "塞",
+          "role": "",
+          "color": "",
+          "pronunciation": "たちふさがったあついかべ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "挡在面前的厚实障碍",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "3・2・1で",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "突き抜けろ",
+          "pronunciation": "つきぬけろ",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "一口气将其突破吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "未来",
+          "role": "",
+          "color": "",
+          "pronunciation": "どんなみらいもやぶるさきにある"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "怎样的未来都在于破局的今后",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "AITAI\n                        ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "諦",
+          "role": "",
+          "color": "",
+          "pronunciation": "あきらめちゃいない"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "想与你相见\n                        所以不会放弃",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "AITAI\n                        ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "嘘",
+          "role": "",
+          "color": "",
+          "pronunciation": "きもちうそじゃない"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "想要见到你\n                        这并非谎言",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "始",
+          "role": "",
+          "color": "",
+          "pronunciation": "はじまりのサイレンならして"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "将开场的警报拉响吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "限界",
+          "role": "",
+          "color": "",
+          "pronunciation": "げんかいまでしぼりだせ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "竭尽全力都要响彻音乐",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "絞",
+          "role": "",
+          "color": "",
+          "pronunciation": "ギリギリまでしぼりだせ！"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "筋疲力尽也要放声高歌！",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "キミがわたしここに　連れてきたんでしょ？",
+          "pronunciation": "キミがわたしここにつれてきたんでしょ？",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "是你带领我走到这里的\n                    对吧？",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'll\n                    Be Not Satisfied, I'll Be Not Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'll Be Not\n                    Satisfied, I'll Be Not Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'll\n                    Be Not Satisfied, I'll Be Not Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'll Be Not\n                    Satisfied, I'll Be Not Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "夢",
+          "role": "",
+          "color": "",
+          "pronunciation": "ゆめにまでみたまぶしい世界"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "心心念念的耀眼世界",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "導",
+          "role": "",
+          "color": "",
+          "pronunciation": "キミがみちぶいてくれたばしょ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "是你指引着我抵达的地方",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "誓",
+          "role": "",
+          "color": "",
+          "pronunciation": "にげることはないとちかうよ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "让我立下绝不逃避的誓言",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "深呼吸",
+          "role": "",
+          "color": "",
+          "pronunciation": "しんこきゅうをして"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "做了深呼吸",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "本気",
+          "role": "",
+          "color": "",
+          "pronunciation": "みんなのほんきはこんなもの？"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "大家的全力究竟如何?",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "本気",
+          "role": "",
+          "color": "",
+          "pronunciation": "わたしのほんきについてこれる？"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "能跟紧我的全力吗?",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "TARINAI\n                        こんなもんじゃない",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "远远不够\n                        不应该止步于此",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "TARINAI\n                        ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "まだ終わりじゃない",
+          "pronunciation": "まだおわりじゃない",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "远远不够\n                        还不能就此结束",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "声",
+          "role": "",
+          "color": "",
+          "pronunciation": "もっとキミのこえをきかせてよ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "让我再多听听你的声音吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "まだまだでしょ？　",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "声",
+          "role": "",
+          "color": "",
+          "pronunciation": "キミのこえ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "你的声音\n                        还不只如此吧?",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "足りないでしょ？　わたしたち",
+          "pronunciation": "たりないでしょ？　わたしたち",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "我们对此\n                        还无法满足吧?",
+          "role": "合唱",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(Ba-BanG,\n                        Ba-BanG, Ba-BanG, Ba-BanG)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "All\n                    Out, I'm Going All Out! ",
+          "role": "",
+          "color": ""
+        },
+        {
+          "text": "一緒",
+          "role": "",
+          "color": "",
+          "pronunciation": "いっしょにいこうよ"
+        }
+      ],
+      "chinese": [
+        {
+          "text": "All Out, I'm\n                    Going All Out!那就一起出发吧",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "\n",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": []
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "I'm\n                    Never Satisfied, I'm Never Satisfied",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "I'm Never\n                    Satisfied, I'm Never Satisfied",
+          "role": "户山香澄",
+          "color": "#FF5522"
+        }
+      ]
+    },
+    {
+      "japanese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "",
+          "color": ""
+        }
+      ],
+      "chinese": [
+        {
+          "text": "(wow\n                        wow wow, wow wow wow)",
+          "role": "除香澄外全员",
+          "color": ""
+        }
+      ]
+    }
+  ],
+  "stickers": []
+}

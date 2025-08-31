@@ -1,0 +1,1330 @@
+{
+  "id": 0,
+  "title": "キズナミュージック♪",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0077DD" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "教室",
+          "pronunciation": "（きょうしつ）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "窓",
+          "pronunciation": "（まど）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "外",
+          "pronunciation": "（そと）"
+        },
+        {
+          "text": "　はしゃぐ",
+          "pronunciation": ""
+        },
+        {
+          "text": "声",
+          "pronunciation": "（こえ）"
+        }
+      ],
+      "chinese": "教室窗外传来嬉闹的声音",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "木漏",
+          "pronunciation": "（こも）"
+        },
+        {
+          "text": "れ",
+          "pronunciation": ""
+        },
+        {
+          "text": "日",
+          "pronunciation": "（ひ）"
+        },
+        {
+          "text": "は　キラキラ",
+          "pronunciation": ""
+        },
+        {
+          "text": "降",
+          "pronunciation": "（ふ）"
+        },
+        {
+          "text": "り",
+          "pronunciation": ""
+        },
+        {
+          "text": "注",
+          "pronunciation": "（そそ）"
+        },
+        {
+          "text": "いで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "透过树叶的阳光闪耀光辉",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "毎日",
+          "pronunciation": "（まいにち）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "特別",
+          "pronunciation": "（とくべつ）"
+        },
+        {
+          "text": "だった",
+          "pronunciation": ""
+        },
+        {
+          "text": "場所",
+          "pronunciation": "（ばしょ）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在这每日都格外特殊的地方",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "みんな　また",
+          "pronunciation": ""
+        },
+        {
+          "text": "集",
+          "pronunciation": "（あつ）"
+        },
+        {
+          "text": "まってた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大家又聚集在一起",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "わたしたちが　つながってる",
+          "pronunciation": ""
+        },
+        {
+          "text": "意味",
+          "pronunciation": "（いみ）"
+        }
+      ],
+      "chinese": "我们故事相互交织的意义",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "たぶん…",
+          "pronunciation": ""
+        },
+        {
+          "text": "偶然",
+          "pronunciation": "（ぐうぜん）"
+        },
+        {
+          "text": "じゃない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "应该…并非是偶然",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だって",
+          "pronunciation": ""
+        },
+        {
+          "text": "音",
+          "pronunciation": "（おと）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "合",
+          "pronunciation": "（あ）"
+        },
+        {
+          "text": "わせたら――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为如果音符交织在一起的话——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キズナミュージック♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "KIZUNA MUSIC♪",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ただひたむきに　",
+          "pronunciation": ""
+        },
+        {
+          "text": "追",
+          "pronunciation": "（お）"
+        },
+        {
+          "text": "いかけていた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只是想一心一意地追赶",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "胸",
+          "pronunciation": "（むね）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "奥",
+          "pronunciation": "（おく）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "い　",
+          "pronunciation": ""
+        },
+        {
+          "text": "気",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "づいたら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "内心深处的想法　若是能发觉的话",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(みんなで)",
+          "pronunciation": ""
+        },
+        {
+          "text": "地図",
+          "pronunciation": "（ちず）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "広",
+          "pronunciation": "（ひろ）"
+        },
+        {
+          "text": "げて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（与大家）拿出地图",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キボウの",
+          "pronunciation": ""
+        },
+        {
+          "text": "道",
+          "pronunciation": "（みち）"
+        },
+        {
+          "text": "を　ジグザグ",
+          "pronunciation": ""
+        },
+        {
+          "text": "進",
+          "pronunciation": "（すす）"
+        },
+        {
+          "text": "もう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在希望的道路上 曲曲折折地前进！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キズナミュージック♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "KIZUNA MUSIC♪",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大好",
+          "pronunciation": "（だいす）"
+        },
+        {
+          "text": "きな",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "約束",
+          "pronunciation": "（やくそく）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "永遠",
+          "pronunciation": "（えいえん）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        }
+      ],
+      "chinese": "我最爱的歌 那约定的歌 那永远的歌",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "届",
+          "pronunciation": "（とど）"
+        },
+        {
+          "text": "けよう！　わたしたちいつだって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "唱响吧！我们无论何时都",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "精一杯",
+          "pronunciation": "（せいいっぱい）"
+        },
+        {
+          "text": "！ Forever for dreaming！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "竭尽全力！Forever for dreaming!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "向",
+          "pronunciation": "（む）"
+        },
+        {
+          "text": "こうへ――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "向着梦想前进——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "出会",
+          "pronunciation": "（であ）"
+        },
+        {
+          "text": "ったときのこと　",
+          "pronunciation": ""
+        },
+        {
+          "text": "覚",
+          "pronunciation": "（おぼ）"
+        },
+        {
+          "text": "えている？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "相遇的场景 你还铭记于心吗",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あふれだす",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "い　",
+          "pronunciation": ""
+        },
+        {
+          "text": "響",
+          "pronunciation": "（ひび）"
+        },
+        {
+          "text": "きあう",
+          "pronunciation": ""
+        },
+        {
+          "text": "夢",
+          "pronunciation": "（ゆめ）"
+        }
+      ],
+      "chinese": "思绪泛滥 梦想的回响",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "気",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "づいたら　",
+          "pronunciation": ""
+        },
+        {
+          "text": "傷",
+          "pronunciation": "（きず）"
+        },
+        {
+          "text": "ついて",
+          "pronunciation": ""
+        },
+        {
+          "text": "傷",
+          "pronunciation": "（きず）"
+        },
+        {
+          "text": "つけて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "回过头来 虽然伤痕累累",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "絆",
+          "pronunciation": "（きずな）"
+        },
+        {
+          "text": "　また",
+          "pronunciation": ""
+        },
+        {
+          "text": "深",
+          "pronunciation": "（ふか）"
+        },
+        {
+          "text": "まってた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "但情谊 继续升华",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "五人",
+          "pronunciation": "（ごにん）"
+        },
+        {
+          "text": "だけが　",
+          "pronunciation": ""
+        },
+        {
+          "text": "知",
+          "pronunciation": "（し）"
+        },
+        {
+          "text": "っていることたぶん",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "只有我们五人知道的事 大概",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "…すぐ",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "いだす",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "…会立刻想到吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "が",
+          "pronunciation": ""
+        },
+        {
+          "text": "教",
+          "pronunciation": "（おし）"
+        },
+        {
+          "text": "えてくれるよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "音乐会告诉我们的",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キズナミュージック♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "KIZUNA MUSIC♪",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "あの",
+          "pronunciation": ""
+        },
+        {
+          "text": "橋渡",
+          "pronunciation": "（はしわた）"
+        },
+        {
+          "text": "り　あの",
+          "pronunciation": ""
+        },
+        {
+          "text": "丘",
+          "pronunciation": "（おか）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "越",
+          "pronunciation": "（こ）"
+        },
+        {
+          "text": "え",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "渡过桥梁 跨越山丘",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "その",
+          "pronunciation": ""
+        },
+        {
+          "text": "壁",
+          "pronunciation": "（かべ）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "越",
+          "pronunciation": "（こ）"
+        },
+        {
+          "text": "えたら　キミがいた",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "突破那阻碍 你就在那里",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(",
+          "pronunciation": ""
+        },
+        {
+          "text": "会",
+          "pronunciation": "（あ）"
+        },
+        {
+          "text": "えたね)",
+          "pronunciation": ""
+        },
+        {
+          "text": "標識",
+          "pronunciation": "（ひょうしき）"
+        },
+        {
+          "text": "のない",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（见到你了呢）在那没有路标",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "迷",
+          "pronunciation": "（まよ）"
+        },
+        {
+          "text": "いの",
+          "pronunciation": ""
+        },
+        {
+          "text": "道",
+          "pronunciation": "（みち）"
+        },
+        {
+          "text": "も　キミとなら",
+          "pronunciation": ""
+        },
+        {
+          "text": "行",
+          "pronunciation": "（い）"
+        },
+        {
+          "text": "ける",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让人迷茫的道路上 你我一同定能继续前行",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キズナミュージック♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "KIZUNA MUSIC♪",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大切",
+          "pronunciation": "（たいせつ）"
+        },
+        {
+          "text": "な",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "青春",
+          "pronunciation": "（せいしゅん）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "始",
+          "pronunciation": "（はじ）"
+        },
+        {
+          "text": "まりの",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        }
+      ],
+      "chinese": "那珍贵的歌 那青春的歌 那初生的歌",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "奏",
+          "pronunciation": "（かな）"
+        },
+        {
+          "text": "でよう！　",
+          "pronunciation": ""
+        },
+        {
+          "text": "何度",
+          "pronunciation": "（なんど）"
+        },
+        {
+          "text": "でもいつまでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "一同演奏吧！不论何时何次都",
+      "role": "山吹沙绫",
+      "color": "#FFCC11"
+    },
+    {
+      "japanese": [
+        {
+          "text": "精一杯",
+          "pronunciation": "（せいいっぱい）"
+        },
+        {
+          "text": "！ Forever for dreaming！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "竭尽全力 Forever for dreaming!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "信",
+          "pronunciation": "（しん）"
+        },
+        {
+          "text": "じる――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "相信着这歌声",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いつか　",
+          "pronunciation": ""
+        },
+        {
+          "text": "思",
+          "pronunciation": "（おも）"
+        },
+        {
+          "text": "い",
+          "pronunciation": ""
+        },
+        {
+          "text": "出",
+          "pronunciation": "（で）"
+        },
+        {
+          "text": "に",
+          "pronunciation": ""
+        },
+        {
+          "text": "変",
+          "pronunciation": "（か）"
+        },
+        {
+          "text": "わったとき",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "某一天 如今之事已成回忆时",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "この",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "を",
+          "pronunciation": ""
+        },
+        {
+          "text": "聴",
+          "pronunciation": "（き）"
+        },
+        {
+          "text": "いたなら",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "再次听到这首歌的话",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "どんなことを",
+          "pronunciation": ""
+        },
+        {
+          "text": "感",
+          "pronunciation": "（かん）"
+        },
+        {
+          "text": "じるかな？",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "是怎样的心情呢？",
+      "role": "牛込里美",
+      "color": "#FF55BB"
+    },
+    {
+      "japanese": [
+        {
+          "text": "愛",
+          "pronunciation": "（いと）"
+        },
+        {
+          "text": "しくて　",
+          "pronunciation": ""
+        },
+        {
+          "text": "優",
+          "pronunciation": "（やさ）"
+        },
+        {
+          "text": "しく　",
+          "pronunciation": ""
+        },
+        {
+          "text": "嬉",
+          "pronunciation": "（うれ）"
+        },
+        {
+          "text": "しくて　",
+          "pronunciation": ""
+        },
+        {
+          "text": "切",
+          "pronunciation": "（せつ）"
+        },
+        {
+          "text": "なかった",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "怜爱 温柔 喜悦 悲伤",
+      "role": "市谷有咲",
+      "color": "#AA66DD"
+    },
+    {
+      "japanese": [
+        {
+          "text": "思いすべて　抱きしめ――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我都会一并接受——",
+      "role": "花园多惠",
+      "color": "#0067B7"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キズナミュージック♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "KIZUNA MUSIC♪",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "心震",
+          "pronunciation": "（こころふる）"
+        },
+        {
+          "text": "えて　",
+          "pronunciation": ""
+        },
+        {
+          "text": "勇気",
+          "pronunciation": "（ゆうき）"
+        },
+        {
+          "text": "あふれて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "心跳不已 无所畏惧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "涙",
+          "pronunciation": "（なみだ）"
+        },
+        {
+          "text": "がでちゃいそう",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "おうよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "眼泪似乎要流出来了 歌唱吧",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(みんなで)",
+          "pronunciation": ""
+        },
+        {
+          "text": "声高",
+          "pronunciation": "（こえたか）"
+        },
+        {
+          "text": "らかに",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（与大家）放声高歌",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "明日",
+          "pronunciation": "（あした）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "を　",
+          "pronunciation": ""
+        },
+        {
+          "text": "未来",
+          "pronunciation": "（みらい）"
+        },
+        {
+          "text": "への",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "を！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "唱响明天的歌 唱响写给未来的歌！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "そんな…",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这样的…",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ミュージック♪",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "MUSIC♪",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大好",
+          "pronunciation": "（だいす）"
+        },
+        {
+          "text": "きな",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "約束",
+          "pronunciation": "（やくそく）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        },
+        {
+          "text": "　",
+          "pronunciation": ""
+        },
+        {
+          "text": "永遠",
+          "pronunciation": "（えいえん）"
+        },
+        {
+          "text": "の",
+          "pronunciation": ""
+        },
+        {
+          "text": "歌",
+          "pronunciation": "（うた）"
+        }
+      ],
+      "chinese": "我最爱的歌 那约定的歌 那永远的歌",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "届",
+          "pronunciation": "（とど）"
+        },
+        {
+          "text": "けよう！　わたしたちいつだって",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "唱响吧！我们不论何时都会",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "精一杯",
+          "pronunciation": "（せいいっぱい）"
+        },
+        {
+          "text": "！ Forever for dreaming！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "竭尽全力！Forever for dreaming!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミと",
+          "pronunciation": ""
+        },
+        {
+          "text": "一緒",
+          "pronunciation": "（いっしょ）"
+        },
+        {
+          "text": "だよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "你也一同！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Forever\n                    for dreaming！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Forever for dreaming!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミを",
+          "pronunciation": ""
+        },
+        {
+          "text": "信",
+          "pronunciation": "（しん）"
+        },
+        {
+          "text": "じる――",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "我相信着你——",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    }
+  ],
+  "stickers": []
+}

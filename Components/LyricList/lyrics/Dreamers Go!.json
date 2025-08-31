@@ -1,0 +1,603 @@
+{
+  "id": 0,
+  "title": "Dreamers Go!",
+  "performer": "Poppin'Party",
+  "colors": [
+    { "singer": "户山香澄", "color": "#FF5522" },
+    { "singer": "花园多惠", "color": "#0067B7" },
+    { "singer": "牛込里美", "color": "#FF55BB" },
+    { "singer": "山吹沙绫", "color": "#FFCC11" },
+    { "singer": "市谷有咲", "color": "#AA66DD" },
+    { "singer": "全员", "color": "#0B614B" }
+  ],
+  "lyrics": [
+    {
+      "japanese": [
+        {
+          "text": "時に！夢が醒めても",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "有时会从梦里清醒",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "故に！夢が霞んでも",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以说梦会模糊不清",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "正に！繋がれたから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "要相信梦境彼此连结",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "また会えるから　Dreamers\n                    Go!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "还会再相遇的Dreamers Go!",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Fun\n                        Fun Fun!　声をあわせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Fun Fun Fun! 大家齐声喊",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Pan\n                        Pa Pan!　両手をあわせて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Pan Pa Pan! 手牵着手",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Tan\n                        Ta Tan!　軽やかに行こ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Tan Ta Tan! 轻盈地出发吧！",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "絆がつづる　Story",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "这是友情所点缀的故事",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（どうしてここまで来たの？）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（为很么要来这里呢？）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "キミがいるからだよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为有你在嘛！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（どうなの？最近　どうよ？）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（怎么了？最近怎么样？）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "大好き　止まらない！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "最喜欢的感情无法按捺！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（そうなの？本当にホント？）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（是这样吗？真的吗真的吗？）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だって運命　感じちゃったから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为感觉到了命运的存在",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ありがとう　Dear\n                    Friends!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "谢谢你 亲爱的朋友！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Dreamers\n                        Go!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Dreamers Go!)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Go\n                        Go Go! ときめけ！Go! Dreamers!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Go Go Go! 心跳加速！Go! Dreamers!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ネガイゴトを拾い集めて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将愿望收集起来",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（夢の）唄をつくろう！（祈りの唄を）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来谱写那梦想的歌谣吧！（祈祷的歌）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いちばん大事なこの気持ち　さけぼう！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大声喊出这最珍视的感情吧！ ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（今すぐに）ありったけ鞄につめこんで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（现在立刻）将一切都用来填满背包",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（飛びこもう）とびきりの未来へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "跳向那卓尔不凡的未来",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "繋ご！世界のぜんぶ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "让这个世界连接起来吧",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "出会お！旅から旅へと",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "从一个旅途到另一个旅途的相遇",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "紡ご！イマジネーション",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "尽情用想象力去编织",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "夢の先には　Glory",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "在梦的彼岸就是荣光",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（いつか　別れが来るの？）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（总有一天会分别的吧？）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何度でも出会おう！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "无论多少次总会再相遇的！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（思い届かなかった…）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（没能传达自己的感情呢…）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "何度も　歌おうよ！",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那就一遍接一遍地唱吧！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（そうだね　本当にそうだ）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（是这样呢 真的是这样）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "だって愛しさ　溢れちゃったから",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "因为爱已经要溢出来了",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "感激　Dear my\n                    band!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "感激 我亲爱的朋友！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Dreamers\n                        High!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Dreamers High!)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "High\n                        High High! 夢見て　High!\n                    Dreamers!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "High High High! 看着梦想High! Dreamers!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "やっとのこと唄ができたよ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "总算完成了这首歌",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（だから）キミに会いたい（集まりたいよ）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "所以想早点与你相见（想快点聚在一起）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "心ときめく宝物　探そう！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "去寻找那让心跳加速的宝物！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（今すぐに）からっぽの鞄をぶらさげて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（现在立刻）将空着的背包挂在一旁",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（まっすぐに）まっさらな未来へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "径直向那崭新的未来出发吧",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "最高の出会い",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "那是最棒的相遇",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ステキに　Dear\n                    friends!",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "最最亲爱的好朋友！",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [],
+      "chinese": "",
+      "role": "",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "(Dreamers\n                        Go!)",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "(Dreamers Go!)",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "Go\n                        Go Go! ときめけ！Go! Dreamers!\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "Go Go Go! 心跳加速！Go! Dreamers!",
+      "role": "合唱",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "ネガイゴトを拾い集めて",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "将愿望收集起来",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（夢の）唄をつくろう！（祈りの唄を）\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "来谱写那梦想的歌谣吧！（祈祷的歌）",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "いちばん大事なこの気持ち　さけぼう！\n",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "大声喊出这最珍视的感情吧！ ",
+      "role": "户山香澄",
+      "color": "#FF5522"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（今すぐに）ありったけ鞄につめこんで",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "（现在立刻）将一切都用来填满背包",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    },
+    {
+      "japanese": [
+        {
+          "text": "（飛びこもう）とびきりの未来へ",
+          "pronunciation": ""
+        }
+      ],
+      "chinese": "跳向那卓尔不凡的未来",
+      "role": "除户山香澄外全员",
+      "color": "#0B614B"
+    }
+  ],
+  "stickers": []
+}
